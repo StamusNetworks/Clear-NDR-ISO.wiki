@@ -1,0 +1,36 @@
+Build a SELKS ISO
+=================
+
+Prerequisite
+------------
+
+You need a Debian Wheezy with a decent internet access. Building a
+SELKS ISO will require the download of a complete system. You will also need
+around 5 Go of space in the build directory.
+
+Get the sources and prepare the system
+--------------------------------------
+
+Get source from git: ::
+
+ git clone https://github.com/StamusNetworks/SELKS.git
+
+You then can enter the directory and install the dependencies: ::
+
+ cd SELKS
+ ./install-deps.sh
+
+Build the system
+----------------
+
+You can now start the build: ::
+
+ ./build-debian-live.sh
+
+Please note, that the previous command can take one hour to complete.
+You will then found the ISO file under ``Stamus-Live-Build/SELKS.iso``
+
+Once you have started once the build, you need first to remove the
+output directory before starting a new build: ::
+
+ rm -rf Stamus-Live-Build/

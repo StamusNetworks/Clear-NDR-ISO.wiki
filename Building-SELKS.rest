@@ -30,7 +30,7 @@ You can now start the build: ::
 Please note, that the previous command can take up to one hour to complete.
 You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
-If you wish to a subsequent build you need first to remove the
+If you wish to do a subsequent build you need first to remove the
 output directory before starting a new build: ::
 
  rm -rf Stamus-Live-Build/

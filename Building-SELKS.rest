@@ -27,10 +27,10 @@ You can now start the build: ::
 
  ./build-debian-live.sh
 
-Please note, that the previous command can take one hour to complete.
-You will then found the ISO file under ``Stamus-Live-Build/SELKS.iso``
+Please note, that the previous command can take up to one hour to complete.
+You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
-Once you have started once the build, you need first to remove the
+If you wish to a subsequent build you need first to remove the
 output directory before starting a new build: ::
 
  rm -rf Stamus-Live-Build/

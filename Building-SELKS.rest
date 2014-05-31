@@ -30,11 +30,12 @@ You can now start the build: ::
 Please note, that the previous command can take up to one hour to complete.
 You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
-If you plan to build SELKS multiple time you will gain time and spare bandwidth on Debian server by using an APT proxy such as ``apt-cacher-ng``. To use it, simply set ``LB_CONFIG_OPTIONS`` variable which allow you to pass any option to ``lb config`` ::
-
- LB_CONFIG_OPTIONS="--apt-http-proxy http://localhost:3142/" ./build-debian-live.sh
-
 If you wish to do a subsequent build you need first to remove the
 output directory before starting a new build: ::
 
  rm -rf Stamus-Live-Build/
+
+If you plan to build SELKS multiple time you will gain time and spare bandwidth on Debian servers by using an APT proxy such as ``apt-cacher-ng``. To use it, simply set ``LB_CONFIG_OPTIONS`` variable which allow you to pass any option to ``lb config`` ::
+
+ LB_CONFIG_OPTIONS="--apt-http-proxy http://localhost:3142/" ./build-debian-live.sh
+

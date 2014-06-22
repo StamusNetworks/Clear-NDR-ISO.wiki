@@ -30,6 +30,13 @@ You can now start the build: ::
 Please note, that the previous command can take up to one hour to complete.
 You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
+You could also use: ::
+
+./build-debian-live.sh --no-desktop
+
+That will build the same ISO but without any GUI/Desktop environment.
+The benefit is smaller size of the ISO.
+
 If you wish to do a subsequent build you need first to remove the
 output directory before starting a new build: ::
 

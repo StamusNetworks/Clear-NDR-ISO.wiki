@@ -65,33 +65,21 @@ Elasticsearch and Logstash
 Elasticsearch and Logstash use the default configuration settings and directories 
 with only the following changes/additions for Elasticsearch in ``/etc/default/elasticsearch`` ::
 
-# prevent swapping
 ES_HEAP_SIZE=1g
 MAX_LOCKED_MEMORY=unlimited
-
-# Java Oracle 7 for ES 1.2.0 and above
 JAVA_HOME=/opt/selks/java-oracle/jdk1.7.0_55/
 
 and in ``/etc/elasticsearch/elasticsearch.yml`` ::
 
-# Prevent swapping
-# as explained here - 
-# http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-configuration.html 
 bootstrap.mlockall: true
-
-#Disable multicast discovery
 discovery.zen.ping.multicast.enabled: false
 
-# Incease Thread poools #
 threadpool:
     search:
         type: fixed
         size: 10000
 
-# Increase memory for indexing
 indices.memory.index_buffer_size: 25%
-
-# Increase the refresh interval
 index.refresh_interval: 20s
 
 Logrotate

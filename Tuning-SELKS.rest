@@ -65,22 +65,22 @@ Elasticsearch and Logstash
 Elasticsearch and Logstash use the default configuration settings and directories 
 with only the following changes/additions for Elasticsearch in ``/etc/default/elasticsearch`` ::
 
-ES_HEAP_SIZE=1g
-MAX_LOCKED_MEMORY=unlimited
-JAVA_HOME=/opt/selks/java-oracle/jdk1.7.0_55/
+ ES_HEAP_SIZE=1g
+ MAX_LOCKED_MEMORY=unlimited
+ JAVA_HOME=/opt/selks/java-oracle/jdk1.7.0_55/
 
 and in ``/etc/elasticsearch/elasticsearch.yml`` ::
 
-bootstrap.mlockall: true
-discovery.zen.ping.multicast.enabled: false
-
-threadpool:
+ bootstrap.mlockall: true
+ discovery.zen.ping.multicast.enabled: false
+ 
+ threadpool:
     search:
         type: fixed
         size: 10000
 
-indices.memory.index_buffer_size: 25%
-index.refresh_interval: 20s
+ indices.memory.index_buffer_size: 25%
+ index.refresh_interval: 20s
 
 Logrotate
 ---------

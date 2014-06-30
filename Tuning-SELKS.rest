@@ -14,7 +14,7 @@ Suricata
 --------
 
 Suricata is build with dropping privileges capability.
-Suricata (2.0.1 stable at the moment of this release) is installed and configured with the following:
+Suricata (2.0.2 stable at the moment of this release) is installed and configured with the following:
 Suricata Configuration ::
 
  Suricata Configuration

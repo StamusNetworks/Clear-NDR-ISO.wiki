@@ -30,8 +30,8 @@ You can now start the build: ::
 Please note, that the previous command can take up to one hour to complete.
 You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
-
 The available options are: ::
+
  OPTIONS:
    -h      Help info
    -g      GUI option - can be "no-desktop"

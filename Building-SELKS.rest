@@ -30,13 +30,28 @@ You can now start the build: ::
 Please note, that the previous command can take up to one hour to complete.
 You will then find the ISO file under ``Stamus-Live-Build/SELKS.iso``
 
-The available options are: ::
+usage: ./build-debian-live.sh options
 
- OPTIONS:
+SELKS build your own ISO options
+
+OPTIONS:
    -h      Help info
    -g      GUI option - can be "no-desktop"
+   -p      Add package(s) to the build - can be one-package or "package1 package2 package3...." (should be confined to up to 10 packages)
    -k      Kernel option - can be the stable standard version of the kernel you wish to deploy - 
            aka "3.8" or "3.10" or "3.15.1" 
+           
+   By default no options are required. The options presented here are if you wish to enable/disable/add components.
+   By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel ver 3.2.
+   
+   Example: 
+   ./build-debian-live.sh 
+   ./build-debian-live.sh -k 3.15.3 
+   ./build-debian-live.sh -k 3.10.44 -p one-package
+   ./build-debian-live.sh -k 3.9.0 -g no-desktop -p one-package
+   ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
+   
+    
    
    By default no options are required. The options presented here are if you wish to enable/disable/add components.
    By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel version 3.2.

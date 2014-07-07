@@ -52,7 +52,7 @@ OPTIONS:
    ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
    
     
-   
+
    By default no options are required. The options presented here are if you wish to enable/disable/add components.
    By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel version 3.2.
 

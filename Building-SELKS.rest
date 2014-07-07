@@ -34,7 +34,7 @@ usage: ./build-debian-live.sh options
 
 SELKS build your own ISO options: ::
 
-OPTIONS:
+ OPTIONS:
    -h      Help info
    -g      GUI option - can be "no-desktop"
    -p      Add package(s) to the build - can be one-package or "package1 package2 package3...." (should be confined to up to 10 packages)

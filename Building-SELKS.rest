@@ -65,15 +65,21 @@ The example above will build a SELKS Debian Wheezy 64 bit distro with kernel ver
  ./build-debian-live.sh -k 3.10.44 -p one-package
 
 The example above will build a SELKS Debian Wheezy 64 bit distro with kernel ver 3.10.44
-   and add the extra package named  "one-package" to the build.
+and add the extra package named  "one-package" to the build.
+
+::
+
+ ./build-debian-live.sh -k 3.9.0 -g no-desktop -p one-package
+
+The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.9.0
+and add the extra package named  "one-package" to the build.
    
-   ./build-debian-live.sh -k 3.9.0 -g no-desktop -p one-package
-   The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.9.0
-   and add the extra package named  "one-package" to the build.
-   
-   ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
-   The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.14.10
-   and add the extra packages named  "package1", "package2", "package3" to the build.
+::
+
+ ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
+
+The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.14.10
+and add the extra packages named  "package1", "package2", "package3" to the build.
 
 If you wish to do a subsequent build you need first to remove the
 output directory before starting a new build: ::

@@ -39,35 +39,35 @@ SELKS build your own ISO options: ::
    -g      GUI option - can be "no-desktop"
    -p      Add package(s) to the build - can be one-package or "package1 package2 package3...." (should be confined to up to 10 packages)
    -k      Kernel option - can be the stable standard version of the kernel you wish to deploy - 
-           aka "3.8" or "3.10" or "3.15.1" 
+           aka "3.8" or "3.10" or "3.15.6" 
+           
+           More info on kernel versions and support:
+           https://www.kernel.org/
+           https://www.kernel.org/category/releases.html
            
    By default no options are required. The options presented here are if you wish to enable/disable/add components.
    By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel ver 3.2.
    
-   Example: 
+   EXAMPLE (default): 
    ./build-debian-live.sh 
-   ./build-debian-live.sh -k 3.15.3 
-   ./build-debian-live.sh -k 3.10.44 -p one-package
-   ./build-debian-live.sh -k 3.9.0 -g no-desktop -p one-package
-   ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
+   The example above (is the default) will build a SELKS standard Debian Wheezy 64 bit distro (with kernel ver 3.2)
    
-    
-   By default no options are required. The options presented here are if you wish to enable/disable/add components.
-   By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel version 3.2.
-
-You could also use: ::
-
-./build-debian-live.sh -g no-desktop
-
-That will build the same ISO but without any GUI/Desktop environment.
-The benefit is smaller size of the ISO.
-
-You could also use: ::
-
-./build-debian-live.sh -g no-desktop -k 3.15.2
-
-That will build the same ISO without any GUI/Desktop environment and with kernel version 3.15.2
-The benefit is smaller size of the ISO and the latest (or different version) kernel.
+   EXAMPLE (customizations): 
+   
+   ./build-debian-live.sh -k 3.15.6 
+   The example above will build a SELKS Debian Wheezy 64 bit distro with kernel ver 3.15.6
+   
+   ./build-debian-live.sh -k 3.10.44 -p one-package
+   The example above will build a SELKS Debian Wheezy 64 bit distro with kernel ver 3.10.44
+   and add the extra package named  "one-package" to the build.
+   
+   ./build-debian-live.sh -k 3.9.0 -g no-desktop -p one-package
+   The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.9.0
+   and add the extra package named  "one-package" to the build.
+   
+   ./build-debian-live.sh -k 3.14.10 -g no-desktop -p "package1 package2 package3"
+   The example above will build a SELKS Debian Wheezy 64 bit distro, no desktop with kernel ver 3.14.10
+   and add the extra packages named  "package1", "package2", "package3" to the build.
 
 If you wish to do a subsequent build you need first to remove the
 output directory before starting a new build: ::

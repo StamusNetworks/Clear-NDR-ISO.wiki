@@ -48,7 +48,7 @@ SELKS build your own ISO options: ::
    By default no options are required. The options presented here are if you wish to enable/disable/add components.
    By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel ver 3.2.
    
-   EXAMPLE (default): ::
+EXAMPLE (default): ::
 
  ./build-debian-live.sh 
 

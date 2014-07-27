@@ -34,6 +34,7 @@ usage: ./build-debian-live.sh options
 
 SELKS build your own ISO options: ::
 
+ RUN ON DEBIAN WHEEZY ONLY
  OPTIONS:
    -h      Help info
    -g      GUI option - can be "no-desktop"

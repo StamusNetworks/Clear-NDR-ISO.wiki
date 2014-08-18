@@ -6,7 +6,7 @@ Prerequisite
 
 You need a Debian Wheezy with a decent internet access. Building a
 SELKS ISO will require the download of a complete system. You will also need
-around 5 Go of space in the build directory.
+around 5 GB of space in the build directory.
 
 Get the sources and prepare the system
 --------------------------------------

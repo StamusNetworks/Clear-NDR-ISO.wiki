@@ -49,13 +49,19 @@ SELKS build your own ISO options: ::
    By default no options are required. The options presented here are if you wish to enable/disable/add components.
    By default SELKS will be build with a standard Debian Wheezy 64 bit distro and kernel ver 3.2.
    
-EXAMPLE (default): ::
+EXAMPLE (default):
+******************
+
+::
 
  ./build-debian-live.sh 
 
 The example above (is the default) will build a SELKS standard Debian Wheezy 64 bit distro (with kernel ver 3.2)
    
-EXAMPLE (customizations): ::
+EXAMPLE (customizations):
+******************
+
+::
 
  ./build-debian-live.sh -k 3.15.6 
 
@@ -91,3 +97,6 @@ If you plan to build SELKS multiple time you will gain time and spare bandwidth 
 
  LB_CONFIG_OPTIONS="--apt-http-proxy http://localhost:3142/" ./build-debian-live.sh
 
+In a similar way, you could specify a mirror: ::
+
+ LB_CONFIG_OPTIONS="--mirror-binary http://mirror/debian/ --mirror-binary-security http://mirror/debian-security/ --mirror-binary-backports http://mirror/debian-backports/" ./build-debian-live.sh

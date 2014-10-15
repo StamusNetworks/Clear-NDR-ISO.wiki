@@ -17,7 +17,7 @@ Suricata is build with dropping privileges capability.
 Suricata (2.1beta1 at the moment of this release) is installed and configured with the following
 Suricata Configuration: ::
 
-This is Suricata version 2.1beta1 RELEASE
+ This is Suricata version 2.1beta1 RELEASE
 Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON 
 SIMD support: none
 Atomic intrisics: 1 2 4 8 byte(s)
@@ -27,7 +27,7 @@ compiled with -fstack-protector
 compiled with _FORTIFY_SOURCE=2
 L1 cache line size (CLS)=64
 compiled with LibHTP v0.5.15, linked against LibHTP v0.5.15
-Suricata Configuration:
+ Suricata Configuration:
   AF_PACKET support:                       yes
   PF_RING support:                         no
   NFQueue support:                         yes
@@ -59,7 +59,7 @@ Suricata Configuration:
   Profiling locks enabled:                 no
   Coccinelle / spatch:                     no
 
-Generic build parameters:
+ Generic build parameters:
   Installation prefix (--prefix):          /usr
   Configuration directory (--sysconfdir):  /etc/suricata/
   Log directory (--localstatedir) :        /var/log/suricata/

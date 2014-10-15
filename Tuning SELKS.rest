@@ -18,9 +18,9 @@ Suricata (2.1beta1 at the moment of this release) is installed and configured wi
 Suricata Configuration: ::
 
  This is Suricata version 2.1beta1 RELEASE
- Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 
-
- HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON 
+ Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT 
+ LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HAVE_LUA 
+ HAVE_LUAJIT HAVE_LIBJANSSON 
  SIMD support: none
  Atomic intrisics: 1 2 4 8 byte(s)
  64-bits, Little-endian architecture

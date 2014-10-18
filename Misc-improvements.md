@@ -6,3 +6,5 @@ You can do that by starting a terminal and then tape:
 ```bash
 sudo aptitude install virtualbox-guest-utils
 ```
+
+You can now reboot the system and you will get fullscreen capability on the restarted SELKS.

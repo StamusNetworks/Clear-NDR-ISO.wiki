@@ -78,11 +78,7 @@ Elasticsearch and Logstash
 --------------------------
 
 Elasticsearch and Logstash use the default configuration settings and directories 
-with only the following changes/additions for Elasticsearch in ``/etc/default/elasticsearch`` ::
-
- JAVA_HOME=/opt/selks/java-oracle/jdk1.7.0_55/
-
-and in ``/etc/elasticsearch/elasticsearch.yml`` ::
+with only the following changes/additions for Elasticsearch in ``/etc/elasticsearch/elasticsearch.yml`` ::
 
  bootstrap.mlockall: true
  discovery.zen.ping.multicast.enabled: false

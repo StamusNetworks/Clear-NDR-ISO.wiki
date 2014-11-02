@@ -1,5 +1,7 @@
 SELKS comes with ready to use Kibana dashboards.  
-Those are in a package called  `kibana-dashboards-stamus`. The package is created form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates)  :
+
+Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is created form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
+SELKS packages are easy to find:
 >
 root@SELKS:~# apt-cache search stamus  
 **kibana-dashboards-stamus** - Kibana dashboard templates.  
@@ -24,7 +26,9 @@ apt-get update && apt-get upgrade
 rm /etc/kibana/dashboards-loaded
 /etc/init.d/kibana-dashboards-stamus start
 ```
-NOTE: Please make sure elasticsearch is running in order to update/reload the kibana dashboards.
+NOTE: Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
+
+The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden with.
 
 
 

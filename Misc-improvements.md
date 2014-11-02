@@ -7,7 +7,7 @@ apt-get install build-essential module-assistant
 m-a prepare
 ```
 
-Click on Install Guest Additions… from the Devices menu
+Click on **_Install Guest Additions_**… from the **_Devices menu_**
 Run 
 
 ```bash

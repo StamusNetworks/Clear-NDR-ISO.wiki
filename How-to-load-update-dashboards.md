@@ -39,7 +39,7 @@ rm /etc/kibana/dashboards-loaded
 
 **NOTE:** Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
-The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden with.
+The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden during following the instructions above.
 
 
 

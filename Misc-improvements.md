@@ -1,6 +1,6 @@
 ## Getting fullscreen for Virtualbox users
 
-If you have installed the desktop version of SELKS on a virtual machine, you may want to access to virtualbox features such as fullscreen display. To do so, you simply need to install `virtualbox-guest-utils`.
+If you have installed the desktop version of SELKS on a virtual machine(VBox), you may want to access to virtualbox features such as fullscreen display. To do so, you simply need to install the following : 
 
 You can do that by starting a terminal and then tape:
 ```bash

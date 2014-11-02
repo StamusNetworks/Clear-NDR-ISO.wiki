@@ -8,7 +8,7 @@ m-a prepare
 ```
 
 Click on **_Install Guest Additions_**… from the **_Devices menu_**
-Run 
+In terminal run:
 
 ```bash
 sh /media/cdrom/VBoxLinuxAdditions.run

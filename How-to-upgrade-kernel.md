@@ -16,7 +16,7 @@ root@SELKS:~#
 
 **NOTE:** All SELKS packages by Stamus Networks are using the Debian packaging standard and routines. There are no custom modifications to the kernel. It is just packaged for your convenience.
 
-To upgrade your kernel ([to the latest long term supported kernel](https://www.kernel.org/category/releases.html)) you can simply for example do:  
+To upgrade your kernel ([to the latest longterm supported kernel](https://www.kernel.org/category/releases.html)) you can simply for example do:  
 
 ```bash
 apt-get install linux-libc-dev linux-firmware-image-3.14.23-stamus linux-headers-3.14.23-stamus linux-image-3.14.23-stamus linux-image-3.14.23-stamus-dbg

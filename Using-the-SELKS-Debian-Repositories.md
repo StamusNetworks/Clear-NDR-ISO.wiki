@@ -1,0 +1,1 @@
+If you are not running SELKS but would like to use the SELKS repositories for kernel,Suricata, libhtp, kibana dashboards..so on you can do so [as explained here](https://www.stamus-networks.com/2014/10/28/using-stamus-networks-debian-repositories/).  

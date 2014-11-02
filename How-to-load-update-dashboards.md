@@ -25,7 +25,13 @@ In order to update the Kibana dashboards you need to do the following:
 apt-get update && apt-get upgrade
 rm /etc/kibana/dashboards-loaded
 /etc/init.d/kibana-dashboards-stamus start
+```  
+This would also work:  
+```bash
+rm /etc/kibana/dashboards-loaded
+apt-get update && apt-get upgrade
 ```
+
 NOTE: Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
 The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden with.

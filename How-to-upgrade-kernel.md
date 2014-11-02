@@ -25,7 +25,7 @@ apt-get install linux-libc-dev linux-firmware-image-3.14.23-stamus linux-headers
 
 Usually this could be sufficient:  
 ```bash
-apt-get install linux-libc-dev linux-firmware-image-3.14.23-stamus linux-headers-3.14.23-stamus linux-image-3.14.23-stamus linux-image-3.14.23-stamus-dbg
+apt-get install linux-headers-3.14.23-stamus linux-image-3.14.23-stamus  
 ```
 
 reboot and then verify:

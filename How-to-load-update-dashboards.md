@@ -1,6 +1,6 @@
 SELKS comes with ready to use Kibana dashboards.  
 
-Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is created form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
+Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
 SELKS packages are easy to find:
 >
 root@SELKS:~# apt-cache search stamus  

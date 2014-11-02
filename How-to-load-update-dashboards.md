@@ -1,5 +1,5 @@
 SELKS comes with ready to use Kibana dashboards.  
-Those are in a package called  `kibana-dashboards-stamus`  :
+Those are in a package called  `kibana-dashboards-stamus`. The package is created form the GitHub repository located here - https://github.com/pevma/Suricata-Logstash-Templates  :
 >
 root@SELKS:~# apt-cache search stamus  
 **kibana-dashboards-stamus** - Kibana dashboard templates.  
@@ -17,9 +17,14 @@ root@SELKS:~#
 
 **NOTE:** All SELKS packages by Stamus Networks are using the Debian packaging standard and routines. There are no custom modifications. It is just that the software is packaged for your convenience.
 
+In order to update the Kibana dashboards you need to do the following:  
 
-
-
+```bash
+apt-get update && apt-get upgrade
+rm /etc/kibana/dashboards-loaded
+/etc/init.d/kibana-dashboards-stamus start
+```
+NOTE: Please make sure elasticsearch is running in order to update/reload the kibana dashboards.
 
 
 

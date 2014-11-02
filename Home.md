@@ -7,6 +7,7 @@ Welcome to the SELKS wiki!
 * [[SELKS upgrades]]
 * [[How to load/update dashboards]]
 * [[How to upgrade kernel]]
+* [[Using the SELKS Debian Repositories]]
 
 ## Developer documentation
 

@@ -1,5 +1,5 @@
 SELKS comes with ready to use Kibana dashboards.  
-Those are in a package called  `kibana-dashboards-stamus`. The package is created form the GitHub repository located here <https://github.com/pevma/Suricata-Logstash-Templates>  :
+Those are in a package called  `kibana-dashboards-stamus`. The package is created form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates)  :
 >
 root@SELKS:~# apt-cache search stamus  
 **kibana-dashboards-stamus** - Kibana dashboard templates.  

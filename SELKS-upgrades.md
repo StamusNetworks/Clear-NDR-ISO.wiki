@@ -5,4 +5,4 @@ To upgrade your SELKS, you can simply do:
 ```bash
 apt-get update && apt-get dist-upgrade
 ```
-It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly.
+It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly. So answer yes when you are asked for file overwrite might be a good idea.

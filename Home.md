@@ -5,7 +5,7 @@ Welcome to the SELKS wiki!
 * [[Misc improvements]]
 * [[Running SELKS in production]]
 * [[SELKS upgrades]]
-* [[How to load/update dashboards]]
+* [[How to load orupdate dashboards]]
 * [[How to upgrade kernel]]
 * [[Using the SELKS Debian Repositories]]
 

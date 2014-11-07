@@ -13,7 +13,14 @@ This would also work:
 ```bash
 rm /etc/kibana/dashboards-loaded
 apt-get update && apt-get upgrade
-```  
+```
+
+If you only want to upgrade ``kibana-dashboards-stamus``, you can run:
+```bash
+rm /etc/kibana/dashboards-loaded
+apt-get update && apt-get install kibana-dashboards-stamus
+```
+
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash
 rm /etc/kibana/dashboards-loaded

@@ -23,7 +23,7 @@ rm /etc/kibana/dashboards-loaded
 apt-get update && apt-get install kibana-dashboards-stamus
 ```
 
-### Reset dashboards to default one
+### Reset dashboards to default ones
 
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash

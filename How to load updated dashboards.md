@@ -2,6 +2,8 @@ SELKS comes with ready to use Kibana dashboards.
 
 Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
 
+## Update dashboards
+
 In order to update the Kibana dashboards you need to do the following:  
 
 ```bash
@@ -20,6 +22,8 @@ If you only want to upgrade ``kibana-dashboards-stamus``, you can run:
 rm /etc/kibana/dashboards-loaded
 apt-get update && apt-get install kibana-dashboards-stamus
 ```
+
+## Reset dashboards to default one
 
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash

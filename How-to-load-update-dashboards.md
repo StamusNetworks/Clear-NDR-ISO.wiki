@@ -5,19 +5,19 @@ Those are in a package called  `kibana-dashboards-stamus` and are aiming at prov
 In order to update the Kibana dashboards you need to do the following:  
 
 ```bash
-# apt-get update && apt-get upgrade
-# rm /etc/kibana/dashboards-loaded
-# /etc/init.d/kibana-dashboards-stamus start
+apt-get update && apt-get upgrade
+rm /etc/kibana/dashboards-loaded
+/etc/init.d/kibana-dashboards-stamus start
 ```  
 This would also work:  
 ```bash
-# rm /etc/kibana/dashboards-loaded
-# apt-get update && apt-get upgrade
+rm /etc/kibana/dashboards-loaded
+apt-get update && apt-get upgrade
 ```  
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash
-# rm /etc/kibana/dashboards-loaded
-# /etc/init.d/kibana-dashboards-stamus start
+rm /etc/kibana/dashboards-loaded
+/etc/init.d/kibana-dashboards-stamus start
 ```  
 
 **NOTE:** Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  

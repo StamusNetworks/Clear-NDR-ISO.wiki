@@ -50,7 +50,7 @@ Reboot. To verify you can use the following:
 
     root@SELKS:~# ethtool -k eth3
     Features for eth3:
-    rx-checksumming: off
+    rx-checksumming: **off**
     tx-checksumming: off
     	tx-checksum-ipv4: off [fixed]
     	tx-checksum-unneeded: off [fixed]

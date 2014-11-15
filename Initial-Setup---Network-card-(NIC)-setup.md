@@ -8,7 +8,7 @@ You can check the current status if a particular interface using `ethtool`:
 `ehtool -k eth3`  
 
 # Non boot persistent
-Disabling NIC offloading is a must when doing IDS/IPS. You can disable the NIC offloading one time (**non boot persistent**) like so -> if your sniffing interface is for example `eth3` you could do the following:  
+Disabling NIC offloading **is a must** when doing IDS/IPS. You can disable the NIC offloading one time (**non boot persistent**) like so -> if your sniffing interface is for example `eth3` you could do the following:  
 
 
     root@SELKS:~# /opt/selks/Scripts/Setup/reconfigure-listening-interface_stamus.sh 
@@ -46,7 +46,44 @@ To do a **boot persistent** disabling of the NIC offloading features on SELKS yo
 
 
 The script `idps-interface-tuneup_stamus` is already located in `/etc/network/if-up.d/`
-Reboot to verify.
+Reboot. To verify you can use the following:  
+    root@SELKS:~# ethtool -k eth3
+    Features for eth3:
+    rx-checksumming: off
+    tx-checksumming: off
+    	tx-checksum-ipv4: off [fixed]
+    	tx-checksum-unneeded: off [fixed]
+    	tx-checksum-ip-generic: off
+    	tx-checksum-ipv6: off [fixed]
+    	tx-checksum-fcoe-crc: off [fixed]
+    	tx-checksum-sctp: off [fixed]
+    scatter-gather: off
+    	tx-scatter-gather: off
+    	tx-scatter-gather-fraglist: off [fixed]
+    tcp-segmentation-offload: off
+    	tx-tcp-segmentation: off
+    	tx-tcp-ecn-segmentation: off [fixed]
+    	tx-tcp6-segmentation: off [fixed]
+    udp-fragmentation-offload: off [fixed]
+    generic-segmentation-offload: off
+    generic-receive-offload: off
+    large-receive-offload: off [fixed]
+    rx-vlan-offload: off
+    tx-vlan-offload: off [fixed]
+    ntuple-filters: off [fixed]
+    receive-hashing: off [fixed]
+    highdma: off [fixed]
+    rx-vlan-filter: on [fixed]
+    vlan-challenged: off [fixed]
+    tx-lockless: off [fixed]
+    netns-local: off [fixed]
+    tx-gso-robust: off [fixed]
+    tx-fcoe-segmentation: off [fixed]
+    fcoe-mtu: off [fixed]
+    tx-nocache-copy: on
+    loopback: off [fixed]
+    root@SELKS:~# 
+
 
 That's it.
 

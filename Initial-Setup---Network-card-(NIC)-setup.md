@@ -7,7 +7,7 @@ You need to disable all offloading on the sniffing network card in order for the
 You can check the current status if a particular interface using `ethtool`:  
 `ehtool -k eth3`  
 
-# Non boot persistent
+# Step 1
 Disabling NIC offloading **is a must** when doing IDS/IPS. You can disable the NIC offloading one time (**non boot persistent**) like so -> if your sniffing interface is for example `eth3` you could do the following:  
 
 
@@ -26,7 +26,7 @@ Disabling NIC offloading **is a must** when doing IDS/IPS. You can disable the N
 
 The script will continue to do some extra tasks and call other scripts for execution. When done you will be presented with some statistics of what was done.You can run the script multiple times - there is no problem. 
 
-# Boot persistent
+# Step 2
 To do a **boot persistent** disabling of the NIC offloading features on SELKS you should make sure your `/etc/network/interfaces` looks like so (example eth3 is the sniffing interface):  
 
      root@SELKS:~# cat /etc/network/interfaces 

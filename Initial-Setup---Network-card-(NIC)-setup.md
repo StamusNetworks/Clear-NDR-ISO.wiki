@@ -24,21 +24,24 @@ The script will continue to do some extra tasks and call other scripts for execu
   
 To do a boot persistent disabling of the NIC offloading features on SELKS you should make sure your `/etc/network/interfaces` looks like so (example eth3 is the sniffing interface):  
 
->
- root@SELKS:~# cat /etc/network/interfaces 
+     root@SELKS:~# cat /etc/network/interfaces 
+    
+     # This file describes the network interfaces available on your system
+     # and how to activate them. For more information, see interfaces(5).
+    
+     # The loopback network interface
+     auto lo
+     iface lo inet loopback
+    
+     auto eth3
+     iface eth3 inet manual
+         pre-up ifconfig $IFACE up
+         post-down ifconfig $IFACE down
+         post-up /etc/network/if-up.d/idps-interface-tuneup_stamus
 
- # This file describes the network interfaces available on your system
- # and how to activate them. For more information, see interfaces(5).
 
- # The loopback network interface
- auto lo
- iface lo inet loopback
+The script `idps-interface-tuneup_stamus` is already located in `/etc/network/if-up.d/`
+Reboot to verify.
 
- auto eth3
- iface eth3 inet manual
-     pre-up ifconfig $IFACE up
-     post-down ifconfig $IFACE down
-     post-up /etc/network/if-up.d/idps-interface-tuneup_stamus
-
-
+That's it.
 

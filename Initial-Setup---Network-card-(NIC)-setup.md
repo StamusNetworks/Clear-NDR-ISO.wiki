@@ -5,6 +5,7 @@ The package is called `selks-scripts-stamus` and is already pre-installed on SEL
 
 Disabling NIC offloading is a must when doing IDS/IPS. You can disable the NIC offloading one time (non boot persistent) like so -> if your sniffing interface is for example `eth3` you could do the following:  
 
+>
 root@SELKS:~# /opt/selks/Scripts/Setup/reconfigure-listening-interface_stamus.sh 
 
 Please supply a network interface for inspection (mirror or inbound)
@@ -23,20 +24,21 @@ The script will continue to do some extra tasks and call other scripts for execu
   
 To do a boot persistent disabling of the NIC offloading features on SELKS you should make sure your `/etc/network/interfaces` looks like so (example eth3 is the sniffing interface):  
 
-> root@SELKS:~# cat /etc/network/interfaces 
+>
+ root@SELKS:~# cat /etc/network/interfaces 
 
-> # This file describes the network interfaces available on your system
-> # and how to activate them. For more information, see interfaces(5).
+ # This file describes the network interfaces available on your system
+ # and how to activate them. For more information, see interfaces(5).
 
-> # The loopback network interface
-> auto lo
-> iface lo inet loopback
+ # The loopback network interface
+ auto lo
+ iface lo inet loopback
 
-> auto eth3
-> iface eth3 inet manual
->     pre-up ifconfig $IFACE up
->     post-down ifconfig $IFACE down
->     post-up /etc/network/if-up.d/idps-interface-tuneup_stamus
+ auto eth3
+ iface eth3 inet manual
+     pre-up ifconfig $IFACE up
+     post-down ifconfig $IFACE down
+     post-up /etc/network/if-up.d/idps-interface-tuneup_stamus
 
 
 

@@ -7,16 +7,16 @@ Disabling NIC offloading is a must when doing IDS/IPS. You can disable the NIC o
 
 >
 root@SELKS:~# /opt/selks/Scripts/Setup/reconfigure-listening-interface_stamus.sh 
-
+>
 Please supply a network interface for inspection (mirror or inbound)
 Example - eth1
-
+>
 The script will make adjustments for(or in): 
     1) the interface provided
     2) kernel tuning
 INTERFACE: 
 eth3
-
+>
 The supplied network interface is:  eth3  
 
 The script will continue to do some extra tasks and call other scripts for execution. When done you will be presented with some statistics of what was done.You can run the script multiple times - there is no problem. 

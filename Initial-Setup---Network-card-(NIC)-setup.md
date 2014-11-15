@@ -12,8 +12,8 @@ Please supply a network interface for inspection (mirror or inbound)
 Example - eth1
 >
 The script will make adjustments for(or in): 
-    1) the interface provided
-    2) kernel tuning
+>    1) the interface provided
+>    2) kernel tuning
 INTERFACE: 
 eth3
 >

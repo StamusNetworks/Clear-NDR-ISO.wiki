@@ -1,7 +1,7 @@
-SELKS comes with a few ready to use sniffing interface tune up scripts located at  
+SELKS comes with a few ready to use scripts located (packaged as `selks-scripts-stamus` and already pre-installed) at:  
 > /opt/selks/Scripts
 
-The package is called `selks-scripts-stamus` and is already pre-installed on SELKS.
+Some of the scripts include sniffing interface tune up - mainly disable NIC offloading.
 
 Disabling NIC offloading is a must when doing IDS/IPS. You can disable the NIC offloading one time (non boot persistent) like so -> if your sniffing interface is for example `eth3` you could do the following:  
 

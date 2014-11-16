@@ -45,8 +45,10 @@ To do a **boot persistent** disabling of the NIC offloading features on SELKS yo
          post-up /etc/network/if-up.d/idps-interface-tuneup_stamus
 
 
-The script `idps-interface-tuneup_stamus` is part of the `selks-scripts-stamus` package bundle of scripts and is already pre-installed and located in `/etc/network/if-up.d/`
-Reboot. To verify you can use the following:  
+The script `idps-interface-tuneup_stamus` is part of the `selks-scripts-stamus` package bundle of scripts and is already pre-installed and located in `/etc/network/if-up.d/`   
+
+Reboot.  
+To verify you can use the following:  
 
     root@SELKS:~# ethtool -k eth3
     Features for eth3:

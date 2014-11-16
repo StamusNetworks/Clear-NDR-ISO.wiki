@@ -1,4 +1,4 @@
-SELKS comes with a few ready to use scripts located (packaged as `selks-scripts-stamus` and already pre-installed) at:  
+SELKS comes with a few ready to use admin/support scripts located (packaged as `selks-scripts-stamus` and already pre-installed) at:  
 > /opt/selks/Scripts
 
 Some of the scripts include sniffing interface tune up - mainly disable NIC offloading.  

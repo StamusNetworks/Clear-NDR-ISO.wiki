@@ -8,6 +8,8 @@ Welcome to the SELKS wiki!
 * [[How to load or update dashboards]]
 * [[How to upgrade kernel]]
 * [[Using the SELKS Debian Repositories]]
+
+* [[Initial Setup]]
 * [[Initial Setup - Network card (NIC) setup]]
 
 ## Developer documentation

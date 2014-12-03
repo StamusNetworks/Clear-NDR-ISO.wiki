@@ -76,10 +76,12 @@ Suricata Configuration: ::
 Suricata Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on. Some quick recommendations for better performance on high speed traffic you could consider are adjusting the below values(in `/etc/suricata/suricata.yaml`):
+There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on.  
+
+Some quick recommendations for better performance on high speed traffic you could consider are adjusting the below values(in `/etc/suricata/suricata.yaml`):
 
 - increase the default `stream.memcap` and `stream.reassembly.memcap` values
-- decrease the default flow-timeouts (at least for TCP)
+- decrease the default ``flow-timeouts:`` (at least for TCP)
 - set ``checksum-validation: no``
 - increase ``max-pending-packets`` value
 - increase the number of threads that you use (for SELKS the default runmode is AF_PACKET, you could also consider PF_RING)
@@ -116,6 +118,25 @@ with only the following changes/additions for Elasticsearch in ``/etc/elasticsea
 
  indices.memory.index_buffer_size: 25%
  index.refresh_interval: 20s
+
+Elasticsearch Tuning Considerations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in millins of events per day on a high speed network IDS/IPS-ing and can the SELKS default values must be adjusted accordingly.  
+
+Some quick recommendations for better performance could be:
+
+- increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch` for example: ::
+
+ ES_HEAP_SIZE=8g
+ MAX_LOCKED_MEMORY=unlimited
+
+If you have the memory  - optimal config settings for a standalone elasticsearch in SELKS configuration could be: ::
+
+ ES_HEAP_SIZE=32g
+ MAX_LOCKED_MEMORY=unlimited
+
+Please not you will need at least 64G RAM for that set up just for Elasticsearch.
 
 Logrotate
 ---------

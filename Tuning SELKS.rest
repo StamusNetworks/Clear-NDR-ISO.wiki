@@ -147,7 +147,8 @@ There is much MUCH more to tuning Elasticsearch than just changing those values.
 - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
 
 **NOTE:**
-Elasticsearch [recommends using Oracle JAVA] (https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---JAVA)
+`Debian live <http://live.debian.net/>`_
+Elasticsearch `recommends using Oracle JAVA <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---JAVA>`_
 
 Logrotate
 ---------

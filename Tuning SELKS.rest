@@ -124,19 +124,26 @@ Elasticsearch Tuning Considerations
 
 When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in millins of events per day on a high speed network IDS/IPS-ing and can the SELKS default values must be adjusted accordingly.  
 
-Some quick recommendations for better performance could be:
+Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch`(add to the bottom of it) for example: ::
 
-- increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch` for example: ::
 
- ES_HEAP_SIZE=8g
+ ES_HEAP_SIZE=8g  
  MAX_LOCKED_MEMORY=unlimited
 
-If you have the memory  - optimal config settings for a standalone elasticsearch in SELKS configuration could be: ::
+If you have the memory  - optimal mem config settings for a one node elasticsearch in SELKS configuration could be: ::
 
- ES_HEAP_SIZE=32g
+
+ ES_HEAP_SIZE=30g
  MAX_LOCKED_MEMORY=unlimited
 
-Please not you will need at least 64G RAM for that set up just for Elasticsearch.
+Please not you will need at least 60G RAM for that set up just for Elasticsearch.
+
+There is much MUCH more to tuning Elasticsearch than just changing those values. Elasticsearch is a powerful and wonderful Open Source application and much more is needed to be able to understand it and tune it properly. Here are some basic recommendation links:  ::
+
+- http://www.elasticsearch.org/guide/en/elasticsearch/guide/current/heap-sizing.html
+- http://www.elasticsearch.org/guide/en/elasticsearch/guide/current/deploy.html
+- https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
+
 
 Logrotate
 ---------

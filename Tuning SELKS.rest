@@ -73,6 +73,32 @@ Suricata Configuration: ::
    GCC Profile enabled:                     no
 
 
+Suricata Tuning Considerations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS (or any IDS/IPS in general) - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on. Some recommendations for better performance on high speed traffic you could consider are adjusting the below values(in suricata.yaml):
+
+- increase the default `stream.memcap` and `stream.reassembly.memcap` values
+- decrease the default flow-timeouts (at least for TCP)
+- set ``checksum-validation: no``
+- increase ``max-pending-packets`` value
+- increase the number of threads that you use
+- increase ``request-body-limit:`` and ``response-body-limit:`` 
+
+and further more:
+
+- disable NIC offloading
+
+For a more thorough reading you could use those articles below:
+
+- http://pevma.blogspot.se/2013/12/suricata-and-grand-slam-of-open-source.html
+- http://pevma.blogspot.se/2014/03/suricata-prepearing-10gbps-network.html
+- https://home.regit.org/2012/07/suricata-to-10gbps-and-beyond/
+
+plus for more information on ``what and how`` you are highly advised to refer to the Suricata's wiki page:
+
+- https://redmine.openinfosecfoundation.org/projects/suricata
+
 
 Elasticsearch and Logstash
 --------------------------

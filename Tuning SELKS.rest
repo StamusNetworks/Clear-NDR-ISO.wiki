@@ -76,14 +76,14 @@ Suricata Configuration: ::
 Suricata Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS (or any IDS/IPS in general) - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on. Some recommendations for better performance on high speed traffic you could consider are adjusting the below values(in suricata.yaml):
+There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on. Some recommendations for better performance on high speed traffic you could consider are adjusting the below values(in suricata.yaml):
 
 - increase the default `stream.memcap` and `stream.reassembly.memcap` values
 - decrease the default flow-timeouts (at least for TCP)
 - set ``checksum-validation: no``
 - increase ``max-pending-packets`` value
-- increase the number of threads that you use
-- increase ``request-body-limit:`` and ``response-body-limit:`` 
+- increase the number of threads that you use (for SELKS the default runmode is AF_PACKET, you could also consider PF_RING)
+- increase the ``request-body-limit:`` and ``response-body-limit:`` values
 
 and further more:
 

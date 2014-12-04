@@ -79,7 +79,7 @@ There are a number of things that do come into consideration and do require copi
 
 Some quick recommendations for better performance on high speed traffic you could consider are adjusting the below values(in `/etc/suricata/suricata.yaml`):
 
-- increase the default `stream.memcap` and `stream.reassembly.memcap` values
+- increase the default ``stream:`` ``memcap:`` and ``stream:`` ``reassembly:`` ``memcap:`` values
 - decrease the default ``flow-timeouts:`` (at least for TCP)
 - set ``checksum-validation: no``
 - increase ``max-pending-packets`` value

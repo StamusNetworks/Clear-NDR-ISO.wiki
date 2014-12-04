@@ -12,10 +12,11 @@ Welcome to the SELKS wiki!
 * [[How to load or update dashboards]]
 * [[How to upgrade kernel]]
 * [[Using the SELKS Debian Repositories]]  
+* [[Tuning SELKS]]
 
 ## Developer documentation
 
 * [[Building SELKS]]
-* [[Tuning SELKS]]
+
 
 

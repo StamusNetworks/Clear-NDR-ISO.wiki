@@ -152,8 +152,7 @@ There is much MUCH more to tuning Elasticsearch than just changing those values.
 **NOTE:**
 Elasticsearch `recommends using Oracle JAVA <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---JAVA>`_
 
-**NOTE:**
-You can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data but correlate it to other systems logs as well - the pinnacle of it all.
+In general you can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data events but also correlate those to other systems logs as well - the pinnacle of it all.
 
 
 Logrotate

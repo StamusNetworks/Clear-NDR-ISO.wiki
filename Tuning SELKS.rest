@@ -122,6 +122,8 @@ with only the following changes/additions for Elasticsearch in ``/etc/elasticsea
 Elasticsearch Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+`Elasticsearch <http://www.elasticsearch.org/overview/elasticsearch> ` is capable of digesting of tens of thousands of logs per second and subsequently giving you the power of sorting, searching and filtering of billions of log entries seamlessly with the right set up/tuning.
+
 When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in dozens of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default values must be adjusted accordingly.  
 
 Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch`(add to the bottom of the file) for example: ::

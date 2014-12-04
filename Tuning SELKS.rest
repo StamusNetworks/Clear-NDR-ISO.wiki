@@ -89,7 +89,7 @@ Some quick recommendations for better performance on high speed traffic you coul
 
 and further more:
 
-- disable NIC offloading
+- `disable NIC offloading <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---Network-card-%28NIC%29-setup>`_
 
 For a more thorough reading you could use those articles below:
 

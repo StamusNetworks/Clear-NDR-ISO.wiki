@@ -127,7 +127,7 @@ Elasticsearch Tuning Considerations
 
 When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in dozens of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default values must be adjusted accordingly.  
 
-Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch`(add to the bottom of the file) for example: ::
+Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch` (add to the bottom of the file) for example: ::
 
 
  ES_HEAP_SIZE=8g  

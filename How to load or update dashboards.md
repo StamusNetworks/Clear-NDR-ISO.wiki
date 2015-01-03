@@ -2,6 +2,9 @@ SELKS comes with ready to use Kibana dashboards.
 
 Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
 
+**NOTE:**  
+For best user experience use with 1680 x 1050 screen resolution!! 
+
 ### Update dashboards
 
 In order to update the Kibana dashboards you need to do the following:  

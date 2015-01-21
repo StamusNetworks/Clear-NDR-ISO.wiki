@@ -6,6 +6,7 @@ Welcome to the SELKS wiki!
 
 ## User documentation
 
+* [[Upgrading SELKS]]
 * [[Misc improvements]]
 * [[Running SELKS in production]]
 * [[SELKS upgrades]]

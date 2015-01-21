@@ -1,5 +1,0 @@
-It is recommended that upgrading SELKS should be done in the following manner:
-
-``sudo apt-get update && sudo apt-get dist-upgrade``
-
-If there are additional steps needed to be executed form one release to another, they will be listed here.

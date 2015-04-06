@@ -9,3 +9,22 @@ root@SELKS:~# /opt/selks/Scripts/Java/setup-oracle-java_stamus.sh
 The script is part of the `selks-scripts-stamus` package of scripts and is already installed in SELKS.
 
 That's it.
+
+NOTE: This would install Java7 bydefault. If you would like to instal Java9 for example  this is how you do it:
+
+After you run:
+>
+root@SELKS:~# /opt/selks/Scripts/Java/setup-oracle-java_stamus.sh 
+
+you can do:
+>
+root@SELKS:~# apt-get install oracle-java9-installer
+
+After it is finished, add
+>
+JAVA_HOME=/usr/lib/jvm/java-9-oracle
+to your `/etc/default/elasticsearch`
+Then:
+>
+service elasticsearch restart
+Done.

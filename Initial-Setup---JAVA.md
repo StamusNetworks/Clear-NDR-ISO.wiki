@@ -27,4 +27,5 @@ to your `/etc/default/elasticsearch`
 Then:
 >
 service elasticsearch restart
+
 Done.

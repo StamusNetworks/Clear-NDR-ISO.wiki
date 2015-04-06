@@ -10,7 +10,7 @@ The script is part of the `selks-scripts-stamus` package of scripts and is alrea
 
 That's it.
 
-NOTE: This would install Java7 bydefault. If you would like to instal Java9 for example  this is how you do it:
+**NOTE:** This would install Java7 bydefault. If you would like to instal Java9 for example  this is how you do it:
 
 After you run:
 >

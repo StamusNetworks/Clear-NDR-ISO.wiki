@@ -23,6 +23,7 @@ root@SELKS:~# apt-get install oracle-java9-installer
 After it is finished, add
 >
 JAVA_HOME=/usr/lib/jvm/java-9-oracle
+
 to your `/etc/default/elasticsearch`
 Then:
 >

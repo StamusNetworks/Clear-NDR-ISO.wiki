@@ -10,7 +10,7 @@ The script is part of the `selks-scripts-stamus` package of scripts and is alrea
 
 That's it.
 
-**NOTE:** This would install Java7 by default. If you would like to instal Java9 for example  this is how you do it:
+**NOTE:** This would install Java7 by default. If you would like to instal Java8 for example  this is how you do it:
 
 After you run (you can skip this step if you have already done it once):
 >
@@ -18,15 +18,16 @@ root@SELKS:~# /opt/selks/Scripts/Java/setup-oracle-java_stamus.sh
 
 you can do:
 >
-root@SELKS:~# apt-get install oracle-java9-installer
+root@SELKS:~# apt-get install oracle-java8-installer
 
 After it is finished, add
 >
-JAVA_HOME=/usr/lib/jvm/java-9-oracle
+JAVA_HOME=/usr/lib/jvm/java-8-oracle
 
 to your `/etc/default/elasticsearch`
 Then:
 >
 service elasticsearch restart
+service logstash restart
 
 Done.

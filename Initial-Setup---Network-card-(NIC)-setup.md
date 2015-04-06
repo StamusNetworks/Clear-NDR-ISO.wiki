@@ -27,7 +27,7 @@ Disabling NIC offloading **is a must** when doing IDS/IPS. You can disable the N
 The script will continue to do some extra tasks and call other scripts for execution. When done you will be presented with some statistics of what was done.You can run the script multiple times - there is no problem. 
 
 # Step 2
-**NOTE:** This is already implemented in SELKS. There is no need to do further editing - however it is explained here for the prpose of documenting it and for describing the process if you would like to change/adjust it.
+**NOTE:** This is already implemented in SELKS. There is no need to do further editing - however it is explained here for the purpose of documenting it and for describing the process if you would like to change/adjust it.
 
 
 To do a **boot persistent** disabling of the NIC offloading features on SELKS you should make sure your `/etc/network/interfaces` looks like so (example `eth3` is the sniffing interface):  

@@ -12,7 +12,7 @@ That's it.
 
 **NOTE:** This would install Java7 by default. If you would like to instal Java9 for example  this is how you do it:
 
-After you run:
+After you run (you can skip this step if you have already done it once):
 >
 root@SELKS:~# /opt/selks/Scripts/Java/setup-oracle-java_stamus.sh 
 

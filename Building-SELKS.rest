@@ -5,9 +5,8 @@ Prerequisite
 ------------
 
 **NOTE:**  
-You can build SELKS from scratch with your choice of base OS:
+You can build SELKS from scratch with a choice of a base OS:
  * Debian Wheezy 
-or 
  * Debian Jessie 
 based OS distribution. This article describes the process for Debian Wheezy. If you would like to build a SELKS distribution based on Debian Jessie (kernel 3.16 by default) the steps are the same as explained in this article with the only difference being in the ``Get source from git`` section below.
 

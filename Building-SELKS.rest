@@ -4,8 +4,7 @@ Build a SELKS ISO
 Prerequisite
 ------------
 
-**NOTE:**  
-You can build SELKS either as a 
+**NOTE:**  You can build SELKS either as a   
  - Debian Wheezy or as a 
  - Debian Jessie 
 based OS distribution. This article describes the process for Debian Wheezy. If you would like to build a SELKS distribution based on Debian Jessie (kernel 3.16 by default) the steps are the same as explained in this article with the only difference being in the ``Get source from git`` section below.

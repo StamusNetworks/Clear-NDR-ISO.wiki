@@ -4,7 +4,10 @@ Build a SELKS ISO
 Prerequisite
 ------------
 
-NOTE: You can build SELKS either as a Debian Wheezy or as a Jessie based OS distribution. This article describes the process fro Debian Wheezy. If you would like to build a SELKS distribution based on Debian Jessie (kernel 3.16 by default) the steps are the same with the only difference explained in the ``Get source from git`` section below.
+**NOTE:** You can build SELKS either as a 
+ - Debian Wheezy or as a 
+ - Debian Jessie 
+based OS distribution. This article describes the process for Debian Wheezy. If you would like to build a SELKS distribution based on Debian Jessie (kernel 3.16 by default) the steps are the same as explained in this article with the only difference being in the ``Get source from git`` section below.
 
 You need a Debian Wheezy(or Jessie - depending on what SELKS base OS distribution you would like) with a decent internet access. Building a SELKS ISO will require the download of a complete system. You will also need around 5 GB of space in the build directory.
 

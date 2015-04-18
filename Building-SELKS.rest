@@ -6,7 +6,6 @@ Prerequisite
 
 **NOTE:**  
 You can build SELKS from scratch with your choice of base OS: ::
-    
  - Debian Wheezy 
 or 
  - Debian Jessie 

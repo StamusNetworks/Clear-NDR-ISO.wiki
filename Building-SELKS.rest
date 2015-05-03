@@ -69,7 +69,7 @@ EXAMPLE (default):
 
  ./build-debian-live.sh 
 
-The example above (is the default) will build a SELKS standard Debian Wheezy/Jessie 64 bit distro - see ``Get source from git (Debian Wheezy based SELKS)``
+The example above (is the default) will build a SELKS standard Debian Wheezy/Jessie 64 bit distro - see ``Get source from git``
    
 EXAMPLE (customizations):
 ******************

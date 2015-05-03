@@ -1,8 +1,8 @@
 SELKS supports its own generic and standard Debian 64 bit packaging repositories. The packages are easy to find:
 >
-root@SELKS:~# apt-cache search stamus
-kibana-dashboards-stamus - Kibana dashboard templates for Suricata IDS/IPS.
-kibana-stamus - Kibana dashboard interface
+root@SELKS:~# apt-cache search stamus  
+kibana-dashboards-stamus - Kibana dashboard templates for Suricata IDS/IPS.  
+kibana-stamus - Kibana dashboard interface  
 selks-scripts-stamus - SELKS Scritps by StamusN.
 linux-firmware-image-3.18.11-stamus - Linux kernel firmware, version 3.18.11-stamus
 linux-headers-3.18.11-stamus - Linux kernel headers for 3.18.11-stamus on amd64

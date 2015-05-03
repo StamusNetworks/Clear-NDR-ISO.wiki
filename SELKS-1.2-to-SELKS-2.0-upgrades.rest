@@ -45,7 +45,7 @@ Please follow this guide to upgrade from SELKS 1.2 to SELKS 2.0
        D     : show the differences between the versions
        Z     : start a shell to examine the situation
   The default action is to keep your current version.
- *** fastcgi_params (Y/I/N/O/D/Z) [default=N] ? **N**
+ *** fastcgi_params (Y/I/N/O/D/Z) [default=N] ? N
 
 **5)**
 
@@ -79,21 +79,24 @@ reboot:
 
 **7)**
 
-Then make sure the services are enabled:
-root@SELKS:/home/selks-user#  systemctl enable suricata.service
-root@SELKS:/home/selks-user#  systemctl enable kibana-dashboards-stamus.service
-root@SELKS:/home/selks-user#  systemctl enable elasticsearch.service 
-root@SELKS:/home/selks-user#  systemctl enable logstash.service 
-root@SELKS:/home/selks-user#  systemctl enable suri_reloader.service
+Then make sure the services are enabled: ::
 
+ root@SELKS:/home/selks-user#  systemctl enable suricata.service
+ root@SELKS:/home/selks-user#  systemctl enable kibana-dashboards-stamus.service
+ root@SELKS:/home/selks-user#  systemctl enable elasticsearch.service 
+ root@SELKS:/home/selks-user#  systemctl enable logstash.service 
+ root@SELKS:/home/selks-user#  systemctl enable suri_reloader.service
 
-8)
-# restart services
-root@SELKS:/home/selks-user# systemctl restart suricata.service
-root@SELKS:/home/selks-user# systemctl restart elasticsearch.service 
-root@SELKS:/home/selks-user# systemctl restart logstash.service 
-root@SELKS:/home/selks-user# systemctl restart suri_reloader.service
+**8)**
 
+restart services: ::
 
-Not happy with kernel 3.16 ...wanna upgrade - simple -
-root@SELKS:~# apt-get install linux-headers-3.18.11-stamus linux-image-3.18.11-stamus
+ root@SELKS:/home/selks-user# systemctl restart suricata.service
+ root@SELKS:/home/selks-user# systemctl restart elasticsearch.service 
+ root@SELKS:/home/selks-user# systemctl restart logstash.service 
+ root@SELKS:/home/selks-user# systemctl restart suri_reloader.service
+
+That is all.
+
+Not happy with kernel 3.16 ...wanna upgrade - simple:
+``root@SELKS:~# apt-get install linux-headers-3.18.11-stamus linux-image-3.18.11-stamus``

@@ -3,7 +3,6 @@ Please follow this guide to upgrade from SELKS 1.2 to SELKS 2.0
 What is the difference between SELKS 1.2 and SELKS 2.0 you can further `read here <https://www.stamus-networks.com/2015/05/03/lets-talk-about-selks-2-0/>`_
 
 8 steps: ::
-
 **1)**
 ``root@SELKS:~# sed -i 's/wheezy/jessie/g' /etc/apt/sources.list``
 

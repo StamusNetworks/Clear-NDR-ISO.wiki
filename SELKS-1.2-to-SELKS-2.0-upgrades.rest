@@ -89,7 +89,7 @@ Then make sure the services are enabled: ::
 
 **8)**
 
-restart services: ::
+Restart services: ::
 
  root@SELKS:/home/selks-user# systemctl restart suricata.service
  root@SELKS:/home/selks-user# systemctl restart elasticsearch.service 
@@ -99,4 +99,5 @@ restart services: ::
 That is all.
 
 Not happy with kernel 3.16 ...wanna upgrade - simple:
+
 ``root@SELKS:~# apt-get install linux-headers-3.18.11-stamus linux-image-3.18.11-stamus``

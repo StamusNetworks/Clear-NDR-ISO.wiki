@@ -1,6 +1,6 @@
 If you are not running SELKS but would like to use the SELKS Debian packaging repositories for kernel,Suricata IDS/IPS, libhtp, kibana dashboards...so on you can do so as explained in this article.
 
-*NOTE:*  
+**NOTE:**  
 If you are using older Debian Wheezy distro `follow this general guide <https://www.stamus-networks.com/2014/10/28/using-stamus-networks-debian-repositories/>`_.  
 
 Stamus Networks supports its own generic and standard Debian Wheezy 64 bit packaging repositories for

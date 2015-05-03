@@ -2,14 +2,14 @@ What is the difference between SELKS 1.2 and SELKS 2.0 you can further `read her
 
 Please follow this guide to upgrade from SELKS 1.2 to SELKS 2.0
 
-**1)**
-``root@SELKS:~# sed -i 's/wheezy/jessie/g' /etc/apt/sources.list``
-**2)**
-``root@SELKS:~# sed -i 's/wheezy/jessie/g' /etc/apt/sources.list.d/selks.list``
-**3)**
-``root@SELKS:~# sed -i 's/elasticsearch\/1\.4/elasticsearch\/1\.5/g' /etc/apt/sources.list.d/elasticsearch.list``
-**4)**
-``root@SELKS:~# apt-get update && apt-get dist-upgrade``
+**1)**  
+``root@SELKS:~# sed -i 's/wheezy/jessie/g' /etc/apt/sources.list``  
+**2)**  
+``root@SELKS:~# sed -i 's/wheezy/jessie/g' /etc/apt/sources.list.d/selks.list``  
+**3)**  
+``root@SELKS:~# sed -i 's/elasticsearch\/1\.4/elasticsearch\/1\.5/g' /etc/apt/sources.list.d/elasticsearch.list``  
+**4)**  
+``root@SELKS:~# apt-get update && apt-get dist-upgrade``  
 
 You can answer "yes" to all the questions EXCEPT the ones below:
 

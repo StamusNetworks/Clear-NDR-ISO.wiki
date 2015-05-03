@@ -45,7 +45,7 @@ Please follow this guide to upgrade from SELKS 1.2 to SELKS 2.0
        D     : show the differences between the versions
        Z     : start a shell to examine the situation
   The default action is to keep your current version.
- *** fastcgi_params (Y/I/N/O/D/Z) [default=N] ? N
+ *** fastcgi_params (Y/I/N/O/D/Z) [default=N] ? **N**
 
 **5)**
 

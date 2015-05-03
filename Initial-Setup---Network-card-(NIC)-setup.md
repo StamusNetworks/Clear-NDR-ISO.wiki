@@ -1,4 +1,5 @@
 **NOTE:**
+
 SELKS already includes and implements disabling of NIC offloading on all available interfaces by default. To check you can just do ``ethtool -k INTERFACENAME``. This article is with the purpose of explanation,  information and/or if you would like to do some customizations. 
 
 SELKS comes with a few ready to use admin/support scripts located (packaged as `selks-scripts-stamus` and already pre-installed) at:  

@@ -16,7 +16,7 @@ Get a Debian Jessie (virtual machine or your work machine...whichever) up and ru
 
 ``cd SELKS && ./install-deps.sh``
 
-**1)** 
+**4)** 
 
 ``./build-debian-live.sh -k 4.0.1 -p "w3af aircrack-ng hydra python-scapy" ``
 

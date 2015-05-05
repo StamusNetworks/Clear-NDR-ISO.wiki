@@ -14,7 +14,7 @@ Get a Debian Jessie (virtual machine or your work machine...whichever) up and ru
 
 **3)**
 
-`` cd SELKS && ./install-deps.sh``
+``cd SELKS && ./install-deps.sh``
 
 **1)** 
 

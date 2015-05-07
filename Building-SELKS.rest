@@ -1,6 +1,8 @@
 Build a SELKS ISO
 =================
 
+You can download the latest SELKS ready to use `from here <https://www.stamus-networks.com/open-source/>`_. however if you would like to build SELKS from scratch and/or customize and modify it - you can follow this guide bellow.
+
 Prerequisite
 ------------
 

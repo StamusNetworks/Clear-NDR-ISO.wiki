@@ -14,6 +14,8 @@ Welcome to the SELKS wiki!
 * [[Using the SELKS Debian Repositories]]  
 * [[Tuning SELKS]]
 
+# Data and logs
+
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]
 

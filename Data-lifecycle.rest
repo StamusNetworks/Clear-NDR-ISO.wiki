@@ -1,6 +1,6 @@
 SELKS uses the powerful open source `elasticsearch <https://www.elastic.co/products/elasticsearch>`_ as a database and search engine.
 
-In order to keep the disk space and data in check you can follow these simple steps using `elasticsearch-curator<http://www.elastic.co/guide/en/elasticsearch/client/curator/current/getting-started.html>`_.
+In order to keep the disk space and data in check you can follow these simple steps using `elasticsearch-curator <http://www.elastic.co/guide/en/elasticsearch/client/curator/current/getting-started.html>`_.
 
 * Install curator
 ``pip install elasticsearch-curator``

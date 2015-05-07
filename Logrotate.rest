@@ -1,5 +1,4 @@
-Logrotate
----------
+
 
 There is also automatic log rotation implemented in ``/etc/logrotate.d/suricata``  ::
 
@@ -13,3 +12,5 @@ There is also automatic log rotation implemented in ``/etc/logrotate.d/suricata`
 	dateext
 	copytruncate
  }
+
+That would logrotate eve.json every day and would keep max 30 days old logs.You can use the example above for any other log file you would like to logrotate.

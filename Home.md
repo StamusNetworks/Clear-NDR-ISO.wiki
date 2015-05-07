@@ -1,20 +1,23 @@
 Welcome to the SELKS wiki!
 
+# User documentation
+
 ## Initial Setup
 * [[Initial Setup - Network card (NIC) setup]]
 * [[Initial Setup - JAVA]]
 
-## User documentation
-
+## Tuning and Maintenance 
+* [[Tuning SELKS]]
 * [[Misc improvements]]
 * [[Running SELKS in production]]
 * [[SELKS upgrades]]
 * [[How to load or update dashboards]]
 * [[How to upgrade kernel]]
 * [[Using the SELKS Debian Repositories]]  
-* [[Tuning SELKS]]
 
 #### Data and logs
+* [[Logrotate]]
+* [[Data lifecycle]]
 
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]

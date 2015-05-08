@@ -8,12 +8,12 @@ Welcome to the SELKS wiki!
 
 ## Tuning and Maintenance 
 * [[Tuning SELKS]]
-* [[Misc improvements]]
 * [[Running SELKS in production]]
 * [[SELKS upgrades]]
 * [[How to load or update dashboards]]
 * [[How to upgrade kernel]]
 * [[Using the SELKS Debian Repositories]]  
+* [[Misc improvements]]
 
 #### Data and logs
 * [[Logrotate]]

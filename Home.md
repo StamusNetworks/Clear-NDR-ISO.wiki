@@ -7,6 +7,7 @@ Welcome to the SELKS wiki!
 * [[Initial Setup - JAVA]]
 
 ## Tuning and Maintenance 
+* [[Config files]]
 * [[Tuning SELKS]]
 * [[Running SELKS in production]]
 * [[SELKS upgrades]]

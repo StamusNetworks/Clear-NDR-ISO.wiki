@@ -1,4 +1,4 @@
-#### Suricata
+* Suricata
 
 SELKS uses the default Suricata config files,directories and locations: ::
 
@@ -8,7 +8,7 @@ SELKS uses the default Suricata config files,directories and locations: ::
    Log directory (--localstatedir) :        /var/log/suricata/
 
 
-#### Elasticsearch
+* Elasticsearch
 
 SELKS makes use the following elasticsearch config files: ::
 
@@ -16,7 +16,7 @@ SELKS makes use the following elasticsearch config files: ::
  /etc/elasticsearch/logging.yml 
  /etc/default/elasticsearch 
 
-#### Logstash
+* Logstash
 
 SELKS makes use the following logstash config files: ::
 

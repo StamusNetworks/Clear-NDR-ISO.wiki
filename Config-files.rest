@@ -1,6 +1,6 @@
 * Suricata
 
-SELKS uses the default Suricata config files,directories and locations: ::
+SELKS uses the following Suricata config files,directories and locations: ::
 
  Generic build parameters:
    Installation prefix (--prefix):          /usr

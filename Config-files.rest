@@ -27,7 +27,7 @@ SELKS makes use the following logstash config files: ::
 Resetting to defaults
 ---------------------
 
-If you have made any changes to the default configs above and would like to reset back to the default configuration that SELKS uses configuration - please read on. Below are the SELKS default distribution config files that are adjusted for SELKS (for example from the default configs distributed with Ealsticsearch and Logstash ): ::
+If you have made any changes to the configs and would like to reset back to the default configuration that SELKS uses - please read on. Below are the SELKS default distribution config files that you can use to restore back (for example from the default configs distributed with Ealsticsearch and Logstash ): ::
 
  /opt/selks/Scripts/Configs/Logstash/
  /opt/selks/Scripts/Configs/Logstash/etc/

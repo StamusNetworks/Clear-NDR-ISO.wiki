@@ -8,7 +8,7 @@ Log files and folders: ::
  /var/log/suricata/stats.log 
  /var/log/suricata/core/
 
-The folder ``/var/log/suricata/core/`` will contain any core dumps in case of a segfault. Further reading on what to do and `how to report Suricata bugs<https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Reporting_Bugs>`_.
+The folder ``/var/log/suricata/core/`` will contain any core dumps in case of a segfault. Further reading on what to do and `how to report Suricata bugs <https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Reporting_Bugs>`_.
 
 
 * Elasticsearch

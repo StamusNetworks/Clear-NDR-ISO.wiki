@@ -20,6 +20,11 @@ Welcome to the SELKS wiki!
 * [[Logrotate]]
 * [[Data lifecycle]]
 
+#### Troubleshooting and Getting Help
+
+* [[Troubleshooting]]
+* [[Getting Help]]
+
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]
 

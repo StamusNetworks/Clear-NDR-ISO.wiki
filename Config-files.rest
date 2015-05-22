@@ -47,6 +47,6 @@ If you have made any changes to the configs and would like to reset back to the 
  /opt/selks/Scripts/Configs/Logrotate/etc/logrotate.d/
  /opt/selks/Scripts/Configs/Logrotate/etc/logrotate.d/suricata
 
-These files are part of the ``selks-scripts-stamus`` Debian package that is installed by default for SELKS.
+These files are part of the ``selks-scripts-stamus`` Debian package that is installed by default on SELKS.
  
 

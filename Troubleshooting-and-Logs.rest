@@ -1,6 +1,7 @@
 If things are not working as expected or you are experiencing some trouble and would like to have a further look please find below SELKS's major components log locations:
 
-* Suricata
+Suricata
+--------
 
 Log files and folders: ::
 
@@ -11,13 +12,15 @@ Log files and folders: ::
 The folder ``/var/log/suricata/core/`` will contain any core dumps in case of a segfault. Further reading on what to do and `how to report Suricata bugs <https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Reporting_Bugs>`_.
 
 
-* Elasticsearch
+Elasticsearch
+-------------
 
 Log files: ::
 
  /var/log/elasticsearch/elasticsearch.log
 
-* Logstash
+Logstash
+--------
 
 Log files: ::
 

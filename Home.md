@@ -22,7 +22,7 @@ Welcome to the SELKS wiki!
 
 #### Troubleshooting and Getting Help
 
-* [[Troubleshooting]]
+* [[Troubleshooting and Logs]]
 * [[Getting Help]]
 
 ## SELKS Major Upgrades

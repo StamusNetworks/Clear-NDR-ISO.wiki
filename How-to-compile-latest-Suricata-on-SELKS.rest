@@ -17,7 +17,7 @@ Configure, compile and install: ::
 
  root@SELKS:/opt/oisf# ./autogen.sh 
  
-root@SELKS:/opt/oisf# ./configure --prefix=/usr/ --sysconfdir=/etc/ --localstatedir=/var/ \
+ root@SELKS:/opt/oisf# ./configure --prefix=/usr/ --sysconfdir=/etc/ --localstatedir=/var/ \
  --enable-nfqueue --enable-non-bundled-htp --disable-gccmarch-native \
  --enable-geoip --enable-gccprotect \
  --with-libnss-libraries=/usr/lib --with-libnss-includes=/usr/include/nss/ \

@@ -33,8 +33,14 @@ Configure, compile and install: ::
  root@SELKS:/opt/oisf# make clean && make && make install
  
 
+Restart Suricata service: ::
+
+ root@SELKS:/opt# service suricata restart
+
+
 Check with: ::
 
  root@SELKS:/opt# suricata --build-info
+ root@SELKS:/opt# service suricata status
 
 Done!

@@ -9,7 +9,7 @@ SELKS uses the following Suricata config files,directories and locations: ::
 
 Suricata is compiled with the following config line: ::
 
- --prefix=/usr/ --sysconfdir=/etc/ --localstatedir=/var/ \
+ ./configure --prefix=/usr/ --sysconfdir=/etc/ --localstatedir=/var/ \
  --enable-nfqueue --enable-non-bundled-htp --disable-gccmarch-native \
  --enable-geoip --enable-gccprotect \
  --with-libnss-libraries=/usr/lib --with-libnss-includes=/usr/include/nss/ \

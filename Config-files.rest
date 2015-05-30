@@ -1,4 +1,5 @@
-###Suricata
+Suricata
+--------
 
 SELKS uses the following Suricata config files,directories and locations: ::
 

@@ -1,4 +1,4 @@
-SELKS comes with prepackaged and installed Suricata ready to go and configured. Those packages will be upgraded during regular `` apt-get update && apt-get dist-upgrade``. 
+SELKS comes with prepackaged and installed Suricata ready to go and configured. Those packages will be upgraded during regular `` apt-get update && apt-get dist-upgrade ``. 
 
 If you would like to compile your own version of Suricata or compile the latest available Suricata dev edition (git) here is how you can do it:
 

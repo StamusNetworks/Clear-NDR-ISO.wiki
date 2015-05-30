@@ -3,7 +3,7 @@ SELKS comes with prepackaged and installed Suricata ready to go and configured. 
 If you would like to compile your own version of Suricata or compile the latest available Suricata dev edition (git) here is how you can do it:
 
 
-* Make sure you have all needed packages: :: 
+Make sure you have all needed packages: :: 
 
  root@SELKS:/opt# apt-get install libpcre3 libpcre3-dbg libpcre3-dev \
  build-essential autoconf automake libtool libpcap-dev libnet1-dev \
@@ -13,13 +13,13 @@ If you would like to compile your own version of Suricata or compile the latest 
  libhtp-dev libnss3-dev libnspr4-dev libjansson-dev
 
 
-* Get the latest dev edition: ::
+Get the latest dev edition: ::
 
  root@SELKS:/opt# git clone git://phalanx.openinfosecfoundation.org/oisf.git \
  && cd oisf && git clone https://github.com/OISF/libhtp.git -b 0.5.x
 
 
-* Configure, compile and install: ::
+Configure, compile and install: ::
 
  root@SELKS:/opt/oisf# ./autogen.sh 
  
@@ -33,7 +33,7 @@ If you would like to compile your own version of Suricata or compile the latest 
  root@SELKS:/opt/oisf# make clean && make && make install
  
 
-* Check with: ::
+Check with: ::
 
  root@SELKS:/opt# suricata --build-info
 

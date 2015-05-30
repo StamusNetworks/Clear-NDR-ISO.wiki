@@ -17,7 +17,8 @@ Suricata is compiled on SELKS with the following configure line: ::
  --with-libnspr-libraries=/usr/lib --with-libnspr-includes=/usr/include/nspr \
  --enable-luajit
 
-* Elasticsearch
+Elasticsearch
+--------
 
 SELKS makes use the following elasticsearch config files: ::
 
@@ -25,7 +26,8 @@ SELKS makes use the following elasticsearch config files: ::
  /etc/elasticsearch/logging.yml 
  /etc/default/elasticsearch 
 
-* Logstash
+Logstash
+--------
 
 SELKS makes use the following logstash config files: ::
 

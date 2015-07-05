@@ -9,8 +9,9 @@ Prerequisite
 **NOTE:**  
 You can build SELKS from scratch with a choice of a OS distribution based on one of the below:
 
+* Debian Jessie
 * Debian Wheezy 
-* Debian Jessie 
+
 
 The steps for building a SELKS based on Wheezy or Jessie are exactly the same as explained in this article with the only difference being in the ``Get source from git`` section below.
 
@@ -19,14 +20,14 @@ You need a Debian Wheezy(or Jessie - depending on what SELKS base OS distributio
 Get the sources and prepare the system
 --------------------------------------
 
-Get source from git (Debian Wheezy based SELKS): ::
+Get source from git (Debian Jessie based SELKS): ::
 
  git clone https://github.com/StamusNetworks/SELKS.git
 
 
-Get source from git (Debian Jessie based SELKS): ::
+Get source from git (Debian Wheezy based SELKS): ::
 
- git clone -b jessie https://github.com/StamusNetworks/SELKS.git
+ git clone -b selks-1.0.x https://github.com/StamusNetworks/SELKS.git
 
 You then can enter the directory and install the dependencies: ::
 

@@ -10,7 +10,7 @@ Get a Debian Jessie (virtual machine or your work machine...whichever) up and ru
 
 **2)** 
 
-``git clone -b jessie https://github.com/StamusNetworks/SELKS.git``
+``git clone https://github.com/StamusNetworks/SELKS.git``
 
 **3)**
 

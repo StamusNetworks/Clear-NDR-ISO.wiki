@@ -20,6 +20,7 @@ Welcome to the SELKS wiki!
 #### Data and logs
 * [[Logrotate]]
 * [[Data lifecycle]]
+* [[Reset stats and logs]]
 
 #### Troubleshooting and Getting Help
 

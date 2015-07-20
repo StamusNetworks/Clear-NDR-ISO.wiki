@@ -1,0 +1,13 @@
+If you would like to delete/reset all your log/data in SELKS: ::
+
+ service suricata stop
+ service logstash stop
+ rm /var/log/suricata/*
+ curl -XDELETE 'http://localhost:9200/logstash*/'
+ service suricata start
+ service logstash start 
+
+You can do the following on SELKS: ::
+
+
+**WARNING:** - this will delete all your Suricata log data and indexes in the Elasticsearch engine

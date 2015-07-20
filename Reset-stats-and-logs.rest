@@ -7,4 +7,4 @@ If you would like to delete/reset all your log/data in SELKS: ::
  service suricata start
  service logstash start 
 
-**WARNING:** - this will delete all your Suricata log data and indexes in the Elasticsearch engine
+**WARNING:** This will delete all your Suricata log data and indexes in the Elasticsearch engine

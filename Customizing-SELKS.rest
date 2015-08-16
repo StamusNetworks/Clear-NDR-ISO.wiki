@@ -21,7 +21,7 @@ Get a Debian Jessie (virtual machine or your work machine...whichever) up and ru
 ``./build-debian-live.sh -k 4.1.5 -p "w3af aircrack-ng hydra python-scapy"``
 
 This will probably take 30-60 min. 
-It will make a SELKS ready to install image with a kernel version 4.0.1 and add the packages ``w3af aircrack-ng hydra python-scapy`` to the default SELKS distro with all their needed dependencies automatically.
+It will make a SELKS ready to install image with a kernel version 4.1.5 and add the packages ``w3af aircrack-ng hydra python-scapy`` to the default SELKS distro with all their needed dependencies automatically.
 
 After done you will end up with a ``SELKS.iso`` in your ``Stamus-Live-Build/`` directory. You are good to go. You can burn and install the new image.
 

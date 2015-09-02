@@ -1,4 +1,4 @@
-For new features in SELKS 2.1 you can further `read here <https://www.stamus-networks.com/2015/05/06/lets-talk-about-selks-2-0/>`_
+For new features in SELKS 2.1 you can further `read here <https://www.stamus-networks.com/2015/09/02/lets-talk-about-selks-2-1/>`_
 
 This is a major SELKS upgrade.  
 

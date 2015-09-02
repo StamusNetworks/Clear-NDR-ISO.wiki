@@ -30,6 +30,7 @@ Welcome to the SELKS wiki!
 
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]
+* [[SELKS 2.0 to SELKS 2.1 upgrades]]
 
 ## Developer documentation
 

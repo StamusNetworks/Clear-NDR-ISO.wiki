@@ -14,11 +14,10 @@ Make sure you do the following changes in your sources list: ::
  deb http://packages.elasticsearch.org/elasticsearch/1.7/debian stable main
  deb http://packages.elasticsearch.org/logstash/1.5/debian stable main
 
-**2)** 
+**2)** ::
 
-``root@SELKS:~# mkdir -p /var/cache/logstash/sincedbs/``
-
-``root@SELKS:~# chown logstash:logstash /var/cache/logstash/sincedbs/``
+ root@SELKS:~# mkdir -p /var/cache/logstash/sincedbs/
+ root@SELKS:~# chown logstash:logstash /var/cache/logstash/sincedbs/
 
 **3)**
 

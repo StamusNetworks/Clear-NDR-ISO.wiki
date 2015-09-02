@@ -129,6 +129,7 @@ Standard configs are distributed and present here: ::
  root@SELKS:~# 
 
 **7)**
+
 Copy over the standard distributed config files for SELKS: ::
 
  root@SELKS:~# cp /opt/selks/Scripts/Configs/Elasticsearch/etc/elasticsearch/elasticsearch.yml  /etc/elasticsearch/ 

@@ -17,6 +17,7 @@ Make sure you do the following changes in your sources list: ::
 **2)** 
 
 ``root@SELKS:~# mkdir -p /var/cache/logstash/sincedbs/``
+
 ``root@SELKS:~# chown logstash:logstash /var/cache/logstash/sincedbs/``
 
 **3)**

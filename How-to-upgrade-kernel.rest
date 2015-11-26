@@ -40,7 +40,7 @@ apt-get install linux-headers-4.1.13-stamus-amd64 linux-image-4.1.13-stamus-amd6
 reboot and then verify:
 ```bash
 root@SELKS:~# uname -a
-Linux SELKS 4.1.13-stamus-amd64 #1 SMP Thu Nov 27 17:46:35 EDT 2015 x86_64 GNU/Linux
+Linux SELKS 4.1.13-stamus-amd64 #1 SMP Mon Nov 23 18:07:10 EST 2015 x86_64 GNU/Linux
 root@SELKS:~#  
 ```
 

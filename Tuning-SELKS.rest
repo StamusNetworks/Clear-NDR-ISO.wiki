@@ -13,7 +13,7 @@ Suricata
 --------
 
 Suricata is build with dropping privileges capability.
-Suricata (2.1beta2 at the moment of this writing - example below) is installed and configured with the following
+Suricata 3.0RC1 at the moment of this writing - example below) is installed and configured with the following
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
  root@SELKS:~# suricata --build-info

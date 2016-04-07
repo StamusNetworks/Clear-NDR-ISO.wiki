@@ -26,7 +26,7 @@ Configure, compile and install: ::
  root@SELKS:/opt/oisf# ./configure \
  --prefix=/usr/ --sysconfdir=/etc/ --localstatedir=/var/ \
  --enable-nfqueue --enable-non-bundled-htp --disable-gccmarch-native \
- --enable-geoip --enable-gccprotect  --enable-luajit \
+ --enable-geoip --enable-gccprotect  --enable-luajit --enable-pie \
  --with-libnss-libraries=/usr/lib --with-libnss-includes=/usr/include/nss/ \
  --with-libnspr-libraries=/usr/lib --with-libnspr-includes=/usr/include/nspr 
  

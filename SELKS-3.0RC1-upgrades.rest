@@ -1,7 +1,7 @@
 To upgrade all components of SELKS 3.0RC1 follow the sequence below:  
 
 Edit ``/etc/elasticsearch/elasticsearch.yml``  
-Make sure you have commented out the line "http.cors.enabled: true" (bottom of the config) like so:  ::
+Make sure you have commented out the line ``http.cors.enabled: true`` (bottom of the config) like so:  ::
 
     #Enable Kibana logging
     #http.cors.enabled: true

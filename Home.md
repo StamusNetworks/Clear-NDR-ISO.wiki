@@ -28,6 +28,10 @@ Welcome to the SELKS wiki!
 * [[Troubleshooting and Logs]]
 * [[Getting Help]]
 
+##### Misc
+
+* [[Kibana 4.5 - GeoIP Map visualizations not working]]
+
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]
 * [[SELKS 2.0 to SELKS 2.1 upgrades]]

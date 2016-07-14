@@ -4,7 +4,7 @@ A work around can be found here -
 https://github.com/elastic/kibana/issues/7717#issuecomment-232067946  
 until the upgrade fix is made available by a new Kibana package.  
 
-The issue is fixed in th eKibana 4.5.3 package. To upgrade you can do:  ::
+Also the issue is fixed in the Kibana 4.5.3 package. To upgrade (from 4.5.2) you can do:  ::
 
  systemctl stop kibana.service
  apt-get update && apt-get dist-upgrade

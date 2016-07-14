@@ -2,7 +2,6 @@ There was a change introduced in the MapQuest api that resulted in Kibana 4.5.2 
 
 A work around can be found here - 
 https://github.com/elastic/kibana/issues/7717#issuecomment-232067946  
-until the upgrade fix is made available by a new Kibana package.  
 
 Also the issue is fixed in the Kibana 4.5.3 package. To upgrade (from 4.5.2) you can do:  ::
 

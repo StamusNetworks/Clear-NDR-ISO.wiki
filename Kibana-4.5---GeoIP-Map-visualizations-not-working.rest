@@ -1,0 +1,4 @@
+There was a change introduced in the MapQuest api that resulted in Kibana 4.5.2 not displaying GeoIp map visualizations correctly.  
+
+A work around can be found here - 
+https://github.com/elastic/kibana/issues/7717#issuecomment-232067946

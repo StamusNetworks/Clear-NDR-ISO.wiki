@@ -17,4 +17,10 @@ then: ::
     systemctl restart kibana.service
     /etc/init.d/scirius restart
 
+::
+
+    rm -f /etc/systemd/system/evebox.service
+    systemctl daemon-reload
+    systemctl restart evebox
+
 Done

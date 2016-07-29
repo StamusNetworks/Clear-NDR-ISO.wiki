@@ -10,6 +10,6 @@ Curator already comes installed and set up in SELKS - below is a how to do it fo
 * Set up a cron job
 You can just add that line to your ``/etc/crontab``: ::
 
- 0 3 * * * root /usr/local/bin/curator delete indices --older-than 16 --time-unit days  --timestring '%Y.%m.%d'
+ 0 3 * * * root /usr/local/bin/curator delete indices --older-than 16 --time-unit days  --timestring '\%Y.\%m.\%d'
 
 That will kick in every day at 3 am and clean up/delete all the indices(data) older than 16 days from elsticsearch.

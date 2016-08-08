@@ -13,8 +13,8 @@ then: ::
     apt-get update && apt-get dist-upgrade
     chown -R kibana /opt/kibana/optimize/
     /usr/share/elasticsearch/bin/plugin install delete-by-query
-    systemctl restart elasticsearch.service
-    systemctl restart kibana.service
+    systemctl restart elasticsearch
+    systemctl restart kibana
     /etc/init.d/scirius restart
 
 ::

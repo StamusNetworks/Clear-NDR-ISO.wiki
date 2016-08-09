@@ -16,6 +16,7 @@ Welcome to the SELKS wiki!
 * [[How to upgrade kernel]]
 * [[How to compile latest Suricata on SELKS]]
 * [[Using the SELKS Debian Repositories]]  
+* [[Alert suppression  and threshold.conf]]
 * [[Misc improvements]]
 
 #### Data and logs

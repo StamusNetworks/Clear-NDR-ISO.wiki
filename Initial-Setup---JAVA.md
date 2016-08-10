@@ -22,8 +22,8 @@ systemctl status logstash
 
 If not:
 >
-systemctl elasticsearch restart
+systemctl restart elasticsearch
 >
-systemctl logstash restart
+systemctl restart logstash
 
 Done.

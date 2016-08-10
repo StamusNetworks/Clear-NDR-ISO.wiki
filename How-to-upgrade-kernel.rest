@@ -31,9 +31,9 @@ Usually this could be sufficient:  ::
 reboot and then verify: ::
 
  root@SELKS:~# uname -a
- Linux SELKS 4.1.13-stamus-amd64 #1 SMP Mon Nov 23 18:07:10 EST 2015 x86_64 GNU/Linux
- root@SELKS:~#  
-
+ Linux SELKS 4.4.16-stamus-amd64 #1 SMP Mon Aug 8 09:48:11 WEST 2016 x86_64 GNU/Linux
+ root@SELKS:~# 
+ 
 
 Done
 

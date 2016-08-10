@@ -3,10 +3,15 @@ Suricata
 
 SELKS uses the following Suricata config files,directories and locations: ::
 
- Generic build parameters:
-   Installation prefix (--prefix):          /usr
-   Configuration directory (--sysconfdir):  /etc/suricata/
-   Log directory (--localstatedir) :        /var/log/suricata/
+Generic build parameters:
+  Installation prefix:                     /usr
+  Configuration directory:                 /etc/suricata/
+  Log directory:                           /var/log/suricata/
+
+  --prefix                                 /usr
+  --sysconfdir                             /etc
+  --localstatedir                          /var
+
 
 Suricata is compiled on SELKS with the following configure line: ::
 

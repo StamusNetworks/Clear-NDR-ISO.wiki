@@ -13,8 +13,8 @@ If the traffic you are inspecting contains vlans - in order to use the VLAN temp
    use-for-tracking: true
 ```
 
-
-### Reload the dashboards
+Reload the dashboards
+~~~~~~~~~~~~~~~~~~~~~
 
 In order to reset and update the Kibana dashboards you need to do the following:  
 
@@ -34,7 +34,8 @@ rm /etc/kibana/dashboards-loaded
 **WARNING:** That will DELETE all your ``***SN ****`` Kibana 4 dashboards/visualisatons 
 and reload the newest default ones !! Any other custom dashboards will not be affected.
 
-### Reset dashboards to default ones
+Reset dashboards to default ones
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash

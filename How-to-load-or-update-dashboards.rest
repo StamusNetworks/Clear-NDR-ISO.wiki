@@ -1,6 +1,6 @@
 SELKS comes with ready to use Kibana dashboards.  
 
-Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the [GitHub repository located here](https://github.com/pevma/Suricata-Logstash-Templates).  
+Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the `GitHub repository located here <https://github.com/StamusNetworks/KTS>`_.  
 
 **NOTE:**  
 For best user experience use with 1680 x 1050 screen resolution!! 
@@ -14,26 +14,25 @@ If the traffic you are inspecting contains vlans - in order to use the VLAN temp
 ```
 
 
-### Update dashboards
+### Reload the dashboards
 
-In order to update the Kibana dashboards you need to do the following:  
+In order to reset and update the Kibana dashboards you need to do the following:  
 
 ```bash
 apt-get update && apt-get upgrade
 rm /etc/kibana/dashboards-loaded
-/etc/init.d/kibana-dashboards-stamus start
+/etc/init.d/kibana-dashboards-stamus reload
 ```  
-This would also work:  
+
+If you want to upgrade only ``kibana-dashboards-stamus``, you can run:
 ```bash
+apt-get update && apt-get install kibana-dashboards-stamus
 rm /etc/kibana/dashboards-loaded
-apt-get update && apt-get upgrade
+/etc/init.d/kibana-dashboards-stamus reload
 ```
 
-If you only want to upgrade ``kibana-dashboards-stamus``, you can run:
-```bash
-rm /etc/kibana/dashboards-loaded
-apt-get update && apt-get install kibana-dashboards-stamus
-```
+**WARNING:** That will DELETE all your ``***SN ****`` Kibana 4 dashboards/visualisatons 
+and reload the newest default ones !! Any other custom dashboards will not be affected.
 
 ### Reset dashboards to default ones
 
@@ -42,6 +41,9 @@ If you would like to just reset to the originally provided dashboards in SELKS:
 rm /etc/kibana/dashboards-loaded
 /etc/init.d/kibana-dashboards-stamus start
 ```  
+
+**WARNING:** That will RESET all your Kibana 4 dashboards - 
+DELETE any custom dashboards/visualisatons (not the data) that you might have and (re)load the deafult ones !! 
 
 **NOTE:**  
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  

@@ -16,7 +16,7 @@ If the traffic you are inspecting contains vlans - in order to use the VLAN temp
 Reload the dashboards
 ~~~~~~~~~~~~~~~~~~~~~
 
-In order to reset and update the Kibana dashboards you need to do the following:  
+In order to reset and update the Kibana dashboards you need to do the following:  ::
 
 ```bash
 apt-get update && apt-get upgrade
@@ -24,7 +24,7 @@ rm /etc/kibana/dashboards-loaded
 /etc/init.d/kibana-dashboards-stamus reload
 ```  
 
-If you want to upgrade only ``kibana-dashboards-stamus``, you can run:
+If you want to upgrade only ``kibana-dashboards-stamus``, you can run: ::
 ```bash
 apt-get update && apt-get install kibana-dashboards-stamus
 rm /etc/kibana/dashboards-loaded

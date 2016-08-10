@@ -26,7 +26,7 @@ To upgrade your kernel `to the latest longterm supported kernel <https://www.ker
 
 Usually this could be sufficient:  ::
 
- apt-get install linux-headers-4.1.13-stamus-amd64 linux-image-4.1.13-stamus-amd64  
+ apt-get install linux-headers-4.4.16-stamus-amd64 linux-image-4.4.16-stamus-amd64  
 
 reboot and then verify: ::
 

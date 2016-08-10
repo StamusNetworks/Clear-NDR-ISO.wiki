@@ -172,12 +172,12 @@ Some quick recommendations for better performance could be to increase the ``hea
  ES_HEAP_SIZE=8g  
  MAX_LOCKED_MEMORY=unlimited
 
-save it and restart ``service elasticsearch restart``
+save it and restart ``systemctl restart elasticsearch``
 
 If you have the memory  - optimal mem config settings for a one node elasticsearch in SELKS configuration could be: ::
 
 
- ES_HEAP_SIZE=28g
+ ES_HEAP_SIZE=30g
  MAX_LOCKED_MEMORY=unlimited
 
 **NOTE:** Please note you will need around 60G RAM for that set up for Elasticsearch - optimal performance.

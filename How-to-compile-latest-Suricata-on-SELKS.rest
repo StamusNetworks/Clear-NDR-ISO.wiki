@@ -35,12 +35,12 @@ Configure, compile and install: ::
 
 Restart Suricata service: ::
 
- root@SELKS:/opt# service suricata restart
+ root@SELKS:/opt# systemctl restart suricata
 
 
 Check with: ::
 
  root@SELKS:/opt# suricata --build-info
- root@SELKS:/opt# service suricata status
+ root@SELKS:/opt# systemctl status suricata
 
 Done!

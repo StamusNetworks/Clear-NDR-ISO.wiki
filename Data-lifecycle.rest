@@ -4,8 +4,8 @@ In order to keep the disk space and data in check you can follow these simple st
 
 Curator already comes installed and set up in SELKS - below is a how to do it form scratch if needed.
 
-* Install curator
-``root@SELKS:~# pip install elasticsearch-curator``
+* Install curator (for compatibility reasons we use version lower than 4.0)
+``root@SELKS:~# pip install 'elasticsearch-curator<4.0'``
 
 * Set up a cron job
 You can just add that line to your ``/etc/crontab``: ::

@@ -16,14 +16,14 @@ That's it.
 
 Check if everything is up and running:
 >
-service elasticsearch status
+systemctl elasticsearch status
 >
-service logstash status
+systemctl logstash status
 
 If not:
 >
-service elasticsearch restart
+systemctl elasticsearch restart
 >
-service logstash restart
+systemctl logstash restart
 
 Done.

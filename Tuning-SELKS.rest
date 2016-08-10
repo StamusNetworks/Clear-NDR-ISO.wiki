@@ -18,7 +18,7 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
  root@SELKS:~# suricata --build-info
  This is Suricata version 3.1dev (rev ec60208)
- Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS 
+ Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1  HAVE_HTP_URI_NORMALIZE_HOOK HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS 
 SIMD support: none
  Atomic intrisics: 1 2 4 8 byte(s)
  64-bits, Little-endian architecture

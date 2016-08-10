@@ -39,7 +39,7 @@ and reload the newest default ones !! Any other custom dashboards will not be af
 If you would like to just reset to the originally provided dashboards in SELKS:  
 ```bash
 rm /etc/kibana/dashboards-loaded
-/etc/init.d/kibana-dashboards-stamus start
+/etc/init.d/kibana-dashboards-stamus reset
 ```  
 
 **WARNING:** That will RESET all your Kibana 4 dashboards - 

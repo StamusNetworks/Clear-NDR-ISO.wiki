@@ -184,8 +184,8 @@ If you have the memory  - optimal mem config settings for a one node elasticsear
 
 There is much MUCH more to tuning Elasticsearch than just changing those values. Elasticsearch is a powerful and wonderful Open Source application and much more is needed to be able to understand it and tune it properly. Here are some basic recommendation links:  
 
-- http://www.elasticsearch.org/guide/en/elasticsearch/guide/current/heap-sizing.html
-- http://www.elasticsearch.org/guide/en/elasticsearch/guide/current/deploy.html
+- https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html
+- https://www.elastic.co/guide/en/elasticsearch/guide/current/deploy.html
 - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
 
 **NOTE:**

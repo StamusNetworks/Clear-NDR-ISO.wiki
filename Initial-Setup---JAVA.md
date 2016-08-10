@@ -16,9 +16,9 @@ That's it.
 
 Check if everything is up and running:
 >
-systemctl elasticsearch status
+systemctl status elasticsearch
 >
-systemctl logstash status
+systemctl status logstash
 
 If not:
 >

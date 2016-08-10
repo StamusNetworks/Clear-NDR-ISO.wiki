@@ -17,73 +17,74 @@ Suricata 3.0RC1 at the moment of this writing - example below) is installed and 
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
  root@SELKS:~# suricata --build-info
- This is Suricata version 3.0dev (rev 737c99d)
- Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1   HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS 
- SIMD support: none
+ This is Suricata version 3.1dev (rev ec60208)
+Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS 
+SIMD support: none
  Atomic intrisics: 1 2 4 8 byte(s)
  64-bits, Little-endian architecture
  GCC version 4.9.2, C version 199901
  compiled with _FORTIFY_SOURCE=2
  L1 cache line size (CLS)=64
  thread local storage method: __thread
- compiled with LibHTP v0.5.18, linked against LibHTP v0.5.18 
+ compiled with LibHTP v0.5.21, linked against LibHTP v0.5.21
  
  Suricata Configuration:
-   AF_PACKET support:                       yes
-   PF_RING support:                         no
-   NFQueue support:                         yes
-   NFLOG support:                           no
-   IPFW support:                            no
-   Netmap support:                          no
-   DAG enabled:                             no
-   Napatech enabled:                        no 
+  AF_PACKET support:                       yes
+  PF_RING support:                         no
+  NFQueue support:                         yes
+  NFLOG support:                           no
+  IPFW support:                            no
+  Netmap support:                          no
+  DAG enabled:                             no
+  Napatech enabled:                        no
  
-   Unix socket enabled:                     yes
-   Detection enabled:                       yes
+  Unix socket enabled:                     yes
+  Detection enabled:                       yes
  
-   libnss support:                          yes
-   libnspr support:                         yes
-   libjansson support:                      yes
-   hiredis support:                         no
-   Prelude support:                         no
-   PCRE jit:                                yes
-   LUA support:                             yes, through luajit
-   libluajit:                               yes
-   libgeoip:                                yes
-   Non-bundled htp:                         yes
-   Old barnyard2 support:                   no
-   CUDA enabled:                            no 
+  libnss support:                          yes
+  libnspr support:                         yes
+  libjansson support:                      yes
+  hiredis support:                         no
+  Prelude support:                         no
+  PCRE jit:                                no, libpcre 8.35 blacklisted
+  LUA support:                             yes, through luajit
+  libluajit:                               yes
+  libgeoip:                                yes
+  Non-bundled htp:                         yes
+  Old barnyard2 support:                   no
+  CUDA enabled:                            no
+  Hyperscan support:                       no
+  Libnet support:                          yes
  
-   Suricatasc install:                      yes 
+  Suricatasc install:                      yes
  
-   Unit tests enabled:                      no
-   Debug output enabled:                    no
-   Debug validation enabled:                no
-   Profiling enabled:                       no
-   Profiling locks enabled:                 no
-   Coccinelle / spatch:                     no
+  Profiling enabled:                       no
+  Profiling locks enabled:                 no
+ 
+ Development settings:
+  Coccinelle / spatch:                     no
+  Unit tests enabled:                      no
+  Debug output enabled:                    no
+  Debug validation enabled:                no
  
  Generic build parameters:
-   Installation prefix:                     /usr
-   Configuration directory:                 /etc/suricata/
-   Log directory:                           /var/log/suricata/ 
+  Installation prefix:                     /usr
+  Configuration directory:                 /etc/suricata/
+  Log directory:                           /var/log/suricata/
  
-   --prefix                                 /usr
-   --sysconfdir                             /etc
-   --localstatedir                          /var
+  --prefix                                 /usr
+  --sysconfdir                             /etc
+  --localstatedir                          /var
  
-   Host:                                    x86_64-pc-linux-gnu
-   Compiler:                                gcc (exec name) / gcc (real)
-   GCC Protect enabled:                     yes
-   GCC march native enabled:                no
-   GCC Profile enabled:                     no
-   Position Independent Executable enabled: no
-   CFLAGS                                   -g -O2 -fstack-protector-strong -Wformat -Werror=format-security
-   PCAP_CFLAGS                               -I/usr/include
-   SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
-  root@SELKS:~# 
-
-
+  Host:                                    x86_64-pc-linux-gnu
+  Compiler:                                gcc (exec name) / gcc (real)
+  GCC Protect enabled:                     yes
+  GCC march native enabled:                no
+  GCC Profile enabled:                     no
+  Position Independent Executable enabled: yes
+  CFLAGS                                   -g -O2 -fstack-protector-strong -Wformat -Werror=format-security
+  PCAP_CFLAGS                               -I/usr/include
+  SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
 
 
 Suricata Tuning Considerations

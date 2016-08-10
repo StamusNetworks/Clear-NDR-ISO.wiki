@@ -8,5 +8,5 @@ Also the issue is fixed in the Kibana 4.5.3 package. To upgrade (from 4.5.2) you
  systemctl stop kibana.service
  apt-get update && apt-get dist-upgrade
  chown -R kibana /opt/kibana/optimize/
- systemctl restart kibana.service  
+ systemctl restart kibana  
 

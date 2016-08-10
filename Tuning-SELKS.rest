@@ -1,7 +1,7 @@
 Tuning, configuration and considerations
 ========================================
 
-Each major component can be independently upgraded of the others.
+Each major component can be independently upgraded of the others(unless there is inter dependency of course for some version).
 
 Tuning Suricata and Elasticsearch is a process and is highly dependent on a number of things and you can find some suggestions further down in this document.
 

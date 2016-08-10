@@ -19,8 +19,9 @@ You can use as follows: ::
 
 Then  you can add the following : ::
 
-    deb http://packages.stamus-networks.com/debian/ jessie main
-    deb http://packages.stamus-networks.com/debian-kernel/ jessie main
+ deb http://packages.stamus-networks.com/selks3/debian/ jessie main
+ deb http://packages.stamus-networks.com/selks3/debian-kernel/ jessie main
+
 
 in ``/etc/apt/sources.list.d/stamus.list`` for example.
 
@@ -28,7 +29,7 @@ The repositories contain packages for the long-term stable kernel level version.
 
 ```
     apt-get update && apt-get upgrade
-    apt-get install linux-libc-dev linux-headers-3.18.11-stamus linux-image-3.18.11-stamus
+    apt-get install linux-libc-dev linux-headers-4.4.16-stamus linux-image-4.4.16-stamus
 ```
 
 

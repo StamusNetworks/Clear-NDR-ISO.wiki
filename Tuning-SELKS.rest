@@ -162,7 +162,7 @@ with only the following changes/additions for Elasticsearch in ``/etc/elasticsea
 Elasticsearch Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-`Elasticsearch <http://www.elasticsearch.org/overview/elasticsearch>`_ is capable of digesting of tens of thousands of logs per second and subsequently giving you the power of sorting, searching and filtering of billions of log entries seamlessly with the right set up/tuning. All that with native `JSON` log importing  - a standard output of Suricata IDS/IPS.  
+`Elasticsearch <https://www.elastic.co/products/elasticsearch>`_ is capable of digesting of tens of thousands of logs per second and subsequently giving you the power of sorting, searching and filtering of billions of log entries seamlessly with the right set up/tuning. All that with native `JSON` log importing  - a standard output of Suricata IDS/IPS.  
 
 When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in dozens of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default values must be adjusted accordingly.  
 

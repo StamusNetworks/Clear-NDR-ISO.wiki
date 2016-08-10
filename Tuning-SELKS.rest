@@ -98,9 +98,9 @@ Some quick recommendations for better performance on high speed traffic you coul
 - decrease the default ``flow-timeouts:`` (at least for TCP)
 - set ``checksum-validation: no``
 - increase ``max-pending-packets`` value
-- confirm ``mpm-algo: ac``
+- confirm ``mpm-algo: ac-ks``
 - change to high profile in -> ``detect-engine:`` ``profile: high``
-- increase the number of threads that you use (for SELKS the default runmode is AF_PACKET, you could also consider PF_RING)
+- change mpm context to full -> ``detect-engine:`` ``sgh-mpm-context: full``
 - increase the ``request-body-limit:`` and ``response-body-limit:`` values
 
 and further more:

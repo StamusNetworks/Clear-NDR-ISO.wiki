@@ -53,7 +53,7 @@ The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not 
 From Scirius
 ------------
 
-You can do exactly the same as explained above from the Scirius graphic interface -   
+You can do exactly the same as explained above(reload/reset) from the Scirius graphic interface -   
  
 Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose an action
 

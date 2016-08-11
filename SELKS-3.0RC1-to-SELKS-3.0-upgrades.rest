@@ -31,13 +31,13 @@ upgrade the python dependencies: ::
 
  pip install --upgrade 'django<1.9' django-tables2 GitPython pyinotify flup six django-dbbackup django-bootstrap3 django-revproxy ipy
 
-load the new dashboards: ::
+load the new dashboards:  
 
- `How to load or update dashboards <https://github.com/StamusNetworks/SELKS/wiki/How-to-load-or-update-dashboards>`_.
+`How to load or update dashboards <https://github.com/StamusNetworks/SELKS/wiki/How-to-load-or-update-dashboards>`_.
 
-Upgrade kernel (optional): ::
+Upgrade kernel (optional):  
 
- `How to upgrade kernel <https://github.com/StamusNetworks/SELKS/wiki/How-to-upgrade-kernel>`_
+`How to upgrade kernel <https://github.com/StamusNetworks/SELKS/wiki/How-to-upgrade-kernel>`_
 
 Done
 

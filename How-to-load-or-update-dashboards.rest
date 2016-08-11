@@ -18,7 +18,7 @@ Reload the dashboards
 
 In order to reload and update the Kibana dashboards you need to do the following:  ::
 
- apt-get update && apt-get upgrade
+ apt-get update && apt-get dist-upgrade
  rm /etc/kibana/dashboards-loaded
  /etc/init.d/kibana-dashboards-stamus reload
 

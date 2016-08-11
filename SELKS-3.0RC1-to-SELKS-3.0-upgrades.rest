@@ -16,15 +16,15 @@ upgrade major components: ::
     /usr/share/elasticsearch/bin/plugin remove delete-by-query
     apt-get update && apt-get -y dist-upgrade
 
-then finalize upgrade of ELK stack and scirius : ::
+then finalize upgrade of ELK stack and scirius: : ::
 
     chown -R kibana /opt/kibana/optimize/
     /usr/share/elasticsearch/bin/plugin install delete-by-query
     systemctl restart elasticsearch
     systemctl restart kibana
-    /etc/init.d/scirius restart
 
-::
+
+Update evebox interaction with systemd:  ::
 
     rm -f /etc/systemd/system/evebox.service
     systemctl daemon-reload
@@ -33,6 +33,7 @@ then finalize upgrade of ELK stack and scirius : ::
 upgrade the python dependencies: ::
 
  pip install --upgrade 'django<1.9' django-tables2 GitPython pyinotify flup six django-dbbackup django-bootstrap3 django-revproxy ipy
+ /etc/init.d/scirius restart
 
 load the new dashboards:  
 

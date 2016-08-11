@@ -13,6 +13,9 @@ If the traffic you are inspecting contains vlans - in order to use the VLAN temp
    use-for-tracking: true
 ```
 
+From the command line
+---------------------
+
 Reload the dashboards
 ~~~~~~~~~~~~~~~~~~~~~
 
@@ -46,5 +49,12 @@ DELETE any custom dashboards/visualisatons (not the data) that you might have an
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
 The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden during following the instructions above.
+
+From Scirius
+------------
+
+You can do exactly the same as explained above from the Scirius graphic interface -  
+Go to ``System settings`` -> ``Kibana`` -> choose an action
+
 
 

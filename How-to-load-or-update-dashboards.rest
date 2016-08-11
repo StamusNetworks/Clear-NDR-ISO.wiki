@@ -19,13 +19,13 @@ Reload the dashboards
 In order to reload and update the Kibana dashboards you need to do the following:  ::
 
  apt-get update && apt-get dist-upgrade
- rm /etc/kibana/dashboards-loaded
+ rm /etc/kibana/kibana-dashboards-loaded
  /etc/init.d/kibana-dashboards-stamus reload
 
 If you want to upgrade only ``kibana-dashboards-stamus``, you can run: ::
 
  apt-get update && apt-get install kibana-dashboards-stamus
- rm /etc/kibana/dashboards-loaded
+ rm /etc/kibana/kibana-dashboards-loaded
  /etc/init.d/kibana-dashboards-stamus reload
 
 **WARNING:** That will DELETE all your ``***SN ****`` Kibana 4 dashboards/visualisatons 
@@ -36,7 +36,7 @@ Reset dashboards to default ones
 
 If you would like to just reset to the originally provided dashboards in SELKS:  ::
 
- rm /etc/kibana/dashboards-loaded
+ rm /etc/kibana/kibana-dashboards-loaded
  /etc/init.d/kibana-dashboards-stamus reset
 
 **WARNING:** That will RESET all your Kibana 4 dashboards - 

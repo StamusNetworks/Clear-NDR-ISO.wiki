@@ -16,7 +16,7 @@ If the traffic you are inspecting contains vlans - in order to use the VLAN temp
 Reload the dashboards
 ~~~~~~~~~~~~~~~~~~~~~
 
-In order to reset and update the Kibana dashboards you need to do the following:  ::
+In order to reload and update the Kibana dashboards you need to do the following:  ::
 
  apt-get update && apt-get upgrade
  rm /etc/kibana/dashboards-loaded

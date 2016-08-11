@@ -3,15 +3,14 @@ SELKS comes with ready to use Kibana dashboards.
 Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived form the `GitHub repository located here <https://github.com/StamusNetworks/KTS>`_.  
 
 **NOTE:**  
-For best user experience use with 1680 x 1050 screen resolution!! 
+For best user experience use at least a 1680 x 1050 screen resolution!! 
 
-**NOTE:**  
-If the traffic you are inspecting contains vlans - in order to use the VLAN template, make sure you have enabled vlan tracking in suricata.yaml -
+From Scirius
+------------
 
-```bash
- vlan:
-   use-for-tracking: true
-```
+You can do a reload or reset of dashboards from the Scirius graphic interface -   
+ 
+Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
 
 From the command line
 ---------------------
@@ -50,12 +49,14 @@ Please make sure elasticsearch is running in order to update/reload the kibana d
 
 The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden during following the instructions above.
 
-From Scirius
-------------
+**NOTE:**  
+If the traffic you are inspecting contains vlans - in order to use the VLAN template, make sure you have enabled vlan tracking in suricata.yaml:
 
-You can do exactly the same as explained above(reload/reset) from the Scirius graphic interface -   
- 
-Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
+```yaml
+ vlan:
+   use-for-tracking: true
+```
+
 
 
 

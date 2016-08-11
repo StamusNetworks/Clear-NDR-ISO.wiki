@@ -8,7 +8,7 @@ Make sure you have commented out the line ``http.cors.enabled: true`` (bottom of
   
 then: ::
 
-    systemctl stop kibana.service
+    systemctl stop kibana
     /usr/share/elasticsearch/bin/plugin remove delete-by-query
     apt-get update && apt-get dist-upgrade
     chown -R kibana /opt/kibana/optimize/

@@ -15,6 +15,9 @@ upgrade major components: ::
     systemctl stop kibana
     /usr/share/elasticsearch/bin/plugin remove delete-by-query
     apt-get update && apt-get -y dist-upgrade
+
+then finalize upgrade of ELK stack and scirius : ::
+
     chown -R kibana /opt/kibana/optimize/
     /usr/share/elasticsearch/bin/plugin install delete-by-query
     systemctl restart elasticsearch

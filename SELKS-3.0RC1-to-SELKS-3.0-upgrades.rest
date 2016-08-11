@@ -10,7 +10,7 @@ Make sure you have commented out the line ``http.cors.enabled: true`` (bottom of
     #Enable Kibana logging
     #http.cors.enabled: true
   
-upgrade major components: ::
+First upgrade major components via the Debian distribution process: ::
 
     systemctl stop kibana
     /usr/share/elasticsearch/bin/plugin remove delete-by-query
@@ -24,26 +24,24 @@ then finalize upgrade of ELK stack and scirius: : ::
     systemctl restart kibana
 
 
-Update evebox interaction with systemd:  ::
+Now we need to update evebox interaction with systemd:  ::
 
     rm -f /etc/systemd/system/evebox.service
     systemctl daemon-reload
     systemctl restart evebox
 
-upgrade the python dependencies: ::
+and upgrade the python dependencies for scirius: ::
 
  pip install --upgrade 'django<1.9' django-tables2 GitPython pyinotify flup six django-dbbackup django-bootstrap3 django-revproxy ipy
  /etc/init.d/scirius restart
 
-load the new dashboards:  
+Finally you can load the new dashboards:  
 
 `How to load or update dashboards <https://github.com/StamusNetworks/SELKS/wiki/How-to-load-or-update-dashboards>`_.
 
-Upgrade kernel (optional):  
+or upgrade kernel (optional):  
 
 `How to upgrade kernel <https://github.com/StamusNetworks/SELKS/wiki/How-to-upgrade-kernel>`_
-
-Done
 
 
 

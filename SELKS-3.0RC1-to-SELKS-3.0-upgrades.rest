@@ -35,11 +35,13 @@ and upgrade the python dependencies for scirius: ::
  pip install --upgrade 'django<1.9' django-tables2 GitPython pyinotify flup six django-dbbackup django-bootstrap3 django-revproxy ipy
  /etc/init.d/scirius restart
 
-Finally you can load the new dashboards. Due to a naming change, it is necessary to do a reset of user dashboards and a reload of Stamus Networks dashboard. You can follow the documentation on this page to do the modifications:
+Finally you can load the new dashboards. Due to a naming change, it is necessary to do a reset of user dashboards (resulting in data loss if you have specific ones) and a reload of Stamus Networks dashboards. You can follow the documentation on this page to do the modifications:
 
 `How to load or update dashboards <https://github.com/StamusNetworks/SELKS/wiki/How-to-load-or-update-dashboards>`_.
 
-or upgrade kernel (optional):  
+Alternatively you can delete manually all unmodified dashboards and do a reload of Stamus Networks dashboards.
+
+A last step, can be the upgrade of the kernel:  
 
 `How to upgrade kernel <https://github.com/StamusNetworks/SELKS/wiki/How-to-upgrade-kernel>`_
 

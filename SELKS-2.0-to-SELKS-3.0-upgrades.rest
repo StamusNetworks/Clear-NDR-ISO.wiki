@@ -1,0 +1,2 @@
+There is no direct upgrade path from SELKS 2.0 to SELKS 3.0 due to a number of 
+breaking and compatibility changes in Elasticsearch 1.x to 2.x and Kibana 3.x to 4.x

@@ -55,7 +55,7 @@ From Scirius
 
 You can do exactly the same as explained above(reload/reset) from the Scirius graphic interface -   
  
-Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose an action
+Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
 
 
 

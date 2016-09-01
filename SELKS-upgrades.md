@@ -6,7 +6,7 @@ First upgrade major components via the Debian distribution process: ::
 
     systemctl stop kibana
     /usr/share/elasticsearch/bin/plugin remove delete-by-query
-    apt-get update && apt-get -y dist-upgrade
+    apt-get update && apt-get dist-upgrade
 
 then finalize upgrade of ELK stack and scirius: : ::
 

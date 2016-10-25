@@ -193,4 +193,12 @@ Elasticsearch `recommends using Oracle JAVA <https://github.com/StamusNetworks/S
 
 In general you can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data events but also correlate those to other systems logs as well - the pinnacle of it all.
 
+Logstash Tuning Considerations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Below are some links to the official guide for configuration and performance tuning for Logstash  :  
+
+- https://www.elastic.co/guide/en/logstash/current/performance-troubleshooting.html  
+- https://www.elastic.co/blog/logstash-configuration-tuning  
+
 

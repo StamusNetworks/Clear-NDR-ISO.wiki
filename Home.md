@@ -46,5 +46,8 @@ Welcome to the SELKS wiki!
 * [[Building SELKS]]
 * [[Customizing SELKS]]
 
+## Video Tutorials
+
+* [[SELKS 3 ESXi Installation Guide]]
 
 

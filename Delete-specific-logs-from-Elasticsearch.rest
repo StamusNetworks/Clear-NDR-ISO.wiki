@@ -18,4 +18,5 @@ To delete all HTTP records  from 07 December 2016::
 
  root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-http-2016.12.07"
 
+You can also have a look here `Data lifecycle <https://github.com/StamusNetworks/SELKS/wiki/Data-lifecycle>`_ for time range based deletions.
 

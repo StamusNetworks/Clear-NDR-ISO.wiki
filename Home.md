@@ -24,6 +24,7 @@ Welcome to the SELKS wiki!
 * [[Logrotate]]
 * [[Data lifecycle]]
 * [[Reset stats and logs]]
+* [[Delete specific logs from Elasticsearch]]
 
 #### Troubleshooting and Getting Help
 

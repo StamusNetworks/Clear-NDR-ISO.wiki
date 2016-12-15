@@ -1,22 +1,26 @@
+To delete all events from 09 Sept::  
+
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-*-2016.09.09"
+
 To delete all alerts from 09 December 2016::  
 
- root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-alert-2016.12.09"
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-alert-2016.12.09"
 
 To delete all TLS records  from 10 December 2016::   
 
- root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-tls-2016.12.10"
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-tls-2016.12.10"
 
 To delete all DNS records  from 08 December 2016::   
 
- root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-dns-2016.12.08"
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-dns-2016.12.08"
 
 To delete all SSH records  from 11 December 2016::   
 
- root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-ssh-2016.12.11"
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-ssh-2016.12.11"
 
 To delete all HTTP records  from 07 December 2016::   
 
- root@SELKS:~# wget --quiet -O - --method=DELETE "http://elasticsearch:9200/logstash-http-2016.12.07"
+ root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-http-2016.12.07"
 
 You can also have a look here `Data lifecycle <https://github.com/StamusNetworks/SELKS/wiki/Data-lifecycle>`_ for time range based deletions.
 

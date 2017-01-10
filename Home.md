@@ -52,4 +52,4 @@ Welcome to the SELKS wiki!
 * [[SELKS 3 ESXi Installation Guide]]
 
 ## Papers
- `SANS Institute InfoSec Reading Room - Continuous Monitoring: Build A World Class Monitoring System for Enterprise, Small Office, or Home <https://www.sans.org/reading-room/whitepapers/detection/continuous-monitoring-build-world-class-monitoring-system-enterprise-small-office-home-37477>`_.
+ [SANS Institute InfoSec Reading Room - Continuous Monitoring: Build A World Class Monitoring System for Enterprise, Small Office, or Home] (https://www.sans.org/reading-room/whitepapers/detection/continuous-monitoring-build-world-class-monitoring-system-enterprise-small-office-home-37477).

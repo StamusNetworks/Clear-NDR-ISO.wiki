@@ -1,0 +1,11 @@
+**NOTE**: This is a test SELKS 3 to SELKS 4 procedure. Please use on test/qa setups
+
+From a command shell on SELKS 3  
+Upgrade procedure: :: 
+ 
+ wget https://github.com/StamusNetworks/SELKS/raw/master/scripts/SELKS3-SELKS4-test/SN-S3-S4-Upgrade.sh
+ chmod 755 SN-S3-S4-Upgrade.sh
+ ./SN-S3-S4-Upgrade.sh  
+
+That will probably take about 20-30  min after which you should end up with SELKS 4 ready for testing and feedback.
+

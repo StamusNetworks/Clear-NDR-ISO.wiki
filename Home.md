@@ -41,6 +41,7 @@ Welcome to the SELKS wiki!
 * [[SELKS 2.0 to SELKS 3.0 upgrades]]
 * [[SELKS 3.0RC1 upgrades]]
 * [[SELKS 3.0RC1 to SELKS 3.0 upgrades]]
+* [[SELKS 3.0 to SELKS 4.0 upgrades - testing]]
 
 ## Developer documentation
 

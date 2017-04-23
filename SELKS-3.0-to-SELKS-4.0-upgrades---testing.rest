@@ -1,6 +1,6 @@
-**NOTE**: This is a test SELKS 3 to SELKS 4 procedure. Please use on test/qa setups.
+**NOTE**: This is a test SELKS 3.0 to SELKS 4.0 procedure. Please use on test/qa setups.
 
-Initial condition - a command shell on SELKS 3  
+Initial condition - a command shell on SELKS 3.0  
 
 Upgrade procedure: :: 
  

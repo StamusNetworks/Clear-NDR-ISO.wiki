@@ -9,6 +9,10 @@ Upgrade procedure: ::
  ./SN-S3-S4-Upgrade.sh  
 
 After the script is finished without errors - reboot SELKS.  
+After the reboot confirm all major services are up and running ok: ::
+ 
+ systemctl status suricata elasticsearch kibana logstash
+ supervisorctl status scirius
 
 The whole procedure will probably take about 20-30  min after which you should end up with SELKS 4.0 ready for testing and feedback.  
 If asked during the upgrade - please select JAVA 8 as your default JAVA.

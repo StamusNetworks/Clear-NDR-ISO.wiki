@@ -8,7 +8,7 @@ Upgrade procedure: ::
  chmod 755 SN-S3-S4-Upgrade.sh
  ./SN-S3-S4-Upgrade.sh  
 
-After the script is finished without errors - reboot SELKS.  
+After the script is finished (if no errors) - reboot SELKS.  
 After the reboot confirm all major services are up and running ok: ::
  
  systemctl status suricata elasticsearch kibana logstash

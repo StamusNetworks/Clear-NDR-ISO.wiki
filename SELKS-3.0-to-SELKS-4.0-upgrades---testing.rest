@@ -8,6 +8,6 @@ Upgrade procedure: ::
  chmod 755 SN-S3-S4-Upgrade.sh
  ./SN-S3-S4-Upgrade.sh  
 
-That will probably take about 20-30  min after which you should end up with SELKS 4 ready for testing and feedback.  
+That will probably take about 20-30  min after which you should end up with SELKS 4.0 ready for testing and feedback.  
 If asked during the upgrade - please select JAVA 8 as your default JAVA.
 

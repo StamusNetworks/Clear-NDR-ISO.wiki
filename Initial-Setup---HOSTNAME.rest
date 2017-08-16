@@ -1,4 +1,4 @@
 During SELKS install you will be asked at some point to put in a ``hostname``. The default is ``SELKS``. 
 
-If you do decide to change your hostname you must then go to scirius -> suricata -> edit
+If you do decide to change your hostname you must then go to `scirius -> suricata -> edit`
 and change the first field ``NAME`` to match your hostname.

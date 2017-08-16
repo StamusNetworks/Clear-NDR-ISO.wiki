@@ -47,28 +47,10 @@ SELKS makes use the following logstash config files: ::
  /etc/default/logstash
 
 
-Resetting to defaults
----------------------
+Reference configs
+-----------------
 
-If you have made any changes to the configs and would like to reset back to the default configuration that SELKS uses - please read on. Below are the SELKS default distribution config files that you can use to restore back: ::
-
- /opt/selks/Scripts/Configs/Logstash/
- /opt/selks/Scripts/Configs/Logstash/etc/
- /opt/selks/Scripts/Configs/Logstash/etc/logstash/
- /opt/selks/Scripts/Configs/Logstash/etc/logstash/conf.d/
- /opt/selks/Scripts/Configs/Logstash/etc/logstash/conf.d/logstash.conf
- /opt/selks/Scripts/Configs/Elasticsearch/
- /opt/selks/Scripts/Configs/Elasticsearch/etc/
- /opt/selks/Scripts/Configs/Elasticsearch/etc/elasticsearch/
- /opt/selks/Scripts/Configs/Elasticsearch/etc/elasticsearch/elasticsearch.yml
- /opt/selks/Scripts/Configs/Conky/
- /opt/selks/Scripts/Configs/Conky/etc/
- /opt/selks/Scripts/Configs/Conky/etc/conky/
- /opt/selks/Scripts/Configs/Conky/etc/conky/conky.conf
- /opt/selks/Scripts/Configs/Logrotate/
- /opt/selks/Scripts/Configs/Logrotate/etc/
- /opt/selks/Scripts/Configs/Logrotate/etc/logrotate.d/
- /opt/selks/Scripts/Configs/Logrotate/etc/logrotate.d/suricata
+You can also find some reference configs under -  `/opt/selks/Scripts/Configs/`
 
 These files are part of the ``selks-scripts-stamus`` Debian package that is installed by default on SELKS.
  

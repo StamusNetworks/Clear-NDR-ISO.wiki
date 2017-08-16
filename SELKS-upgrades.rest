@@ -1,6 +1,6 @@
 SELKS supports its own generic and standard Debian 64 bit packaging repositories. All SELKS packages by Stamus Networks are using the Debian packaging standard and routines.  
 
-For major SELKS upgrades - aka SELKS 3 to 4 you can follow the instructions for `SELKS Major Upgrades <https://github.com/StamusNetworks/SELKS/wiki#selks-major-upgrades>`_
+For major SELKS upgrades - aka SELKS 3 to SELKS 4 you can follow the instructions for `SELKS Major Upgrades <https://github.com/StamusNetworks/SELKS/wiki#selks-major-upgrades>`_
 
 For regular SELKS upgrades you can run the upgrade from the wrapper script located in  - `/opt/selks/Scripts/Setup/selks-upgrade_stamus.sh` 
 

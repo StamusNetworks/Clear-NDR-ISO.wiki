@@ -18,7 +18,7 @@ Suricata IDPS running on SELKS uses two config files: ::
  /etc/suricata/selks4-addin.yaml 
  /etc/suricata/suricata.yaml 
 
-The ``selks4-addin.yaml`` contains SELKS specific editions.
+The ``selks4-addin.yaml`` contains SELKS specific editions that override the corresponding config options in ``suricata.yaml``.
 
 Suricata is compiled on SELKS with the following configure line: ::
 

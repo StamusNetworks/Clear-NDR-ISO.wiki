@@ -17,16 +17,16 @@ Suricata 3.X dev at the moment of this writing - example below) is installed and
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
  root@SELKS:~# suricata --build-info
- This is Suricata version 3.1dev (rev ae11687)
- Features: NFQ PCAP_SET_BUFF LIBPCAP_VERSION_MAJOR=1 AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1   HAVE_HTP_URI_NORMALIZE_HOOK HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS 
+ This is Suricata version 4.0.0-dev (rev b8428378)
+ Features: NFQ PCAP_SET_BUFF AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK PCRE_JIT  HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS MAGIC 
  SIMD support: none
  Atomic intrisics: 1 2 4 8 byte(s)
  64-bits, Little-endian architecture
- GCC version 4.9.2, C version 199901
+ GCC version 6.3.0 20170516, C version 199901
  compiled with _FORTIFY_SOURCE=2
  L1 cache line size (CLS)=64
  thread local storage method: __thread
- compiled with LibHTP v0.5.22, linked against LibHTP v0.5.22
+ compiled with LibHTP v0.5.25, linked against LibHTP v0.5.25
  
  Suricata Configuration:
   AF_PACKET support:                       yes
@@ -41,23 +41,29 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
   Unix socket enabled:                     yes
   Detection enabled:                       yes
  
+  Libmagic support:                        yes
   libnss support:                          yes
   libnspr support:                         yes
   libjansson support:                      yes
   hiredis support:                         no
+  hiredis async with libevent:             no
   Prelude support:                         no
-  PCRE jit:                                no, libpcre 8.35 blacklisted
+  PCRE jit:                                yes
   LUA support:                             yes, through luajit
   libluajit:                               yes
   libgeoip:                                yes
   Non-bundled htp:                         yes
   Old barnyard2 support:                   no
   CUDA enabled:                            no
-  Hyperscan support:                       no
+  Hyperscan support:                       yes
   Libnet support:                          yes
  
+  Rust support (experimental):             no
+  Experimental Rust parsers:               no
+  Rust strict mode:                        no
+ 
   Suricatasc install:                      yes
-
+ 
   Profiling enabled:                       no
   Profiling locks enabled:                 no
  
@@ -66,25 +72,27 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
   Unit tests enabled:                      no
   Debug output enabled:                    no
   Debug validation enabled:                no
-
+ 
  Generic build parameters:
   Installation prefix:                     /usr
   Configuration directory:                 /etc/suricata/
   Log directory:                           /var/log/suricata/
-
+ 
   --prefix                                 /usr
   --sysconfdir                             /etc
   --localstatedir                          /var
-
+ 
   Host:                                    x86_64-pc-linux-gnu
   Compiler:                                gcc (exec name) / gcc (real)
   GCC Protect enabled:                     yes
   GCC march native enabled:                no
   GCC Profile enabled:                     no
   Position Independent Executable enabled: yes
-  CFLAGS                                   -g -O2 -fstack-protector-strong -Wformat -Werror=format-security
+  CFLAGS                                   -g -O2 -fdebug-prefix-map=/root/Work/packaging/deb-packaging/hyper-stretch/stamus-suricata/suricata-2017072801=. -fstack-protector-strong -Wformat -Werror=format-security
   PCAP_CFLAGS                               -I/usr/include
   SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
+ root@SELKS:~# 
+
 
 
 Suricata Tuning Considerations

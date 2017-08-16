@@ -22,7 +22,6 @@ Check if everything is up and running: ::
 
 If not: ::
 
- systemctl restart elasticsearch
- systemctl restart logstash
+ systemctl restart elasticsearch logstash kibana
 
 Done.

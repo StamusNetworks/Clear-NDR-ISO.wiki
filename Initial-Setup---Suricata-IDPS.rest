@@ -17,5 +17,6 @@ Also you need to set up Suricata to listen/sniff traffic on the correct interfac
 
 
 When prompted - enter the interface name you would like to use for sniffing.
+
 Done.
  

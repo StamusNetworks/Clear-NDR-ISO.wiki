@@ -50,7 +50,7 @@ SELKS makes use the following logstash config files: ::
 Reference configs
 -----------------
 
-You can also find some reference configs under -  `/opt/selks/Scripts/Configs/`
+You can also find some reference configs under the folder `/opt/selks/Scripts/Configs/`
 
 These files are part of the ``selks-scripts-stamus`` Debian package that is installed by default on SELKS.
  

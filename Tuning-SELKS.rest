@@ -3,7 +3,7 @@ Tuning, configuration and considerations
 
 Each major component can be independently upgraded of the others(unless there is inter dependency of course for some version).
 
-Tuning Suricata and Elasticsearch is a process and is highly dependent on a number of things and you can find some suggestions further down in this document.
+Tuning Suricata and Elasticsearch is a process and is highly dependent on a number of variables you can find some suggestions further down in this document.
 
 Please carefully consider and test HW needs before putting into production.
 
@@ -13,7 +13,7 @@ Suricata
 --------
 
 Suricata is build with dropping privileges capability.
-Suricata 3.X dev at the moment of this writing - example below) is installed and configured with the following
+Suricata 4.X dev at the moment of this writing - example below) is installed and configured with the following
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
  root@SELKS:~# suricata --build-info
@@ -98,7 +98,7 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 Suricata Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on.  
+There are a number of things that do come into consideration and do require copious research when tuning your Suricata IDS/IPS - traffic type, size, pps, avg packet size, number/type of rules enabled, runmode/type, HW used/available, NIC and so on. If you are willing and have the time and determination -  `read SEPTun <https://github.com/pevma/SEPTun>`_
 
 Some quick recommendations for better performance on high speed traffic you could consider are adjusting the below values(in `/etc/suricata/suricata.yaml`):
 
@@ -115,56 +115,9 @@ and further more:
 
 - `disable NIC offloading <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---Network-card-%28NIC%29-setup>`_
 
-For a more thorough reading you could use those articles below:
+For more information on ``what and how`` you are highly advised to refer to the Suricata's documentation page:
 
-- http://pevma.blogspot.se/2013/12/suricata-and-grand-slam-of-open-source.html
-- http://pevma.blogspot.se/2014/03/suricata-prepearing-10gbps-network.html
-- https://home.regit.org/2012/07/suricata-to-10gbps-and-beyond/
-
-plus for more information on ``what and how`` you are highly advised to refer to the Suricata's wiki page:
-
-- https://redmine.openinfosecfoundation.org/projects/suricata
-
-
-Elasticsearch and Logstash
---------------------------
-
-Elasticsearch and Logstash use the default configuration settings and directories 
-with only the following changes/additions for Elasticsearch in ``/etc/elasticsearch/elasticsearch.yml`` ::
-
- # Prevent swapping
- # as explained here - 
- # http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-configuration.html 
- bootstrap.mlockall: true
- 
- #Disable multicast discovery
- discovery.zen.ping.multicast.enabled: false
- 
- # Incease Thread poools #
- threadpool:
-     search:
-         type: fixed
-         size: 10000
- 
- # Increase memory for indexing
- indices.memory.index_buffer_size: 25%
- 
- # Increase the refresh interval
- index.refresh_interval: 20s
- 
- # Limit fielddata cache 
- indices.fielddata.cache.size: 35%
- 
- # as per
- # https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html
- # to help facilitate having everything on the same machine
- cluster.routing.allocation.same_shard.host: true
- 
- # SELKS is all-in-one distro so we disable replicas
- index.number_of_replicas: 0
- 
- # avoid issues with IP changes
- network.bind_host: 127.0.0.1
+- http://suricata.readthedocs.io/en/latest/  
 
 
 Elasticsearch Tuning Considerations
@@ -172,7 +125,7 @@ Elasticsearch Tuning Considerations
 
 `Elasticsearch <https://www.elastic.co/products/elasticsearch>`_ is capable of digesting of tens of thousands of logs per second and subsequently giving you the power of sorting, searching and filtering of billions of log entries seamlessly with the right set up/tuning. All that with native `JSON` log importing  - a standard output of Suricata IDS/IPS.  
 
-When all `JSON` outputs are enabled in Suricata's `/etc/suricata/suricta.yaml` on a high speed traffic  - that could easily result in hundreds of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default configuration must be adjusted accordingly.  
+When all `JSON` outputs are enabled in Suricata's ``/etc/suricata/selks4-addin.yaml`` on a high speed traffic  - that could easily result in hundreds of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default configuration must be adjusted accordingly.  
 
 Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch` (add to the bottom of the file) for example: ::
 
@@ -202,7 +155,7 @@ Elasticsearch `recommends using Oracle JAVA <https://github.com/StamusNetworks/S
 In general you can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data events but also correlate those to other systems logs as well - the pinnacle of it all.
 
 Logstash Tuning Considerations
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Below are some links to the official guide for configuration and performance tuning for Logstash  :  
 

@@ -2,7 +2,7 @@
 Step 1
 ------
 
-Edit ``/etc/suricata/suricata.yaml`` and adjust your ``HOME_NET`` and/or ``EXTERNL_NET`` and other network variables as needed.
+Edit ``/etc/suricata/suricata.yaml`` and adjust your ``HOME_NET`` and/or ``EXTERNAL_NET`` and other network variables as needed.
 
 Step 2
 ------

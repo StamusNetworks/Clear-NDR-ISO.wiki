@@ -1,0 +1,29 @@
+
+Step 1
+------
+
+The very first thing you need to do is set up Suricata to listen/sniff traffic on the correct interface. For that you can double click on the desktop icon ``Setup ids interface`` or run the setup script on the command line : ::
+
+ root@SELKS:~# /opt/selks/Scripts/Setup/setup-selks-ids-interface.sh 
+
+ Please supply a network interface to set up SELKS Suricata IDS inspection on
+ INTERFACE: 
+ enp0s3
+
+
+When prompted - enter the interface name you would like to use for sniffing.
+
+Step 2
+------
+
+Edit ``/etc/suricata/suricata.yaml`` and adjust your ``HOME_NET`` and/or ``EXTERNL_NET`` and other network variables as needed.
+
+Step 3
+------
+
+Restart suricata:  ::
+
+ systemctl restart suricata
+
+
+ 

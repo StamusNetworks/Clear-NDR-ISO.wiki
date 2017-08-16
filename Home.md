@@ -6,6 +6,7 @@ Welcome to the SELKS wiki!
 * [[Initial Setup - Network card (NIC) setup]]
 * [[Initial Setup - JAVA]]
 * [[Initial Setup - HOSTNAME]]
+* [[Initial Setup - Suricata IDPS]]
 
 ## Tuning and Maintenance 
 * [[Config files]]

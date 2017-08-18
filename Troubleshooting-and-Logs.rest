@@ -1,4 +1,4 @@
-If things are not working as expected or you are experiencing some trouble and would like to have a further look please find below SELKS's major components log locations:
+If things are not working as expected or you are experiencing some trouble and would like to have a further look please find below SELKS's major components log and documentation locations:
 
 Suricata
 --------

@@ -9,6 +9,7 @@ Prerequisite
 **NOTE:**  
 You can build SELKS from scratch with a choice of a OS distribution based on one of the below:
 
+* Debian Stretch
 * Debian Jessie
 * Debian Wheezy 
 
@@ -20,7 +21,7 @@ You need a Debian Wheezy(or Jessie - depending on what SELKS base OS distributio
 Get the sources and prepare the system
 --------------------------------------
 
-Get source from git (Debian Jessie based SELKS): ::
+Get source from git (Debian Jessie/Stretch based SELKS): ::
 
  git clone https://github.com/StamusNetworks/SELKS.git
 

@@ -19,9 +19,7 @@ Log files: ::
 
  /var/log/elasticsearch/elasticsearch.log
 
-Unassigned shards: ::
-
- https://www.elastic.co/guide/en/elasticsearch/reference/current/cat-shards.html
+`Unassigned shards <https://www.elastic.co/guide/en/elasticsearch/reference/current/cat-shards.html>`_
 
 Logstash
 --------

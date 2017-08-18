@@ -14,13 +14,13 @@ These repositories provide Debian package for the newest Suricata IDS/IPS , htp 
 
 You can use as follows: ::
 
-    wget -O - -q http://packages.stamus-networks.com/packages.stamus-networks.com.gpg.key | apt-key add - && \
+    wget -O - -q http://packages.stamus-networks.com/packages.selks4.stamus-networks.com.gpg.key | apt-key add - && \
     apt-get update
 
 Then  you can add the following : ::
 
- deb http://packages.stamus-networks.com/selks3/debian/ jessie main
- deb http://packages.stamus-networks.com/selks3/debian-kernel/ jessie main
+ deb http://packages.stamus-networks.com/selks4/debian/ stretch main
+ deb http://packages.stamus-networks.com/selks4/debian-kernel/ stretch main
 
 
 in ``/etc/apt/sources.list.d/stamus.list`` for example.

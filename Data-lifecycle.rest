@@ -2,14 +2,36 @@ SELKS uses the powerful open source `elasticsearch <https://www.elastic.co/produ
 
 In order to keep the disk space and data in check you can follow these simple steps using `elasticsearch-curator <http://www.elastic.co/guide/en/elasticsearch/client/curator/current/getting-started.html>`_.
 
-Curator already comes installed and set up in SELKS - below is a how to do it form scratch if needed.
+Curator already comes installed and set up in SELKS: ::
 
-* Install curator (for compatibility reasons we use version lower than 4.0)
-``root@SELKS:~# pip install 'elasticsearch-curator<4.0'``
+ root@SELKS:/# dpkg -l |grep curator
+ ii  elasticsearch-curator                4.3.1                             amd64        Have indices in Elasticsearch? This is the tool for you!\n\nLike a museum curator manages the exhibits and collections on display, \nElasticsearch Curator helps you curate, or manage your indices.
+ root@SELKS:/# 
 
-* Set up a cron job
-You can just add that line to your ``/etc/crontab``: ::
 
- 0 3 * * * root /usr/local/bin/curator delete indices --older-than 16 --time-unit days  --timestring '\%Y.\%m.\%d'
+There is also a cronjob  that is already set in ``/etc/crontab/``: ::
+ 
+ 0 4 * * * root /opt/selks/delete-old-logs.sh  
 
-That will kick in every day at 3 am and clean up/delete all the indices(data) older than 16 days from elsticsearch.
+That will kick in every day at 4 am and clean up/delete all the indices(data) older than 14 days from elsticsearch: ::
+
+ root@SELKS:/opt/tests# cat /opt/selks/delete-old-logs.sh
+ #!/bin/bash
+ 
+ /opt/elasticsearch-curator/curator_cli delete_indices --filter_list '
+ [
+   {
+     "filtertype": "age",
+     "source": "creation_date",
+     "direction": "older",
+     "unit": "days",
+     "unit_count": 14
+   },
+   {
+     "filtertype": "pattern",
+     "kind": "prefix",
+     "value": "logstash*"
+   }
+ ]
+ '
+ root@SELKS:/opt/tests# 

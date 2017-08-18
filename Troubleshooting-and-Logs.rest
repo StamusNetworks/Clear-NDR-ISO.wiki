@@ -15,11 +15,12 @@ The folder ``/var/log/suricata/core/`` will contain any core dumps in case of a 
 Elasticsearch
 -------------
 
-Log files: ::
+- Log files
+::
 
  /var/log/elasticsearch/elasticsearch.log
 
-`Info about unassigned shards <https://www.elastic.co/guide/en/elasticsearch/reference/current/cat-shards.html>`_
+- `Info about unassigned shards <https://www.elastic.co/guide/en/elasticsearch/reference/current/cat-shards.html>`_
 
 Logstash
 --------

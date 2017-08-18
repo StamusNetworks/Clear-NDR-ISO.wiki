@@ -15,7 +15,7 @@ There is also a cronjob  that is already set in ``/etc/crontab/``: ::
 
 That will kick in every day at 4 am and clean up/delete all the indices(data) older than 14 days from elsticsearch: ::
 
- root@SELKS:/opt/tests# cat /opt/selks/delete-old-logs.sh
+ root@SELKS:/# cat /opt/selks/delete-old-logs.sh
  #!/bin/bash
  
  /opt/elasticsearch-curator/curator_cli delete_indices --filter_list '
@@ -34,4 +34,4 @@ That will kick in every day at 4 am and clean up/delete all the indices(data) ol
    }
  ]
  '
- root@SELKS:/opt/tests# 
+ root@SELKS:/# 

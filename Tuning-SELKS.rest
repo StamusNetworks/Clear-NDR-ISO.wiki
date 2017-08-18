@@ -12,7 +12,7 @@ SELKS is based on `Debian live <http://live.debian.net/>`_.
 Suricata
 --------
 
-Suricata is build with dropping privileges capability.
+Suricata is build with dropping privileges capability.Hyperscan is also available and enabled in suricata
 Suricata 4.X dev at the moment of this writing - example below) is installed and configured with the following
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
 
@@ -106,9 +106,7 @@ Some quick recommendations for better performance on high speed traffic you coul
 - decrease the default ``flow-timeouts:`` (at least for TCP)
 - set ``checksum-validation: no``
 - increase ``max-pending-packets`` value
-- confirm ``mpm-algo: ac-ks``
 - change to high profile in -> ``detect-engine:`` ``profile: high``
-- change mpm context to full -> ``detect-engine:`` ``sgh-mpm-context: full``
 - increase the ``request-body-limit:`` and ``response-body-limit:`` values
 
 and further more:
@@ -145,8 +143,8 @@ If you have the memory  - optimal mem config settings for a one node elasticsear
 
 There is much MUCH more to tuning Elasticsearch than just changing those values. Elasticsearch is a powerful and wonderful Open Source application and much more is needed to be able to understand it and tune it properly. Here are some basic recommendation links:  
 
-- https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html
-- https://www.elastic.co/guide/en/elasticsearch/guide/current/deploy.html
+- https://www.elastic.co/guide/en/elasticsearch/guide/master/heap-sizing.html
+- https://www.elastic.co/guide/en/elasticsearch/guide/master/deploy.html
 - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
 
 **NOTE:**

@@ -1,6 +1,6 @@
 Here is a simple example.
 
-Get a Debian Jessie (virtual machine or your work machine...whichever) up and running and make sure it has 8-10GB of free space.
+Get a Debian Jessie/Stretch (virtual machine or your work machine...whichever) up and running and make sure it has 8-10GB of free space.
 
 4 easy steps:
 

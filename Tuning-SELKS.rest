@@ -88,7 +88,7 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
   GCC march native enabled:                no
   GCC Profile enabled:                     no
   Position Independent Executable enabled: yes
-  CFLAGS                                   -g -O2 -fdebug-prefix-map=/root/Work/packaging/deb-packaging/hyper-stretch/stamus-suricata/suricata-2017072801=. -fstack-protector-strong -Wformat -Werror=format-security
+  CFLAGS                                   -g -O2 -fstack-protector-strong -Wformat -Werror=format-security
   PCAP_CFLAGS                               -I/usr/include
   SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
  root@SELKS:~# 

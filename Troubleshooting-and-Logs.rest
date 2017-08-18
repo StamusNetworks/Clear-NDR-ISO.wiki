@@ -11,6 +11,8 @@ Log files and folders: ::
 
 The folder ``/var/log/suricata/core/`` will contain any core dumps in case of a segfault. Further reading on what to do and `how to report Suricata bugs <https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Reporting_Bugs>`_.
 
+- `Suricata documentation <https://readthedocs.org/projects/suricata/>`_
+
 
 Elasticsearch
 -------------
@@ -29,6 +31,10 @@ Log files: ::
 
  /var/log/logstash/logstash.log
 
+ELK docs
+--------
+
+`Elasticsearch Logstash Kibana documentation <https://www.elastic.co/guide/index.html>`_
 
 
 

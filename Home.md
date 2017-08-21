@@ -35,7 +35,7 @@ Welcome to the SELKS wiki!
 
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]
 
-## SELKS regular Upgrades
+## SELKS Regular Upgrades
 
 * [[SELKS upgrades]]
 

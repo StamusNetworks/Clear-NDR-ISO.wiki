@@ -29,7 +29,7 @@ Usually this could be sufficient:  ::
 reboot and then verify: ::
 
  root@SELKS:~# uname -a
- Linux SELKS 4.12.8-stamus-amd64 #1 SMP Mon Aug 21 09:48:11 WEST 2016 x86_64 GNU/Linux
+ Linux SELKS 4.12.8-stamus-amd64 #1 SMP Mon Aug 21 09:48:11 WEST 2017 x86_64 GNU/Linux
  root@SELKS:~# 
  
 

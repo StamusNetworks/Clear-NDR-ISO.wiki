@@ -1,10 +1,10 @@
-**NOTE**: This is a test SELKS 3.0 to SELKS 4.0 upgrade procedure. Please use on test/qa setups.
+**NOTE**: This is a test SELKS 3.0 to SELKS 4.0 upgrade procedure. Please use on test/qa setups first.
 
 Initial condition - a command shell on SELKS 3.0  
 
 Upgrade procedure: :: 
  
- wget https://github.com/StamusNetworks/SELKS/raw/master/scripts/SELKS3-SELKS4-test/SN-S3-S4-Upgrade.sh
+ wget https://github.com/StamusNetworks/SELKS/raw/master/scripts/SELKS3-SELKS4/SN-S3-S4-Upgrade.sh
  chmod 755 SN-S3-S4-Upgrade.sh
  ./SN-S3-S4-Upgrade.sh  
 

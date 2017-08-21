@@ -7,7 +7,7 @@ Edit ``/etc/suricata/suricata.yaml`` and (if needed) adjust your ``HOME_NET`` an
 Step 2
 ------
 
-Also you need to set up Suricata to listen/sniff traffic on the correct interface. For that you can double click on the desktop icon ``Setup-IDS-Interface`` or run the setup script on the command line : ::
+Also you need to set up Suricata to listen/sniff traffic on the correct/desired interface. For that you can double click on the desktop icon ``Setup-IDS-Interface`` or run the setup script on the command line : ::
 
  root@SELKS:~# /opt/selks/Scripts/Setup/setup-selks-ids-interface.sh 
 

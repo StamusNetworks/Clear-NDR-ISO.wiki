@@ -12,7 +12,6 @@ Welcome to the SELKS wiki!
 * [[Config files]]
 * [[Tuning SELKS]]
 * [[Running SELKS in production]]
-* [[SELKS upgrades]]
 * [[How to load or update dashboards]]
 * [[How to upgrade kernel]]
 * [[How to compile latest Suricata on SELKS]]
@@ -35,6 +34,10 @@ Welcome to the SELKS wiki!
 ##### Misc
 
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]
+
+## SELKS regular Upgrades
+
+* [[SELKS upgrades]]
 
 ## SELKS Major Upgrades
 * [[SELKS 1.2 to SELKS 2.0 upgrades]]

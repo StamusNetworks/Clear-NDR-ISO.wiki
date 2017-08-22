@@ -2,6 +2,8 @@
 
 Initial condition - a command shell on SELKS 3.0  
 
+It is recommended to follow the onscreen instructions and if needed answer "yes" to all changes. At the end of the upgrade you will be asked to enter the interface that you will use for IDS/sniffing. Please enter (``eth0`` for example) the interface name and reboot when the script is done.
+
 Upgrade procedure: :: 
  
  wget https://github.com/StamusNetworks/SELKS/raw/master/scripts/SELKS3-SELKS4/SN-S3-S4-Upgrade.sh

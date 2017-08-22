@@ -2,7 +2,7 @@
 
 Initial condition - a command shell on SELKS 3.0  
 
-It is recommended to follow the onscreen instructions and if needed answer "yes" to all changes. At the end of the upgrade you will be asked to enter the interface that you will use for IDS/sniffing. Please enter (``eth0`` for example) the interface name and reboot when the script is done.
+It is recommended to follow the onscreen instructions and if needed answer "yes" to all changes. At the end of the upgrade you will be asked to enter the interface that you will use for IDS/sniffing. Please enter (``eth0`` for example) the interface name.
 
 Upgrade procedure: :: 
  
@@ -11,6 +11,7 @@ Upgrade procedure: ::
  ./SN-S3-S4-Upgrade.sh  
 
 After the script is finished (if no errors) - reboot SELKS.  
+
 After the reboot confirm all major services are up and running ok: ::
  
  systemctl status suricata elasticsearch kibana logstash

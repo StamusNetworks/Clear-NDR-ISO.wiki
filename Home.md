@@ -20,6 +20,9 @@ Welcome to the SELKS wiki!
 * [[Scirius backup]]
 * [[Misc improvements]]
 
+#### Monitoring the system
+* [[Metricbeat]]
+
 #### Data and logs
 * [[Logrotate]]
 * [[Data lifecycle]]

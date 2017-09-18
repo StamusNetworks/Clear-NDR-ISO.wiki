@@ -10,9 +10,9 @@ Here is how to enable and install those:  ::
  
  selks-user@SELKS:/usr/share/metricbeat$ sudo ./scripts/import_dashboards
  
- selks-user@SELKS:~$ sudo systemctl start metricbeat
+ selks-user@SELKS:/usr/share/metricbeat$ sudo systemctl start metricbeat
  
- selks-user@SELKS:~$ sudo systemctl restart elasticsearch logstash kibana
+ selks-user@SELKS:/usr/share/metricbeat$ sudo systemctl restart elasticsearch logstash kibana
 
 Now in Kibana and in Scirius (drop down menu on the left upper corner) you should have ready to use system monitoring dashboards.
 

@@ -8,7 +8,7 @@ Here is how to enable and install those:  ::
  
  selks-user@SELKS:~$ cd /usr/share/metricbeat/
  
- selks-user@SELKS:/usr/share/metricbeat$ ./scripts/import_dashboards
+ selks-user@SELKS:/usr/share/metricbeat$ sudo ./scripts/import_dashboards
  
  selks-user@SELKS:~$ sudo systemctl start metricbeat
  

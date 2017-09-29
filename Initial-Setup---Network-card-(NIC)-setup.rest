@@ -11,7 +11,7 @@ You need to disable all offloading on the sniffing network card in order for the
 
 You can check the current status if a particular interface using `ethtool`:  ::
 
- ehtool -k eth3 
+ ethtool -k eth3 
 
 Step 1
 ------

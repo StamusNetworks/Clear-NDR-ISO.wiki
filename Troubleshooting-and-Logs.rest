@@ -27,12 +27,11 @@ Elasticsearch
 Logstash
 --------
 
+`Performance Tuning <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_ 
+
 Log files: ::
 
  /var/log/logstash/logstash.log
-
-`Performance Tuning <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_   
-
 
 ELK docs
 --------

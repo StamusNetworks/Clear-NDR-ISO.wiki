@@ -27,7 +27,7 @@ Elasticsearch
 Logstash
 --------
 
-`Performance Tuning <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_ 
+`Performance tuning and troubleshooting <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_ 
 
 - Log files
 ::

@@ -7,3 +7,24 @@ For regular SELKS upgrades you can run the upgrade from the wrapper script locat
 For major SELKS upgrades - for example SELKS 3 to SELKS 4 you can follow the instructions for `SELKS Major Upgrades <https://github.com/StamusNetworks/SELKS/wiki#selks-major-upgrades>`_
 
 It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly. So answer yes when you are asked for file overwrite might be a good idea in most cases.
+
+If you encounter the following error during an upgrade: ::
+
+  Setting up desktop-base (9.0.2+deb9u1) ...
+ update-alternatives: error: cannot stat file '/etc/alternatives/desktop-background': Invalid argument
+ dpkg: error processing package desktop-base (--configure):
+ subprocess installed post-installation script returned error exit status 2
+ Errors were encountered while processing:
+ desktop-base
+ E: Sub-process /usr/bin/dpkg returned an error code (1)
+
+The proper way to fix this is: ::
+
+ yes | cp -rf /etc/alternatives/desktop-background /usr/share/images/desktop-base/desktop-background-selks
+ rm /etc/alternatives/desktop-background  
+ update-alternatives --install  /usr/share/images/desktop-base/desktop-background desktop-background /usr/share/images/desktop-base/desktop-background-selks 75   
+ update-alternatives --set desktop-background /usr/share/images/desktop-base/desktop-background-selks 
+
+then run again: ::
+
+ opt/selks/Scripts/Setup/selks-upgrade_stamus.sh

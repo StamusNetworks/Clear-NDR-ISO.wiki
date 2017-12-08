@@ -1,0 +1,8 @@
+A basic check of the service status would show if all the critical services are up and running: ::
+
+ systemctl status suricata
+ systemctl status elasticsearch
+ systemctl status logstash
+ systemctl status kibana
+ supervisorctl status scirius
+ systemctl status evebox

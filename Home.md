@@ -32,6 +32,7 @@ Welcome to the SELKS wiki!
 #### Troubleshooting and Getting Help
 
 * [[Troubleshooting and Logs]]
+* [[Services status check]]
 * [[Getting Help]]
 
 ##### Misc

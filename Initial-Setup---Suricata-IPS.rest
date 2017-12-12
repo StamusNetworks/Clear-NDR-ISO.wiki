@@ -15,7 +15,9 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
     cluster-id: 98
     copy-mode: ips
     copy-iface: enp1s0f1
-    buffer-size: 64535
+    tpacket-v3: yes
+    ring-size: 2048
+    block-size: 32768
     use-mmap: yes
 
   - interface: enp1s0f1
@@ -25,7 +27,9 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
     cluster-type: cluster_flow
     copy-mode: ips  
     copy-iface: enp1s0f0
-    buffer-size: 64535
+    tpacket-v3: yes
+    ring-size: 2048
+    block-size: 32768
     use-mmap: yes 
 
 also make sure in ``/etc/network/interfaces``: ::

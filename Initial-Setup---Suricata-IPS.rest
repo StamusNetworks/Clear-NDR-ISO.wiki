@@ -7,7 +7,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
 
  af-packet:
   - interface: enp1s0f0
-    threads:auto
+    threads: 4 # NOTE: pick up number of thread that is half the available on the machine
     defrag: yes
     cluster-type: cluster_flow
     cluster-id: 98
@@ -17,7 +17,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
     use-mmap: yes
 
   - interface: enp1s0f1
-    threads: auto
+    threads: 4 # NOTE: pick up number of thread that is half the available on the machine
     cluster-id: 97
     defrag: yes
     cluster-type: cluster_flow
@@ -29,7 +29,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
 also make sure in ``/etc/network/interfaces``: ::
 
  auto lo
- iface lo inetloopback
+ iface lo inet loopback
  
  allow-hotplug eno1
  iface eno1 inet static  # Management interface
@@ -58,6 +58,6 @@ From Scirius transform the rules you would like from ``alert`` to ``drop``:
 3. Select type ``Drop`` and a ruleset to be used.
 4. Click on ``Valid``
 5. From the ``Suricata`` main tab in Scirius - select ``Ruleset actions`` on the left hand side panel 
-6. Select ``Update``, ``Build``, ``Push`` and ``Apply``
+6. Select ``Update``(optional),  ``Build``, ``Push`` and ``Apply``
 
 

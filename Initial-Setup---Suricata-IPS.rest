@@ -3,11 +3,13 @@ An example for a Suricata IPS set up with SELKS.
 Step 1
 ------
 
+**NOTE**: On big multi core set ups the total number of threads combined for both interfaces should not be more than the (total number of cores - 4). Ideally less than that as there is also Elasticsearch that needs CPUs.
+
 In ``/etc/suricata/selks4-addin.yaml`` : ::
 
  af-packet:
   - interface: enp1s0f0
-    threads: 4 # NOTE: pick up number of threads that is half the available on the machine
+    threads: 4 # or a number that is below half the number of cores available
     defrag: yes
     cluster-type: cluster_flow
     cluster-id: 98
@@ -17,7 +19,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
     use-mmap: yes
 
   - interface: enp1s0f1
-    threads: 4 # NOTE: pick up number of threads that is half the available on the machine
+    threads: 4 # or a number that is below half the number of cores available
     cluster-id: 97
     defrag: yes
     cluster-type: cluster_flow

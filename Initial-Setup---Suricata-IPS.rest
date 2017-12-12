@@ -51,13 +51,13 @@ also make sure in ``/etc/network/interfaces``: ::
 Step 2
 ------
 
-From Scirius transform the rules you would like from ``alert`` to ``drop``::
- 
-- Select a rule that you would like to transform into ``drop`` action
-- Under ``Actions`` in the left hand side panel select ``Transform rule``
-- Select type ``Drop`` and a ruleset to be used.
-- Click on ``Valid``
-- From the ``Suricata`` main tab in Scirius - select ``Ruleset actions`` on the left hand side panel 
-- Select ``Update``, ``Build``, ``Push`` and ``Apply``
+From Scirius transform the rules you would like from ``alert`` to ``drop``:  
+
+1. Select a rule that you would like to transform into ``drop`` action
+2. Under ``Actions`` in the left hand side panel select ``Transform rule``
+3. Select type ``Drop`` and a ruleset to be used.
+4. Click on ``Valid``
+5. From the ``Suricata`` main tab in Scirius - select ``Ruleset actions`` on the left hand side panel 
+6. Select ``Update``, ``Build``, ``Push`` and ``Apply``
 
 

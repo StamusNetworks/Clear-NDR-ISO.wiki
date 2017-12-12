@@ -7,7 +7,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
 
  af-packet:
   - interface: enp1s0f0
-    threads: 4 # NOTE: pick up number of thread that is half the available on the machine
+    threads: 4 # NOTE: pick up number of threads that is half the available on the machine
     defrag: yes
     cluster-type: cluster_flow
     cluster-id: 98
@@ -17,7 +17,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
     use-mmap: yes
 
   - interface: enp1s0f1
-    threads: 4 # NOTE: pick up number of thread that is half the available on the machine
+    threads: 4 # NOTE: pick up number of threads that is half the available on the machine
     cluster-id: 97
     defrag: yes
     cluster-type: cluster_flow

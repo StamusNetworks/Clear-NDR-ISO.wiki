@@ -1,4 +1,4 @@
-An example for a Suricata IPS set up with SELKS.
+An example for AF-PACKET Suricata IPS set up with SELKS.
 
 Step 1
 ------

@@ -7,6 +7,7 @@ Welcome to the SELKS wiki!
 * [[Initial Setup - JAVA]]
 * [[Initial Setup - HOSTNAME]]
 * [[Initial Setup - Suricata IDPS]]
+* [[Initial Setup - Suricata IPS]]
 
 ## Tuning and Maintenance 
 * [[Config files]]

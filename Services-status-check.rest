@@ -6,3 +6,7 @@ A basic check of the service status would show if all the critical services are 
  systemctl status kibana
  supervisorctl status scirius
  systemctl status evebox
+
+Or in one shot: ::
+
+ systemctl status suricata elasticsearch logstash kibana evebox && supervisorctl status scirius

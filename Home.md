@@ -17,6 +17,7 @@ Welcome to the SELKS wiki!
 * [[How to upgrade kernel]]
 * [[How to compile latest Suricata on SELKS]]
 * [[Using the SELKS Debian Repositories]]  
+* [[Ruleset updates]]
 * [[Alert suppression  and threshold.conf]]
 * [[Scirius backup]]
 * [[Misc improvements]]

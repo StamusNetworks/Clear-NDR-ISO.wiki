@@ -1,0 +1,6 @@
+Ruleset updates
+---------------
+
+There is a cronjob in ``/etc/crontab`` that updates the rules/ruleset used daily. 
+
+If needed you could adjust the timing from there.

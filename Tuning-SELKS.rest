@@ -125,21 +125,14 @@ Elasticsearch Tuning Considerations
 
 When all `JSON` outputs are enabled in Suricata's ``/etc/suricata/selks4-addin.yaml`` on a high speed traffic  - that could easily result in hundreds of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default configuration must be adjusted accordingly.  
 
-Some quick recommendations for better performance could be to increase the ``heap size`` and enable ``mem locking`` in `/etc/default/elasticsearch` (add to the bottom of the file) for example: ::
+Some quick recommendations (if you have the memory - you can try with 8g/10g/16g as well) for better performance could be to increase the memory available to Elasticsearch - in relation to the total available on the server/machine in ``/etc/elasticsearch/jvm.options``: :: 
 
+-Xms32g
+-Xmx32g
 
- ES_HEAP_SIZE=8g  
- MAX_LOCKED_MEMORY=unlimited
+save it and restart ``systemctl restart elasticsearch``   
 
-save it and restart ``systemctl restart elasticsearch``
-
-If you have the memory  - optimal mem config settings for a one node elasticsearch in SELKS configuration could be: ::
-
-
- ES_HEAP_SIZE=30g
- MAX_LOCKED_MEMORY=unlimited
-
-**NOTE:** Please note you will need around 60G RAM for that set up for Elasticsearch - optimal performance.
+**NOTE:** max recommended RAM per ES node is 32g!
 
 There is much MUCH more to tuning Elasticsearch than just changing those values. Elasticsearch is a powerful and wonderful Open Source application and much more is needed to be able to understand it and tune it properly. Here are some basic recommendation links:  
 
@@ -154,6 +147,13 @@ In general you can use Elasticsearch to centralize all your logging needs from d
 
 Logstash Tuning Considerations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Some quick recommendations (if you have the memory - you can try with 6g/8g as well) for better performance could be to increase the memory available to Logstash - in relation to the total available on the server/machine in ``/etc/logstash/jvm.options``: :: 
+
+-Xms4g
+-Xmx4g
+
+save it and restart ``systemctl restart logstash`` 
 
 Below are some links to the official guide for configuration and performance tuning for Logstash  :  
 

@@ -6,7 +6,7 @@ For regular SELKS upgrades you can run the upgrade from the wrapper script locat
 
 For major SELKS upgrades - for example SELKS 3 to SELKS 4 you can follow the instructions for `SELKS Major Upgrades <https://github.com/StamusNetworks/SELKS/wiki#selks-major-upgrades>`_
 
-It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly. So answer yes when you are asked for file overwrite might be a good idea in most cases.
+It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly.  So answer ``Y`` if/when you are asked what you would like to do about configuration file differences during the upgrade. This will be ideal in most cases.
 
 If you encounter the following error during an upgrade: ::
 

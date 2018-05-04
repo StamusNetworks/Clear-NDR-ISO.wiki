@@ -1,3 +1,6 @@
+Regular upgrade
+===============
+
 SELKS supports its own generic and standard Debian 64 bit packaging repositories. All SELKS packages by Stamus Networks are using the Debian packaging standard and routines.  
 
 For regular SELKS upgrades you can run the upgrade from the wrapper script located in: ::
@@ -7,6 +10,12 @@ For regular SELKS upgrades you can run the upgrade from the wrapper script locat
 For major SELKS upgrades - for example SELKS 3 to SELKS 4 you can follow the instructions for `SELKS Major Upgrades <https://github.com/StamusNetworks/SELKS/wiki#selks-major-upgrades>`_
 
 It is recommended to use SELKS provided version of configuration files as they will guarantee you that the system will work correctly.  So answer ``Y`` if/when you are asked what you would like to do about configuration file differences during the upgrade. This will be ideal in most cases.
+
+Known upgrade errors and fixes
+==============================
+
+Desktop base
+-------------
 
 If you encounter the following error during an upgrade: ::
 
@@ -28,3 +37,23 @@ The proper way to fix this is: ::
 then run again: ::
 
  opt/selks/Scripts/Setup/selks-upgrade_stamus.sh
+
+Logstash 5.6.9+ breaking upgrade
+--------------------------------
+
+During a 5.6.9 upgrade and above you may experience the similar to the following error: ::
+
+ [2018-04-19T08:27:00,017][ERROR][logstash.pipeline ] Exception in pipelineworker, the pipeline stopped processing 
+ new events, please check your filter configuration and restart Logstash. {"exception"=>"undefined method tr' for 
+ -73.6992:Float", "backtrace"=>["/usr/share/logstash/vendor/bundle/jruby/1.9/gems/logstash-filter-mutate- 
+ 3.3.1/lib/logstash/filters/mutate.rb:344:inconvert_float'", "org/jruby/RubyMethod.java:120:in call'", 
+ "/usr/share/logstash/vendor/bundle/jruby/1.9/gems/logstash-filter-mutate- 
+ 3.3.1/lib/logstash/filters/mutate.rb:309:inconvert'", "org/jruby/RubyArray.java:2414:in map'", 
+ "/usr/share/logstash/vendor/bundle/jruby/1.9/gems/logstash-filter-mutate- 
+ 3.3.1/lib/logstash/filters/mutate.rb:309:inconvert'", "org/jruby/RubyHash.java:1342:in each'",  
+ "/usr/share/logstash/vendor/bundle/jruby/1.9/gems/logstash-filter-mutate- 
+ 3.3.1/lib/logstash/filters/mutate.rb:299:inconvert'",  
+ ....
+
+`The fix is explained here <https://github.com/StamusNetworks/SELKS/issues/112#issuecomment-382760567>`_
+ 

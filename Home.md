@@ -40,6 +40,7 @@ Welcome to the SELKS wiki!
 ##### Misc
 
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]
+* [[Logstash 5.6.8 breaking upgrade]]
 
 ## SELKS Regular Upgrades
 

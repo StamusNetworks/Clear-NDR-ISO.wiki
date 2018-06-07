@@ -22,5 +22,11 @@ To delete all HTTP records  from 07 December 2016::
 
  root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-http-2016.12.07"
 
+Other::
+
+ curl -XGET "localhost:9200/_cat/indices?v"
+ curl -XDELETE 'http://localhost:9200/logstash-dns-2018.05.16'
+ curl -XDELETE 'http://localhost:9200/logstash-dns-*'
+
 You can also have a look here `Data lifecycle <https://github.com/StamusNetworks/SELKS/wiki/Data-lifecycle>`_ for time range based deletions.
 

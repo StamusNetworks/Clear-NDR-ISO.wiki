@@ -35,6 +35,7 @@ Welcome to the SELKS wiki!
 
 * [[Troubleshooting and Logs]]
 * [[Services status check]]
+* [[Forgot Scirius/web log in password]]
 * [[Getting Help]]
 
 ##### Misc

@@ -1,0 +1,341 @@
+SELKS 5
+=======
+
+
+Short admin and config intro
+----------------------------
+
+First time setup
+----------------
+
+**NOTE:** Internet access is needed to complete the first time setup.
+
+cmd/shell: ::
+
+ /opt/selks/Scripts/Setup/selks-first-time-setup_stamus.sh
+ 
+On Desktop versions of SELKS: ::
+
+ Double click "FirstTimeSetup" icon on the desktop
+ 
+Follow the instructions.
+Logs from the first time set up process and tasks are located in  - ``/opt/selks/log/``
+
+Services
+--------
+
+To see the status of the critical services ::
+
+ systemctl status suricata elasticsearch logstash kibana evebox molochviewer-selks molochpcapread-selks
+ supervisorctl status scirius
+ 
+
+Configs
+-------
+
+All configs for ``elasticsearch kibana logstash scirius`` share their default locations. For example ``/etc/{service_name_here}/``
+
+For Moloch: ::
+
+ /data/moloch/etc/config.ini
+
+For Suricata: ::
+
+ /etc/suricata/suricata.yaml
+ /etc/suricata/selks5-addin.yaml 
+ /etc/suricata/selks5-interfaces-config.yaml
+
+``selks5-addin.yaml`` contains SELKS 5 and Suricata specific setup
+``selks5-interfaces-config.yaml`` contains auto generated (by ``First Time Setup script``) interface configuration for the chosen sniffing interfaces.
+
+Scripts
+-------
+
+First time set up script can be run from the command line: ::
+
+ /opt/selks/Scripts/Setup/selks-first-time-setup_stamus.sh
+ 
+or from the desktop shortcut (if using the desktop version of SELKS) by doubleclicking on the ``FirstTimeSetup icon``
+
+
+Data, Logs and Full Packet Capture
+----------------------------------
+
+Logs
+~~~~
+
+Elasticsearch: ::
+
+ /var/log/elasticsearch/elasticsearch.log
+ 
+Logstash: ::
+ 
+ /var/log/logstash/logstash-plain.log
+ /var/log/logstash/logstash-slowlog-plain.log
+ 
+Suricata: ::
+ 
+ /var/log/suricata/suricata.log
+ /var/log/suricata/stats.log 
+ 
+Moloch: ::
+
+ /data/moloch/logs/
+ 
+Scirius: ::
+
+ /var/log/scirius-error.log
+ /var/log/scirius.log
+ 
+Full Packet Capture (FPC)
+-------------------------
+
+Full Packet Capture on SELKS 5 is done by Suricata.
+During the first time set up you will be asked to make a choice of: ::
+
+ 1) FPC - Full Packet Capture. Suricata will rotate and delete the pcap captured files.
+ 2) FPC_Retain - Full Packet Capture with having Moloch's pcap retention/rotation. Keeps the pcaps as long as there is space available.
+ 3) None - disable packet capture\n
+
+
+How it all comes together  
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The default settings for SELKS 5 are located in ``/etc/suricata/selks5-addin.yaml`` and in terms of FPC are: ::
+
+  - pcap-log:
+      enabled: yes
+      filename: log.%n.%t.pcap
+      #filename: log.pcap
+
+      # File size limit.  Can be specified in kb, mb, gb.  Just a number
+      # is parsed as bytes.
+      limit: 10mb
+
+      # If set to a value will enable ring buffer mode. Will keep Maximum of "max-files" of size "limit"
+      max-files: 20
+
+      mode: multi # normal, multi or sguil.
+
+      # Directory to place pcap files. If not provided the default log
+      # directory will be used. Required for "sguil" mode.
+      dir: /data/nsm/
+
+Which means that every Suricata thread will write a pcap for each of its threads (by default as many as the CPUs available). When that pcap reaches ``10 MB`` of size it will be closed and a new one will be started to be written into. 
+
+**NOTE:** When the pcap is closed for writing by Suricata  - it will then be picked up by the Moloch reader and digested onto Elasticsearch. This would also explain why in certain cases you can see an alert but the FPC would not be immediately available in the Moloch viewer.
+
+
+The pcaps will be rotated on a per thread basis once a thread has reached 20 pcaps written (for a particular thread). So in the default config setup you could theoretically have a maximum of: ::
+
+ 20 * #number_of_threads * 10MB
+ 
+For a 4 CPU machine with the default settings this would be: ::
+ 
+ 20 * 4 * 10MB = 800MB of data max.
+
+After that it will get rotated and would never go over 800MB.
+
+If you choose to adjust those default settings you would need to restart the service for the changes to take effect ``systemctl restart suricata``
+
+Option 1
+~~~~~~~~
+
+Pcaps get stored in: ::
+
+ /data/nsm/
+ 
+If you choose ``Option 1`` the pcaps will be rotated by Suricata.
+
+Keeping smaller pcap files would make sure you get the data more often digested. However it would need to be tried/tested out for each particular deployment depending on what the size of the sniffing traffic is.
+
+Moloch's ``config.ini`` settings are explained here - https://github.com/aol/moloch/wiki/Settings 
+
+Option 2
+~~~~~~~~
+
+Pcaps get stored in: ::
+
+ /data/nsm/
+ /data/moloch/raw/
+
+The pcap storage is being handled by Moloch. In that case Suricata would write the FPC pcaps in ``/data/nsm/`` but when done writing (file is closed for example as it reaches the default 10MB set limit) they would be digested and then immediately deleted from ``/data/nsm/`` but would be kept in ``/data/moloch/raw/``. The rotation policy of Moloch is described here - https://github.com/aol/moloch/wiki/FAQ#pcap-deletion. The settings if needed then can be adjusted here on SELKS - ``/data/moloch/etc/config.ini``. You would need to restart the service for the changes to take effect ``systemctl status molochpcapread-selks``.
+
+Moloch's ``config.ini`` settings are explained here - https://github.com/aol/moloch/wiki/Settings 
+
+Moloch's  storage handling is explained here - https://github.com/aol/moloch/wiki/FAQ#data-never-gets-deleted
+
+Option 3
+~~~~~~~~
+
+In this option there will be no pcap capture and digestion into the Elasticsearch DB.
+Suricata would still do FPC however. If you would like to completely disable that - you can switch it off completely in the suricata config  - ``/etc/suricata/selks5-addin.yaml``: ::
+
+  - pcap-log:
+      enabled: no
+      filename: log.%n.%t.pcap
+      #filename: log.pcap
+
+
+FPC data deletion/rotation
+--------------------------
+
+Moloch and Elasticsearch clean up procedure located in : ::
+
+ /etc/crontab
+
+With respect to pcap storage   - depending on if you have chosen ``Option 1`` or ``Option 2`` the pcaps rotation and deletion will be handled either by Suricata or Moloch. It is explained how int he sections above.
+
+To clean up and delete ``all`` (wipe everything out) logs, pcaps and flush the Elasticsearch DB you could use: ::
+
+ /opt/selks/Scripts/Setup/selks-db-logs-cleanup_stamus.sh
+ 
+The ``PCAP storage`` rotation policy of Moloch (if it is chosen) is described here - https://github.com/aol/moloch/wiki/FAQ#pcap-deletion.
+
+To see the size of indices into Elasticsearch: ::
+
+ curl -X GET "localhost:9200/_cat/indices?v&s=store.size" 
+ 
+To check specifically Suricata's logs created indices in Elasticsearch: ::
+
+ curl -X GET "localhost:9200/_cat/indices?v&s=store.size"  |grep logstash
+
+Scripts
+-------
+
+Handy scripts -  
+
+Clean all logs and flush DBs::
+
+ /opt/selks/Scripts/Setup/selks-db-logs-cleanup_stamus.sh
+
+First time setup. Can be run multiple times, as many as needed/wanted::
+
+ /opt/selks/Scripts/Setup/selks-first-time-setup_stamus.sh
+
+Set up and configure Moloch (already included in ``selks-first-time-setup_stamus.sh`` execution sequence)::
+
+ /opt/selks/Scripts/Setup/selks-molochdb-init-setup_stamus.sh
+
+Set up sniffing interface for Suricata(already included in ``selks-first-time-setup_stamus.sh`` execution sequence)::
+
+ /opt/selks/Scripts/Setup/selks-setup-ids-interface.sh 
+
+SELKS Upgrade::
+
+ /opt/selks/Scripts/Setup/selks-upgrade_stamus.sh
+
+
+Data storage considerations
+---------------------------
+
+For the purpose of speed the OS and ``/data/nsm/`` can reside on the SSDs.
+Depending on your FPC needs you can consider mounting ``/data/moloch/raw/`` onto separate partitions/disks. Those could be slower.
+
+Kibana dashboards
+-----------------
+
+To reload/reset the dashboards from the cmd/shell : ::
+
+ cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py updatesuricata && deactivate
+
+To reload/reset the dashboards from Scirius - 
+
+Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
+
+Source location: ::
+
+ /opt/selks/kibana6-dashboards/
+ 
+Performance optimizations and docs
+----------------------------------
+
+Elasticsearch
+~~~~~~~~~~~~~
+
+Documentation: 
+
+ https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html
+ https://www.elastic.co/guide/en/elasticsearch/reference/current/important-settings.html
+ 
+A quick try to do some performance optimization could be looking at ``/etc/elasticsearch/jvm.options`` and increasing the heap ::
+  
+ ## JVM configuration 
+ 
+ ################################################################
+ ## IMPORTANT: JVM heap size
+ ################################################################
+ ##
+ ## You should always set the min and max JVM heap
+ ## size to the same value. For example, to set
+ ## the heap to 4 GB, set:
+ ##
+ ## -Xms4g
+ ## -Xmx4g
+ ##
+ ## See https://www.elastic.co/guide/en/elasticsearch/reference/current/heap-size.html
+ ## for more information
+ ##
+ ################################################################ 
+ 
+ # Xms represents the initial size of total heap space
+ # Xmx represents the maximum size of total heap space 
+ 
+ -Xms1g
+ -Xmx1g
+
+ 
+A more thorough guide for `Elasticsearch performance tuning <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_
+
+Logstash
+~~~~~~~~
+
+Documentation: ::
+
+ https://www.elastic.co/guide/en/logstash/current/introduction.html
+ 
+For a quick try/fix do some performance optimization you could try increasing the heap in ``/etc/logstash/jvm.options``:  ::
+
+ # Xms represents the initial size of total heap space
+ # Xmx represents the maximum size of total heap space 
+ 
+ -Xms1g
+ -Xmx1g
+
+Also in ``/etc/logstash/logstash.yml``: ::
+
+ # This defaults to the number of the host's CPU cores.
+ #
+ # pipeline.workers: 2
+ #
+ # How many events to retrieve from inputs before sending to filters+workers
+ #
+ # pipeline.batch.size: 125
+
+A more thorough guide for `Performance tuning and troubleshooting <https://www.elastic.co/guide/en/logstash/current/performance-tuning.html>`_ 
+ 
+Moloch
+~~~~~~
+
+Documentation:
+ 
+ https://github.com/aol/moloch/wiki
+ 
+Performance tuning:
+
+ https://github.com/aol/moloch/wiki/Settings#high-performance-settings
+ 
+
+Suricata
+~~~~~~~~
+
+Documentation:
+
+ https://suricata.readthedocs.io/en/latest/
+ 
+Performance tuning (for advanced users):
+ 
+ https://github.com/pevma/SEPTun
+ 
+ https://github.com/pevma/SEPTun-Mark-II
+

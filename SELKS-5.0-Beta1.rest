@@ -5,7 +5,7 @@ SELKS 5
 Short admin and config intro
 ----------------------------
 
-Virtual machines import note - Recommended initial set up for SELKS 5.0 is 2CPUs 5-6Gb RAM
+Virtual machines import note - Recommended initial set up for SELKS 5.0 is 2vCPUs 5-6Gb RAM
 
 Credentials and log in
 ----------------------

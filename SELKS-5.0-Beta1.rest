@@ -4,6 +4,7 @@ SELKS 5
 
 Short admin and config intro
 ----------------------------
+You can download SELKS5 from here  - https://www.stamus-networks.com/open-source/ 
 
 Virtual machines import note - Recommended initial set up for SELKS 5.0 is 2vCPUs 5-6Gb RAM
 

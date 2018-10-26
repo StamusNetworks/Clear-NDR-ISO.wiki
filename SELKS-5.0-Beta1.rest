@@ -29,7 +29,7 @@ You need to do the initial set up to get a working instance and this can be done
 
 Follow the instructions and type in the desired sniffing interface(s) and choose a Full packet Capture option or not. 
 
-After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/``which provides a landing page for : 
+After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/`` which provides a landing page for : 
 
 - ``Scirius`` ruleset management and Suricata administration  management
 - ``Kibana`` dashboards – providing links/connections to rules and alert event drill down management, correlation and Full Packet Capture

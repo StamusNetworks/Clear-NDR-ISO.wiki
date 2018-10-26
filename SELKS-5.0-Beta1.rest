@@ -30,16 +30,9 @@ On Desktop versions of SELKS: ::
 
  Double click "FirstTimeSetup" icon on the desktop
  
-Follow the instructions.
 Logs from the first time set up process and tasks are located in  - ``/opt/selks/log/``
 
-You need to do the initial set up to get a working instance and this can be done by one click set up script/icon: 
-
-- doubleclick on the First Time set up icon on the desktop or
-- execute the script
-- ``/opt/selks/Scripts/Setup/selks-first-time-setup_stamus.sh`` in shell
-
-Follow the instructions and type in the desired sniffing interface(s) and choose a Full packet Capture option or not. 
+Follow the instructions and type in the desired sniffing interface(s) and choose a Full Packet Capture option or not. 
 
 After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/`` which provides a landing page for : 
 

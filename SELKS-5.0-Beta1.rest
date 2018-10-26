@@ -32,7 +32,7 @@ On Desktop versions of SELKS: ::
  
 Logs from the first time set up process and tasks are located in  - ``/opt/selks/log/``
 
-Follow the instructions and type in the desired sniffing interface(s) and choose a Full Packet Capture option See-FPC-Options_ or not. 
+Follow the instructions and type in the desired sniffing interface(s) and choose a `Full Packet Capture (FPC)`_ option See-FPC-Options_ or not. 
 
 After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/`` which provides a landing page for : 
 
@@ -108,8 +108,6 @@ Scirius: ::
  /var/log/scirius-error.log
  /var/log/scirius.log
  
-.. _See-FPC-Options:
-
 Full Packet Capture (FPC)
 -------------------------
 

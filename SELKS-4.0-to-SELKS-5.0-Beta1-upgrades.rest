@@ -18,4 +18,4 @@ If you need to reindex a current elasticsearch data/installation you could utili
 
 Time for completion is entirely dependent on the amount and volume of data/indices/indexes of your current setup.
 
-**NOTE:** You can also download a ready to use SELKS 5 Beta ISO - https://www.stamus-networks.com/open-source/  
+**NOTE:** You can also download a ready to use SELKS 5 Beta ISO - https://www.stamus-networks.com/open-source/ and use the first time set up guide here - https://github.com/StamusNetworks/SELKS/wiki/SELKS-5.0-Beta1 

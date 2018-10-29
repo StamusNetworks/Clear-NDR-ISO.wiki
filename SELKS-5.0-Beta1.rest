@@ -262,7 +262,7 @@ Kibana dashboards
 
 To reload/reset the dashboards from the cmd/shell : ::
 
- cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py updatesuricata && deactivate
+ cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py kibana_reset && deactivate
 
 To reload/reset the dashboards from Scirius - 
 

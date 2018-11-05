@@ -209,7 +209,7 @@ Moloch and Elasticsearch clean up procedure located in : ::
 
  /etc/crontab
 
-With respect to pcap storage   - depending on if you have chosen ``Option 1`` or ``Option 2`` the pcaps rotation and deletion will be handled either by Suricata or Moloch. It is explained how int he sections above.
+With respect to pcap storage   - depending on if you have chosen ``Option 1`` or ``Option 2`` the pcaps rotation and deletion will be handled either by Suricata or Moloch. It is explained how in the sections above.
 
 To clean up and delete ``all`` (wipe everything out) logs, pcaps and flush the Elasticsearch DB you could use: ::
 

@@ -6,6 +6,8 @@ Short admin and config intro
 ----------------------------
 You can download SELKS 5 from here  - https://www.stamus-networks.com/open-source/ 
 
+Our blog about the release  - https://www.stamus-networks.com/2018/10/26/selks5-beta/ 
+
 Virtual machines import note - Recommended initial set up for SELKS 5.0 is 2vCPUs 5-6Gb RAM
 
 Credentials and log in

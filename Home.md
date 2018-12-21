@@ -56,6 +56,7 @@ Welcome to the SELKS wiki!
 * [[SELKS 3.0 to SELKS 4.0 upgrades]]
 * [[SELKS 4.0 to SELKS 5.0 Beta1 upgrades]]
 * [[SELKS 5.0 Beta1]]
+* [[SELKS 5.0 RC1]]
 
 ## Developer documentation
 

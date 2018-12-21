@@ -251,8 +251,9 @@ SELKS Upgrade::
 Data storage considerations
 ---------------------------
 
-For the purpose of speed the OS and ``/data/nsm/`` can reside on the SSDs.
-Depending on your FPC needs you can consider mounting ``/data/moloch/raw/`` onto separate partitions/disks. Those could be slower.
+For the purpose of speed the OS and ``/data/nsm/`` can reside on the SSDs.   
+
+Depending on your FPC needs you can consider mounting ``/data/moloch/raw/`` onto separate partitions/disks. Those could be slower but with much bigger volume and cheaper.
 
 Kibana dashboards
 -----------------

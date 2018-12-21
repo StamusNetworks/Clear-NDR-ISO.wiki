@@ -261,7 +261,7 @@ To reload/reset the dashboards from the cmd/shell : ::
 
  cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py kibana_reset && deactivate
 
-To reload/reset the dashboards from Scirius - 
+To reload/reset the dashboards from Scirius GUI - 
 
 Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
 

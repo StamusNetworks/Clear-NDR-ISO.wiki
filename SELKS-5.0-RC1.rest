@@ -37,7 +37,7 @@ On Desktop versions of SELKS: ::
 
  Double click "FirstTimeSetup" icon on the desktop
  
-**NOTE:** Follow the instructions and answer the setup question. The first time set up script can take about 2-5 min to finish up. 
+**NOTE:** Follow the instructions and answer the setup questions. The first time set up script can take about 2-5 min to finish up. 
 Logs from the first time set up process and tasks are located in  - ``/opt/selks/log/``
 
 Follow the instructions and type in the desired sniffing interface(s) and choose a `Full Packet Capture (FPC)`_ option or not. 

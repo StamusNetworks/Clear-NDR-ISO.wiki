@@ -10,7 +10,7 @@ Our blog about the release  - https://www.stamus-networks.com/2018/12/21/selks5-
 
 Virtual machines import note - Recommended basic set up for SELKS 5.0 is 2vCPUs 6GB RAM
 
-After you are done with the set up and installation you should just point your browser to   ``https://selks.ip.he.re/``
+After you are done with installing the iso and  `First time setup`_ (please read below) you should just point your browser to   ``https://selks.ip.he.re/``
 
 Credentials and log in
 ----------------------

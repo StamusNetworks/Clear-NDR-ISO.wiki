@@ -1,0 +1,5 @@
+It is possible that during an upgrade from Scirius CE ``2.x`` to ``3.x`` + there may be some errors during the initial loading/displaying of the Kibana dashboards. 
+
+To remedy that you can do a reload or reset of dashboards from the Scirius graphic interface -   
+ 
+Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action. 

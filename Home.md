@@ -42,6 +42,7 @@ Welcome to the SELKS wiki!
 
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]
 * [[Logstash 5.6.9 breaking upgrade]]
+* [[Scirius CE 2.x to 3.1.0+ upgrade]]
 
 ## SELKS Regular Upgrades
 

@@ -65,9 +65,10 @@ Welcome to the SELKS wiki!
 * [[Building SELKS]]
 * [[Customizing SELKS]]
 
-## Video Tutorials
+## Tutorials
 
 * [[SELKS 3 ESXi Installation Guide]]
+* [SELKS 5 install in AWS/Azure - thanks to Nimdy](https://github.com/Nimdy/SELKS-Install-from-source)
 
 ## Splunk
 

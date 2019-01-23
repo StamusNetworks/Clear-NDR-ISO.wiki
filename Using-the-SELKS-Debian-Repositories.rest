@@ -28,5 +28,5 @@ in ``/etc/apt/sources.list.d/stamus.list`` for example.
 The repositories contain packages for the long-term stable kernel level version. So if you would like to upgrade to the latest available long-term supported kernel you can just do (on Debian): ::
 
  apt-get update
- apt-get install linux-libc-dev linux-headers-4.4.16-stamus linux-image-4.4.16-stamus
+ apt-get install linux-libc-dev linux-headers-4.16.14-stamus linux-image-4.16.14-stamus
 

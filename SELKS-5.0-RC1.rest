@@ -369,7 +369,7 @@ Performance tuning (for advanced users):
 ELK stack 6.6.0 nginx config change needed
 ------------------------------------------
 
-Adjust your nginx config as following below and restart ngingx - ``systemctl restart nginx``
+Adjust your nginx config as following below and restart nginx - ``systemctl restart nginx``
 ::  
 
  root@SELKS5RCv2:~# cat  /etc/nginx/sites-available/selks5.conf

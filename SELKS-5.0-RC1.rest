@@ -12,7 +12,7 @@ Virtual machines import note - Recommended basic set up for SELKS 5.0 is 2vCPUs 
 
 After you are done with installing the iso and  `First time setup`_ (please read below) you should just point your browser to  ``https://your.selks.IP.here/``
 
-For `ELK stack 6.6.0 nginx config change needed`_  please make the needed adjustments as explained.
+Please read for the `ELK stack 6.6.0 nginx config change needed`_  please make the needed adjustments as explained if you upgrade to ELK 6.6.0 and above.
 
 Credentials and log in
 ----------------------
@@ -369,7 +369,7 @@ Performance tuning (for advanced users):
 ELK stack 6.6.0 nginx config change needed
 ------------------------------------------
 
-Adjust your nginx config as following below and restart ngingx - ``
+Adjust your nginx config as following below and restart ngingx - ``systemctl restart nginx``
 ::  
 
  root@SELKS5RCv2:~# cat  /etc/nginx/sites-available/selks5.conf

@@ -10,7 +10,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
  af-packet:
   - interface: enp1s0f0
     threads: 4 # or a number that is below half the number of cores available
-    defrag: yes
+    defrag: no
     cluster-type: cluster_flow
     cluster-id: 98
     copy-mode: ips
@@ -22,7 +22,7 @@ In ``/etc/suricata/selks4-addin.yaml`` : ::
   - interface: enp1s0f1
     threads: 4 # or a number that is below half the number of cores available
     cluster-id: 97
-    defrag: yes
+    defrag: no
     cluster-type: cluster_flow
     copy-mode: ips  
     copy-iface: enp1s0f0

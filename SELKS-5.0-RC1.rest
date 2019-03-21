@@ -262,7 +262,7 @@ Depending on your FPC needs you can consider mounting ``/data/moloch/raw/`` onto
 Kibana dashboards
 -----------------
 
-**NOTE:**Make sure (especially if you have upgraded to Scirius 3.2.0+) that in `/etc/scirius/local_settings.py` you have the following variable: ::
+**NOTE:** Make sure (especially if you have upgraded to Scirius 3.2.0+) that in `/etc/scirius/local_settings.py` you have the following variable: ::
 
  KIBANA6_DASHBOARDS_PATH = "/opt/selks/kibana6-dashboards/"
 

@@ -4,7 +4,7 @@ Upgrade
 To upgrade your existing SELKS 4 to SELKS 5 preview: ::
  
  git clone -b SELKS5 https://github.com/StamusNetworks/SELKS.git
- cd scripts/SELKS4-SELKS5
+ cd SELKS/scripts/SELKS4-SELKS5/
  ./SN-S4-S5-Upgrade.sh
 
 Give it some time  - it could be anywhere between 20-50 min depending on your installation.

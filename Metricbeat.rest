@@ -1,18 +1,6 @@
 `Metricbeat <https://www.elastic.co/guide/en/beats/metricbeat/current/metricbeat-getting-started.html>`_ as part of the ELK stack offers a good range of system monitoring dashboards that can easily be used to monitor SELKS.  
 
-Here is how to enable and install those:  :: 
-
- selks-user@SELKS:~$ sudo apt-get update && sudo apt-get install metricbeat
- 
- selks-user@SELKS:~$ sudo update-rc.d metricbeat defaults 95 10 
- 
- selks-user@SELKS:~$ cd /usr/share/metricbeat/
- 
- selks-user@SELKS:/usr/share/metricbeat$ sudo ./scripts/import_dashboards
- 
- selks-user@SELKS:/usr/share/metricbeat$ sudo systemctl start metricbeat
- 
- selks-user@SELKS:/usr/share/metricbeat$ sudo systemctl restart elasticsearch logstash kibana
+How to set up `metricbeat dashboards` -  https://www.elastic.co/guide/en/beats/metricbeat/6.7/load-kibana-dashboards.html     
 
 Now in Kibana and in Scirius (drop down menu on the left upper corner) you should have ready to use system monitoring dashboards.
 

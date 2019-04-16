@@ -1,16 +1,11 @@
 SELKS supports its own generic and standard Debian 64 bit packaging repositories. The packages are easy to find: ::
 
  root@SELKS:~# apt-cache search stamus
- kibana-dashboards-stamus - Kibana 5 dashboard templates.
+ kibana-dashboards-stamus - Kibana 6 dashboard templates.
  selks-scripts-stamus - SELKS Scritps by StamusN.
- linux-firmware-image-4.12.8-stamus-amd64 - Linux kernel firmware, version 4.12.8-stamus-amd64
- linux-firmware-image-4.9.28-stamus-amd64 - Linux kernel firmware, version 4.9.28-stamus-amd64
- linux-headers-4.12.8-stamus-amd64 - Linux kernel headers for 4.12.8-stamus-amd64 on amd64
- linux-headers-4.9.28-stamus-amd64 - Linux kernel headers for 4.9.28-stamus-amd64 on amd64
- linux-image-4.12.8-stamus-amd64 - Linux kernel, version 4.12.8-stamus-amd64
- linux-image-4.12.8-stamus-amd64-dbg - Linux kernel debugging symbols for 4.12.8-stamus-amd64
- linux-image-4.9.28-stamus-amd64 - Linux kernel, version 4.9.28-stamus-amd64
- linux-image-4.9.28-stamus-amd64-dbg - Linux kernel debugging symbols for 4.9.28-stamus-amd64
+ linux-headers-4.16.14-stamus-amd64 - Linux kernel headers for 4.16.14-stamus-amd64 on amd64
+ linux-image-4.16.14-stamus-amd64 - Linux kernel, version 4.16.14-stamus-amd64
+
  root@SELKS:~# 
 
 

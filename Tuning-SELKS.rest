@@ -154,7 +154,6 @@ There is much MUCH more to tuning Elasticsearch than just changing those values.
 
 - https://www.elastic.co/guide/en/elasticsearch/guide/master/heap-sizing.html
 - https://www.elastic.co/guide/en/elasticsearch/guide/master/deploy.html
-- https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
 
 In general you can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data events but also correlate those to other systems logs as well - the pinnacle of it all.
 

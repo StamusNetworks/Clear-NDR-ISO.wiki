@@ -5,7 +5,9 @@ In order to keep the disk space and data in check you can follow these simple st
 Curator already comes installed and set up in SELKS: ::
 
  root@SELKS:/# dpkg -l |grep curator
- ii  elasticsearch-curator                4.3.1                             amd64        Have indices in Elasticsearch? This is the tool for you!\n\nLike a museum curator manages the exhibits and collections on display, \nElasticsearch Curator helps you curate, or manage your indices.
+ ii  elasticsearch-curator                5.6.0                             amd64        Have indices in 
+ Elasticsearch? This is the tool for you!\n\nLike a museum curator manages the exhibits and collections on 
+ display, \nElasticsearch Curator helps you curate, or manage your indices.
  root@SELKS:/# 
 
 

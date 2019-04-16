@@ -1,7 +1,7 @@
 
 Please refer to:
 
+- `First time setup <https://github.com/StamusNetworks/SELKS/wiki/First-time-setup>`_
 - `Initial Setup Network card (NIC) setup <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---Network-card-%28NIC%29-setup>`_ 
-- `Initial Setup JAVA <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---JAVA>`_ 
 - `Tuning SELKS <https://github.com/StamusNetworks/SELKS/wiki/Tuning-SELKS>`_
  

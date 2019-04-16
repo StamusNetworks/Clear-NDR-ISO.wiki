@@ -13,7 +13,6 @@ Welcome to the SELKS wiki!
 * [[Tuning SELKS]]
 * [[Running SELKS in production]]
 * [[How to load or update dashboards]]
-* [[How to upgrade kernel]]
 * [[How to compile latest Suricata on SELKS]]
 * [[Using the SELKS Debian Repositories]]  
 * [[Ruleset updates]]

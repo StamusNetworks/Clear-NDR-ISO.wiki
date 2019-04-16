@@ -4,4 +4,4 @@ Please refer to:
 - `First time setup <https://github.com/StamusNetworks/SELKS/wiki/First-time-setup>`_
 - `Initial Setup Network card (NIC) setup <https://github.com/StamusNetworks/SELKS/wiki/Initial-Setup---Network-card-%28NIC%29-setup>`_ 
 - `Tuning SELKS <https://github.com/StamusNetworks/SELKS/wiki/Tuning-SELKS>`_
- 
+- `Runing Elasticsearch in production <https://www.elastic.co/guide/en/elasticsearch/guide/master/deploy.html>`_ 

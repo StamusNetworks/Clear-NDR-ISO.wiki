@@ -28,8 +28,8 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
  L1 cache line size (CLS)=64
  thread local storage method: __thread
  compiled with LibHTP v0.5.30, linked against LibHTP v0.5.30
-  
-Suricata Configuration:
+     
+ Suricata Configuration:
   AF_PACKET support:                       yes
   eBPF support:                            no
   XDP support:                             no

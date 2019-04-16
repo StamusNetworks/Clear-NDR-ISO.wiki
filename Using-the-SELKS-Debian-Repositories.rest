@@ -8,7 +8,7 @@ Stamus Networks supports its own generic and standard Debian Stretch 64 bit pack
 - latest longterm stable kernel version
 - selks-scripts
 
-These repositories provide Debian package for the newest Suricata IDS/IPS , htp releases and newest long-term stable kernel level version. SELKS already includes those repositories under ``/etc/apt/sources.list.d/selks4.list``.
+These repositories provide Debian package for the newest Suricata IDS/IPS , htp releases and newest long-term stable kernel level version. SELKS already includes those repositories under ``/etc/apt/sources.list.d/selks5.list``.
 
 You can use as follows: ::
 

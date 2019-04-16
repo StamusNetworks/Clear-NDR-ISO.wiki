@@ -11,3 +11,7 @@ Or in one shot: ::
 
  systemctl status suricata elasticsearch logstash kibana evebox && \
  supervisorctl status scirius
+
+Or you could run: ::
+
+ selks-health-check_stamus 

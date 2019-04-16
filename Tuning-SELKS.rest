@@ -28,7 +28,7 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
  L1 cache line size (CLS)=64
  thread local storage method: __thread
  compiled with LibHTP v0.5.30, linked against LibHTP v0.5.30
-
+  
 Suricata Configuration:
   AF_PACKET support:                       yes
   eBPF support:                            no
@@ -41,10 +41,10 @@ Suricata Configuration:
   DAG enabled:                             no
   Napatech enabled:                        no
   WinDivert enabled:                       no
-
+   
   Unix socket enabled:                     yes
   Detection enabled:                       yes
-
+   
   Libmagic support:                        yes
   libnss support:                          yes
   libnspr support:                         yes
@@ -62,13 +62,13 @@ Suricata Configuration:
   Hyperscan support:                       yes
   Libnet support:                          yes
   liblz4 support:                          yes
-
+   
   Rust support:                            yes (default)
   Rust strict mode:                        no
   Rust debug mode:                         no
   Rust compiler:                           rustc 1.33.0 (2aa4c46cf 2019-02-28)
   Rust cargo:                              cargo 1.33.0 (f099fe94b 2019-02-12)
-
+   
   Python support:                          yes
   Python path:                             /usr/bin/python3
   Python version:                          Python 3.5.3
@@ -77,26 +77,26 @@ Suricata Configuration:
   Install suricatactl:                     yes
   Install suricatasc:                      yes
   Install suricata-update:                 not bundled
-
+   
   Profiling enabled:                       no
   Profiling locks enabled:                 no
-
+   
 Development settings:
   Coccinelle / spatch:                     no
   Unit tests enabled:                      no
   Debug output enabled:                    no
   Debug validation enabled:                no
-
+  
 Generic build parameters:
   Installation prefix:                     /usr
   Configuration directory:                 /etc/suricata/
   Log directory:                           /var/log/suricata/
-
+  
   --prefix                                 /usr
   --sysconfdir                             /etc
   --localstatedir                          /var
   --datarootdir                            /usr/share
-
+   
   Host:                                    x86_64-pc-linux-gnu
   Compiler:                                gcc (exec name) / gcc (real)
   GCC Protect enabled:                     yes
@@ -106,7 +106,7 @@ Generic build parameters:
   CFLAGS                                   -g -O2 -fdebug-prefix-map=/STAMUS/SELKS/Suricata/suricata-2019040702=. -fstack-protector-strong -Wformat -Werror=format-security -I${srcdir}/../rust/gen/c-headers
   PCAP_CFLAGS                               -I/usr/include
   SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
-
+   
  root@SELKS:~# 
 
 

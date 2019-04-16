@@ -8,7 +8,7 @@ Make sure you have all needed packages: ::
  root@SELKS:/opt# apt-get install libpcre3 libpcre3-dbg libpcre3-dev \
  build-essential autoconf automake libtool libpcap-dev libnet1-dev \
  libyaml-0-2 libyaml-dev pkg-config zlib1g zlib1g-dev libcap-ng-dev \
- libcap-ng0 make libmagic-dev git-core libnetfilter-queue-dev \
+ libcap-ng0 make libmagic-dev git-core libnetfilter-queue-dev rustc \
  libnetfilter-queue1 libnfnetlink-dev libnfnetlink0 libluajit-5.1-dev \
  libhtp-dev libnss3-dev libnspr4-dev libjansson-dev libhyperscan-dev
 

@@ -15,7 +15,7 @@ Suricata
 Suricata is build with dropping privileges capability. `Hyperscan <https://github.com/01org/hyperscan>`_ is also available and enabled in suricata
 Suricata 4.X dev at the moment of this writing - example below) is installed and configured with the following
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
-
+    
  root@SELKS:~# suricata --build-info
  This is Suricata version 5.0.0-dev (rev 231496f16)
  Features: NFQ PCAP_SET_BUFF AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK 

@@ -3,7 +3,7 @@ Welcome to the SELKS wiki!
 # User documentation
 
 ## Initial Setup
-* [[First time setup]]
+* [[First time setup - SELKS 5]]
 * [[Initial Setup - Network card (NIC) setup]]
 * [[Initial Setup - JAVA]]
 * [[Initial Setup - HOSTNAME]]

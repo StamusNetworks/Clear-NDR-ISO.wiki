@@ -87,7 +87,7 @@ Development settings:
   Debug output enabled:                    no
   Debug validation enabled:                no
   
-Generic build parameters:
+ Generic build parameters:
   Installation prefix:                     /usr
   Configuration directory:                 /etc/suricata/
   Log directory:                           /var/log/suricata/

@@ -4,7 +4,7 @@ SELKS already includes and implements disabling of NIC offloading on all availab
 
 SELKS comes with a few ready to use admin/support scripts located (packaged as `selks-scripts-stamus` and already pre-installed) at:  ::
 
- /opt/selks/Scripts
+ /usr/bin/selks-reconfigure-listening-interface_stamus
 
 Some of the scripts include sniffing interface tune up - mainly disable NIC offloading.  
 You need to disable all offloading on the sniffing network card in order for the IDS/IPS to be able to see the traffic as it is supposed to be (without checksums,tcp-segmentation-offloading and such..) Otherwise your IDPS would not be able to see all "natural" network traffic the way it is supposed to and will not inspect it properly.

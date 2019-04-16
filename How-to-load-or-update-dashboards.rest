@@ -8,45 +8,31 @@ For best user experience use at least a 1680 x 1050 screen resolution!!
 From Scirius
 ------------
 
-You can do a reload or reset of dashboards from the Scirius graphic interface -   
- 
+**NOTE:** Make sure (especially if you have upgraded to Scirius 3.2.0+) that in `/etc/scirius/local_settings.py` you have the following variable: ::
+
+ KIBANA6_DASHBOARDS_PATH = "/opt/selks/kibana6-dashboards/"
+
+To reload/reset the dashboards from Scirius GUI - 
+
 Go to ``System settings`` (from the Stamus logo drop down menu in the left upper corner) -> ``Kibana`` -> choose the desired action.
+
+Source location: ::
+
+ /opt/selks/kibana6-dashboards/
 
 From the command line
 ---------------------
 
-Reload the dashboards
-~~~~~~~~~~~~~~~~~~~~~
+To **reload/reset** the dashboards from the cmd/shell : ::
 
-In order to reload and update the Kibana dashboards you need to do the following:  ::
+ cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py kibana_reset && deactivate
 
- rm /etc/kibana/kibana-dashboards-loaded
- /etc/init.d/kibana-dashboards-stamus reload
-
-If you want to upgrade only ``kibana-dashboards-stamus``, you can run: ::
-
- apt-get update && apt-get install kibana-dashboards-stamus
- rm /etc/kibana/kibana-dashboards-loaded
- /etc/init.d/kibana-dashboards-stamus reload
-
-**WARNING:** That will DELETE all your ``***SN ****`` Kibana 4 dashboards/visualisatons 
-and reload the newest default ones !! Any other custom dashboards will not be affected.
-
-Reset dashboards to default ones
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-If you would like to just clear and reset to the originally provided dashboards in SELKS:  ::
-
- rm /etc/kibana/kibana-dashboards-loaded
- /etc/init.d/kibana-dashboards-stamus reset
-
-**WARNING:** That will RESET all your Kibana 4 dashboards - 
+**WARNING:** That will RESET all your Kibana 6 dashboards - 
 DELETE any custom dashboards/visualisatons (not the data) that you might have and (re)load the deafult ones !! 
 
 **NOTE:**  
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
-The purpose of `rm /etc/kibana/dashboards-loaded` is to make sure you would not override any Kibana dashboards of yours by accident. For example if you have used and modified an originally provided SELKS Kibana dashboard and you have saved your changes but used the same name - that dashboard will be overridden during following the instructions above.
 
 **NOTE:**  
 If the traffic you are inspecting contains vlans - in order to use the VLAN template, make sure you have enabled vlan tracking in suricata.yaml:

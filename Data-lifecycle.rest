@@ -3,14 +3,14 @@ SELKS uses the powerful open source `elasticsearch <https://www.elastic.co/produ
 In order to keep the disk space and data in check you can follow these simple steps using `elasticsearch-curator <https://www.elastic.co/guide/en/elasticsearch/client/curator/current/version-compatibility.html>`_.
 
 Curator already comes installed and set up in SELKS: ::
-
+ 
  root@SELKS:/# dpkg -l |grep curator
  ii  elasticsearch-curator                5.6.0                             amd64        Have indices in 
  Elasticsearch? This is the tool for you!\n\nLike a museum curator manages the exhibits and collections on 
  display, \nElasticsearch Curator helps you curate, or manage your indices.
  root@SELKS:/# 
-
-
+ 
+ 
 There is also a cronjob  that is already set in ``/etc/crontab/``: ::
  
  0 4 * * * root /opt/selks/delete-old-logs.sh  
@@ -19,9 +19,9 @@ That will kick in every day at 4 am and clean up/delete all the indices(data) ol
 
  root@SELKS:/# cat /opt/selks/delete-old-logs.sh
  #!/bin/bash
-
+ 
  /opt/elasticsearch-curator/curator_cli delete_indices --filter_list '
-[
+ [
   {
     "filtertype": "age",
     "source": "creation_date",

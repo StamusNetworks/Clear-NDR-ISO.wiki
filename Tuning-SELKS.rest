@@ -81,7 +81,7 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
   Profiling enabled:                       no
   Profiling locks enabled:                 no
    
-Development settings:
+ Development settings:
   Coccinelle / spatch:                     no
   Unit tests enabled:                      no
   Debug output enabled:                    no

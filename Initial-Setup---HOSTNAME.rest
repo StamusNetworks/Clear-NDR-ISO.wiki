@@ -1,6 +1,8 @@
 During SELKS install you will be asked at some point to put in a ``hostname``. The default is ``SELKS``. 
 
-If you do decide to change your hostname you must then go to `scirius -> suricata -> edit`
-and change the first field ``NAME`` to match your hostname.  
+If you do decide to change your hostname you must then:
+- edit `/etc/scirius/local_settings.py`
+- add the variable `SURICATA_NAME_IS_HOSTNAME = False` to the bottom of the file , save and exit.
+- restart scirius `supervisorctl status scirius`
 
 **NOTE**: As of ``Scirius`` 1.2.5+ this will be done auto magically.

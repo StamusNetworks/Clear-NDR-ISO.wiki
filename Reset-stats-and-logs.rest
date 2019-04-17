@@ -1,10 +1,5 @@
-If you would like to delete/reset all your log/data in SELKS: ::
+If you would like to delete/reset all your log/db/data in SELKS: ::
 
- systemctl stop suricata
- systemctl stop logstash
- rm /var/log/suricata/*
- curl -XDELETE 'http://localhost:9200/logstash*/'
- systemctl start suricata
- systemctl start logstash
+ selks-db-logs-cleanup_stamus
 
-**WARNING:** This will delete all your Suricata log data and indexes in the Elasticsearch engine.
+**WARNING:** This will delete all your Suricata log data and indexes in the Elasticsearch engine as well.

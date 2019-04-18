@@ -33,6 +33,8 @@ First time setup
 
 cmd/shell: ::
 
+ selks-upgrade_stamus
+
  selks-first-time-setup_stamus.sh
  
 On Desktop versions of SELKS: ::

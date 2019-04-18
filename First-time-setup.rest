@@ -56,7 +56,10 @@ To see the status of the critical services ::
 
  systemctl status suricata elasticsearch logstash kibana evebox molochviewer-selks molochpcapread-selks
  supervisorctl status scirius
- 
+
+Or just use the built in health check script ::
+
+ selks-health-check_stamus
 
 Configs
 -------

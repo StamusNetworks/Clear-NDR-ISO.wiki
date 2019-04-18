@@ -30,10 +30,13 @@ First time setup
 ----------------
 
 **NOTE:** Internet access is needed to complete the first time setup.
-
-cmd/shell: ::
+Do an upgrade first (in cmd/shell): ::
 
  selks-upgrade_stamus
+
+Then execute the first time set up.   
+
+cmd/shell: ::
 
  selks-first-time-setup_stamus.sh
  

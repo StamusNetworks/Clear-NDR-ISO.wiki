@@ -34,6 +34,15 @@ Logstash
 
  /var/log/logstash/logstash.log
 
+Moloch: ::
+
+ /data/moloch/logs/
+ 
+Scirius: ::
+
+ /var/log/scirius-error.log
+ /var/log/scirius.log
+
 ELK docs
 --------
 

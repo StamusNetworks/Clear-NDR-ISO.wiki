@@ -41,13 +41,14 @@ Logs from the first time set up process and tasks are located in  - ``/opt/selks
 
 Follow the instructions and type in the desired sniffing interface(s) and choose a `Full Packet Capture (FPC)`_ option or not. 
 
+**NOTE:**    
 After the first time set up is done - please upgrade to the latest components:      
 
 Do an upgrade(in cmd/shell): ::
 
  selks-upgrade_stamus
 
-Or on you can also do an upgrade from the desktop by simply clicking on the `Upgrade-SELKS` desktop icon.
+Or you can also do an upgrade from the desktop by simply clicking on the `Upgrade-SELKS` desktop icon.
 
 After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/`` which provides a landing page for : 
 

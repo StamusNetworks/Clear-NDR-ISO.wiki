@@ -139,7 +139,7 @@ Elasticsearch Tuning Considerations
 
 `Elasticsearch <https://www.elastic.co/products/elasticsearch>`_ is capable of digesting of tens of thousands of logs per second and subsequently giving you the power of sorting, searching and filtering of billions of log entries seamlessly with the right set up/tuning. All that with native `JSON` log importing  - a standard output of Suricata IDS/IPS.  
 
-When all `JSON` outputs are enabled in Suricata's ``/etc/suricata/selks4-addin.yaml`` on a high speed traffic  - that could easily result in hundreds of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default configuration must be adjusted accordingly.  
+When all `JSON` outputs are enabled in Suricata's ``/etc/suricata/selks5-addin.yaml`` on a high speed traffic  - that could easily result in hundreds of millions of events per day on a high speed network IDS/IPS-ing and the SELKS default configuration must be adjusted accordingly.  
 
 Some quick recommendations (if you have the memory - you can try with 8g/10g/16g as well) for better performance could be to increase the memory available to Elasticsearch - in relation to the total available on the server/machine in ``/etc/elasticsearch/jvm.options``: :: 
 

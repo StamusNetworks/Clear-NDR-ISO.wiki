@@ -34,11 +34,19 @@ Logstash
 
  /var/log/logstash/logstash.log
 
-Moloch: ::
+Moloch
+------
+
+- Log files
+::
 
  /data/moloch/logs/
  
-Scirius: ::
+Scirius
+-------
+
+- Log files
+::
 
  /var/log/scirius-error.log
  /var/log/scirius.log

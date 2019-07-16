@@ -15,8 +15,8 @@ Make sure you have all needed packages: ::
 
 Get the latest dev edition: ::
 
- root@SELKS:/opt# git clone git://phalanx.openinfosecfoundation.org/oisf.git \
- && cd oisf && git clone https://github.com/OISF/libhtp.git -b 0.5.x
+ root@SELKS:/opt# git clone https://github.com/OISF/suricata.git && cd suricata \
+ && git clone https://github.com/OISF/libhtp.git -b 0.5.x
 
 
 Configure, compile and install: ::

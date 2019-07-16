@@ -10,7 +10,7 @@ Make sure you have all needed packages: ::
  libyaml-0-2 libyaml-dev pkg-config zlib1g zlib1g-dev libcap-ng-dev \
  libcap-ng0 make libmagic-dev git-core libnetfilter-queue-dev rustc \
  libnetfilter-queue1 libnfnetlink-dev libnfnetlink0 libluajit-5.1-dev \
- libhtp-dev libnss3-dev libnspr4-dev libjansson-dev libhyperscan-dev
+ libhtp-dev libnss3-dev libnspr4-dev libjansson-dev libhyperscan-dev libmaxminddb-dev 
 
 
 Get the latest dev edition: ::

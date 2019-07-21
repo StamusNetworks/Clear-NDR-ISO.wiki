@@ -19,6 +19,7 @@ Welcome to the SELKS wiki!
 * [[Alert suppression  and threshold.conf]]
 * [[Scirius backup]]
 * [[Misc improvements]]
+* [[RestAPI]]
 
 #### Monitoring the system
 * [[Metricbeat]]

@@ -1,5 +1,5 @@
 
-SELKS has RestAPI features that can be used via Scirius. Examples of how to do the RestAPI calls and the output they return can be found by pointing your browser to - ::
+SELKS has RestAPI features that can be used via Scirius. Examples of how to do the RestAPI calls and the output they return can be found by pointing your browser to ::
 
  https://selks.ip.he.re/rest     
 

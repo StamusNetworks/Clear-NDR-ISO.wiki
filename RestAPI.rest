@@ -1,0 +1,4 @@
+
+SELKS has RestAPI features that can be used via Scirius. Examples of how to do the RestAPI calls and the output they return can be found by pointing your browser to - `https://selks.ip.he.re/rest`.     
+
+To generate a security token to be used with the RestAPI calls you can click on the drop down menu on the username (default is `selks-user`) in the right upper corner of any Scirus page, click on `Account settings`, then on the left handside panel click on `Edit token`, then clock `Regenerate`. Now you could use that security token for the RestAPI calls.     

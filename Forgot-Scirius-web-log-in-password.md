@@ -1,4 +1,4 @@
-In SELKS cmd/shell terminal execute :
+In SELKS cmd/shell terminal (as root) execute :
 ```
 cd /usr/share/python/scirius/ && \
 source bin/activate

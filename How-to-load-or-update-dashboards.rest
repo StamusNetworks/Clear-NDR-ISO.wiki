@@ -23,7 +23,7 @@ Source location: ::
 From the command line
 ---------------------
 
-To **reload/reset** the dashboards from the cmd/shell : ::
+To **reload/reset** the dashboards from the cmd/shell (as root) : ::
 
  cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py kibana_reset && deactivate
 

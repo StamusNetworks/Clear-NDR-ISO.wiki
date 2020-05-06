@@ -146,7 +146,7 @@ Scirius: ::
 Full Packet Capture (FPC)
 -------------------------
 
-Full Packet Capture on SELKS 5 is done by Suricata.
+Full Packet Capture on SELKS 5 / SELKS 6 RC1 is done by Suricata.
 During the first time set up you will be asked to make a choice of: ::
 
  1) FPC - Full Packet Capture. Suricata will rotate and delete the pcap captured files.
@@ -157,7 +157,9 @@ During the first time set up you will be asked to make a choice of: ::
 How it all comes together  
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The default settings for SELKS 5 are located in ``/etc/suricata/selks5-addin.yaml`` and in terms of FPC are: ::
+The default settings for SELKS 5 are located in ``/etc/suricata/selks5-addin.yaml`` 
+or SELKS 6 RC1 are located in ``/etc/suricata/selks6-addin.yaml``    
+and in terms of FPC are: ::
 
   - pcap-log:
       enabled: yes

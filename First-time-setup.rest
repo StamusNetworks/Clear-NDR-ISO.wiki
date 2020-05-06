@@ -95,6 +95,12 @@ For Suricata: ::
  /etc/suricata/selks5-addin.yaml 
  /etc/suricata/selks5-interfaces-config.yaml
 
+or respectively for SELKS 6 RC1: ::
+
+ /etc/suricata/suricata.yaml
+ /etc/suricata/selks6-addin.yaml 
+ /etc/suricata/selks6-interfaces-config.yaml
+
 ``selks5-addin.yaml`` contains SELKS 5 and Suricata specific setup
 ``selks5-interfaces-config.yaml`` contains auto generated (by ``First Time Setup script``) interface configuration for the chosen sniffing interfaces.
 

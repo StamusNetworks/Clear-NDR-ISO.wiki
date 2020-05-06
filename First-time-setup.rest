@@ -4,9 +4,9 @@ SELKS 5 / SELKS 6RC 1
 Short admin and config intro
 ----------------------------
 
-You can download SELKS 6 RC1 from here  - `SELKS download page <https://www.stamus-networks.com/selks-6>`_ 
+You can download SELKS 6 RC1 from here  - `SELKS 6 RC1 download page <https://www.stamus-networks.com/selks-6>`_ 
 
-You can download SELKS 5 from here  - `SELKS download page <https://www.stamus-networks.com/scirius-open-source>`_ 
+You can download SELKS 5 from here  - `SELKS 5 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
 
 
 

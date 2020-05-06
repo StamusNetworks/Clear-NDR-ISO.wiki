@@ -1,13 +1,15 @@
-SELKS 5
-=======
+SELKS 5 / SELKS 6RC 1
+=====================
 
 Short admin and config intro
 ----------------------------
 You can download SELKS 5 from here  - `SELKS download page <https://www.stamus-networks.com/scirius-open-source>`_ 
 
+You can download SELKS 6 RC1 from here  - `SELKS download page <https://www.stamus-networks.com/selks-6>`_ 
+
 Our blog about the release  - https://www.stamus-networks.com/2019/04/16/selks5-the-sorceress/ 
 
-Virtual machines import note - Recommended minimum basic set up for SELKS 5.0 is 2vCPUs 8GB RAM
+Virtual machines import note - Recommended minimum basic set up for SELKS 5.0 / SELKS 6RC1 is 2vCPUs 8GB RAM
 
 After you are done with installing the iso and  `First time setup`_ (please read below) you should just point your browser to  ``https://your.selks.IP.here/``
 

@@ -158,7 +158,7 @@ How it all comes together
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The default settings for SELKS 5 are located in ``/etc/suricata/selks5-addin.yaml`` 
-or SELKS 6 RC1 are located in ``/etc/suricata/selks6-addin.yaml``    
+or for SELKS 6 RC1 are located in ``/etc/suricata/selks6-addin.yaml``    
 and in terms of FPC are: ::
 
   - pcap-log:

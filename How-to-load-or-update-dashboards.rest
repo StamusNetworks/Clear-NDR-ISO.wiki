@@ -8,9 +8,9 @@ For best user experience use at least a 1680 x 1050 screen resolution!!
 From Scirius
 ------------
 
-**NOTE:** Make sure (especially if you have upgraded to Scirius 3.2.0+) that in `/etc/scirius/local_settings.py` you have the following variable: ::
+**NOTE:** Make sure (especially if you have upgraded to Scirius 3.5.0 or +) that in `/etc/scirius/local_settings.py` you have the following variable: ::
 
- KIBANA6_DASHBOARDS_PATH = "/opt/selks/kibana6-dashboards/"
+ KIBANA6_DASHBOARDS_PATH = "/opt/selks/kibana7-dashboards/"
 
 To reload/reset the dashboards from Scirius GUI - 
 
@@ -18,7 +18,7 @@ Go to ``System settings`` (from the Stamus logo drop down menu in the left upper
 
 Source location: ::
 
- /opt/selks/kibana6-dashboards/
+ /opt/selks/kibana7-dashboards/
 
 From the command line
 ---------------------
@@ -27,8 +27,8 @@ To **reload/reset** the dashboards from the cmd/shell (as root) : ::
 
  cd /usr/share/python/scirius/ && . bin/activate && python bin/manage.py kibana_reset && deactivate
 
-**WARNING:** That will RESET all your Kibana 6 dashboards - 
-DELETE any custom dashboards/visualisatons (not the data) that you might have and (re)load the deafult ones !! 
+**WARNING:** That will RESET all your Kibana 7 dashboards - 
+DELETE any custom dashboards/visualisatons (not the data) that you might have and (re)load the default ones !! 
 
 **NOTE:**  
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  

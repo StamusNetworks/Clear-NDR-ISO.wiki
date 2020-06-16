@@ -25,7 +25,7 @@ To delete all HTTP records  from 16 June 2020::
 Other::
 
  curl -XGET "localhost:9200/_cat/indices?v"
- curl -XDELETE 'http://localhost:9200/logstash-dns-2019.06.13'
+ curl -XDELETE 'http://localhost:9200/logstash-dns-2020.06.13'
  curl -XDELETE 'http://localhost:9200/logstash-dns-*'
 
 You can also have a look here `Data lifecycle <https://github.com/StamusNetworks/SELKS/wiki/Data-lifecycle>`_ for time range based deletions.

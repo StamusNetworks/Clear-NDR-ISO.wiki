@@ -18,6 +18,7 @@ Welcome to the SELKS wiki!
 * [[Ruleset updates]]
 * [[Alert suppression  and threshold.conf]]
 * [[Scirius backup]]
+* [[Scirius documentation]]
 * [[Misc improvements]]
 * [[RestAPI]]
 

@@ -16,7 +16,6 @@ You can download SELKS 6 from here  - `SELKS 6 download page <https://www.stamus
 
 |
 
-Our blog about the release  - https://www.stamus-networks.com/2019/04/16/selks5-the-sorceress/ 
 
 Virtual machines import note - Recommended minimum basic set up for SELKS 6 is 2vCPUs 8GB RAM
 

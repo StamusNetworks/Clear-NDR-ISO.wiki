@@ -15,12 +15,12 @@ SELKS uses the following Suricata config files,directories and locations: ::
   
 Suricata IDPS running on SELKS uses three config files: ::
 
- selks5-addin.yaml
- selks5-interfaces-config.yaml (auto generated at first time setup)
+ selks6-addin.yaml
+ selks6-interfaces-config.yaml (auto generated at first time setup)
  suricata.yaml
 
 
-The ``selks5-addin.yaml`` and ``selks5-interfaces-config.yaml`` contain SELKS specific editions that override the corresponding config options in ``suricata.yaml``.
+The ``selks6-addin.yaml`` and ``selks6-interfaces-config.yaml`` contain SELKS specific editions that override the corresponding config options in ``suricata.yaml``.
 
 Suricata is compiled on SELKS with the following configure line(rust and hyperscan are available by default): ::
 

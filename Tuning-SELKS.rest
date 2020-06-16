@@ -17,18 +17,18 @@ Suricata 5.X dev at the moment of this writing - example below) is installed and
 Suricata Configuration (info produced by ``suricata --build-info`` command): ::
     
  root@SELKS:~# suricata --build-info
- This is Suricata version 5.0.0-dev (rev 231496f16)
+ This is Suricata version 6.0.0-dev (e5fd47dcf 2020-05-01)
  Features: NFQ PCAP_SET_BUFF AF_PACKET HAVE_PACKET_FANOUT LIBCAP_NG LIBNET1.1 HAVE_HTP_URI_NORMALIZE_HOOK 
- PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS MAGIC RUST 
+ PCRE_JIT HAVE_NSS HAVE_LUA HAVE_LUAJIT HAVE_LIBJANSSON TLS TLS_C11 MAGIC RUST 
  SIMD support: none
- Atomic intrisics: 1 2 4 8 byte(s)
+ Atomic intrinsics: 1 2 4 8 byte(s)
  64-bits, Little-endian architecture
- GCC version 6.3.0 20170516, C version 199901
+ GCC version 8.3.0, C version 201112
  compiled with _FORTIFY_SOURCE=2
  L1 cache line size (CLS)=64
- thread local storage method: __thread
- compiled with LibHTP v0.5.30, linked against LibHTP v0.5.30
-     
+ thread local storage method: _Thread_local
+ compiled with LibHTP v0.5.33, linked against LibHTP v0.5.33
+ 
  Suricata Configuration:
   AF_PACKET support:                       yes
   eBPF support:                            no
@@ -41,71 +41,73 @@ Suricata Configuration (info produced by ``suricata --build-info`` command): ::
   DAG enabled:                             no
   Napatech enabled:                        no
   WinDivert enabled:                       no
-   
+
   Unix socket enabled:                     yes
   Detection enabled:                       yes
-   
+
   Libmagic support:                        yes
   libnss support:                          yes
   libnspr support:                         yes
   libjansson support:                      yes
-  liblzma support:                         yes
   hiredis support:                         yes
   hiredis async with libevent:             no
   Prelude support:                         no
   PCRE jit:                                yes
   LUA support:                             yes, through luajit
   libluajit:                               yes
-  libgeoip:                                yes
+  GeoIP2 support:                          yes
   Non-bundled htp:                         yes
-  Old barnyard2 support:                   no
+  Old barnyard2 support:                   
   Hyperscan support:                       yes
   Libnet support:                          yes
   liblz4 support:                          yes
-   
-  Rust support:                            yes (default)
+
+  Rust support:                            yes
   Rust strict mode:                        no
-  Rust debug mode:                         no
-  Rust compiler:                           rustc 1.33.0 (2aa4c46cf 2019-02-28)
-  Rust cargo:                              cargo 1.33.0 (f099fe94b 2019-02-12)
-   
+  Rust compiler path:                      /root/.cargo/bin/rustc
+  Rust compiler version:                   rustc 1.43.0 (4fb7144ed 2020-04-20)
+  Cargo path:                              /root/.cargo/bin/cargo
+  Cargo version:                           cargo 1.43.0 (3532cf738 2020-03-17)
+  Cargo vendor:                            yes
+
   Python support:                          yes
   Python path:                             /usr/bin/python3
-  Python version:                          Python 3.5.3
   Python distutils                         yes
   Python yaml                              yes
   Install suricatactl:                     yes
   Install suricatasc:                      yes
-  Install suricata-update:                 not bundled
-   
+  Install suricata-update:                 yes
+
   Profiling enabled:                       no
   Profiling locks enabled:                 no
-   
+
  Development settings:
-  Coccinelle / spatch:                     no
+  Coccinelle / spatch:                     yes
   Unit tests enabled:                      no
   Debug output enabled:                    no
   Debug validation enabled:                no
-  
+
  Generic build parameters:
   Installation prefix:                     /usr
   Configuration directory:                 /etc/suricata/
   Log directory:                           /var/log/suricata/
-  
+
   --prefix                                 /usr
   --sysconfdir                             /etc
   --localstatedir                          /var
   --datarootdir                            /usr/share
-   
+
   Host:                                    x86_64-pc-linux-gnu
-  Compiler:                                gcc (exec name) / gcc (real)
+  Compiler:                                gcc (exec name) / g++ (real)
   GCC Protect enabled:                     yes
   GCC march native enabled:                no
   GCC Profile enabled:                     no
   Position Independent Executable enabled: yes
-  CFLAGS                                   -g -O2 -fdebug-prefix-map=/STAMUS/SELKS/Suricata/suricata-2019040702=. -fstack-protector-strong -Wformat -Werror=format-security -I${srcdir}/../rust/gen/c-headers
+  CFLAGS                                   -g -O2 -fdebug-prefix-map=/STAMUS/SELKS6/Suricata/suricata-2020050401=. -fstack-protector-strong -Wformat -Werror=format-security -std=c11 -I${srcdir}/../rust/gen
   PCAP_CFLAGS                               -I/usr/include
   SECCFLAGS                                -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security
+
+
    
  root@SELKS:~# 
 

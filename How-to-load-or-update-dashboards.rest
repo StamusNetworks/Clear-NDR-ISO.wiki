@@ -1,6 +1,6 @@
 SELKS comes with ready to use Kibana dashboards.  
 
-Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived from the `GitHub repository located here <https://github.com/StamusNetworks/KTS>`_.  
+Those are in a package called  `kibana-dashboards-stamus` and are aiming at providing the most of fully enabled Suricata IDS/IPS JSON logging features available. The package is derived from the `GitHub repository located here <https://github.com/StamusNetworks/KTS7>`_.  
 
 **NOTE:**  
 For best user experience use at least a 1680 x 1050 screen resolution!! 

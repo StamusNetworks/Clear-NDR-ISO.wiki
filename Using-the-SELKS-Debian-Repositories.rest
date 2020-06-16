@@ -12,16 +12,16 @@ These repositories provide Debian package for the newest Suricata IDS/IPS , htp 
 
 You can use as follows: ::
 
-    wget -O - -q http://packages.stamus-networks.com/packages.selks5.stamus-networks.com.gpg.key | apt-key add - && \
+    wget -O - -q http://packages.stamus-networks.com/packages.selks6.stamus-networks.com.gpg.key | apt-key add - && \
     apt-get update
 
 Then  you can add the following : ::
 
- deb http://packages.stamus-networks.com/selks5/debian/ stretch main
- deb http://packages.stamus-networks.com/selks5/debian-kernel/ stretch main
+ deb http://packages.stamus-networks.com/selks6/debian/ buster main
+ deb http://packages.stamus-networks.com/selks6/debian-kernel/ buster main
 
 
-in ``/etc/apt/sources.list.d/stamus.list`` for example.
+in ``/etc/apt/sources.list.d/selks6.list`` for example.
 
 The repositories contain packages for the long-term stable kernel level version. So if you would like to upgrade to the latest available long-term supported kernel you can just do (on Debian): ::
 

@@ -152,9 +152,8 @@ save it and restart ``systemctl restart elasticsearch``
 
 There is much MUCH more to tuning Elasticsearch than just changing those values. Elasticsearch is a powerful and wonderful Open Source application and much more is needed to be able to understand it and tune it properly. Here are some basic recommendation links:  
 
-- https://www.elastic.co/guide/en/elasticsearch/guide/master/heap-sizing.html
-- https://www.elastic.co/guide/en/elasticsearch/guide/master/deploy.html
-- https://www.elastic.co/guide/en/elasticsearch/reference/6.7/important-settings.html
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/heap-size.html
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/system-config.html
 - https://www.elastic.co/guide/index.html
 
 In general you can use Elasticsearch to centralize all your logging needs from different systems across your organization and with that in mind - to get actually not only Suricata IDS/IPS data events but also correlate those to other systems logs as well - the pinnacle of it all.

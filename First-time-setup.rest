@@ -1,5 +1,5 @@
-SELKS 5 / SELKS 6RC 1
-=====================
+SELKS 6
+=======
 
 Short admin and config intro
 ----------------------------

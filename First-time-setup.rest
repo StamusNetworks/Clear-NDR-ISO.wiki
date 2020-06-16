@@ -4,7 +4,7 @@ SELKS 6
 Short admin and config intro
 ----------------------------
 
-You can download SELKS 6 RC1 from here  - `SELKS 6 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
+You can download SELKS 6 from here  - `SELKS 6 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
 
 **SHA256 checksums**:     
 

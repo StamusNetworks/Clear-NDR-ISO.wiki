@@ -73,7 +73,7 @@ Welcome to the SELKS wiki!
 * [[SELKS 3 ESXi Installation Guide]]
 * [SELKS 5 install in AWS/Azure - thanks to Nimdy](https://github.com/Nimdy/SELKS-Install-from-source)
 * [SELKS 5 additional dashboards - thanks to Nimdy](https://github.com/Nimdy/SELKS-Kibana/tree/master/Visual-Flow)
-* [[Webinar - Hunting Threats That Use Encrypted Network Traffic with Suricata]] (https://www.youtube.com/watch?v=3GcIfJI0ygg)
+* [Webinar - Hunting Threats That Use Encrypted Network Traffic with Suricata](https://www.youtube.com/watch?v=3GcIfJI0ygg)
 
 ## Splunk
 

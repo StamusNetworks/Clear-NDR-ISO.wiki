@@ -6,6 +6,15 @@ Short admin and config intro
 
 You can download SELKS 6 RC1 from here  - `SELKS 6 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
 
+**SHA256 checksums**:     
+
+| SELKS-6.0-desktop.iso -           
+| 1d901e039d79748aa2781ff9d19f2265cb47aef504f099dbdac8d8f40ebc44cb             
+|
+| SELKS-6.0-nodesktop.iso -            
+| 23c160ea5d16586fb07d23b32d01b645f7d5d77083245b68a9138e0f088491d8          
+
+|
 
 Our blog about the release  - https://www.stamus-networks.com/2019/04/16/selks5-the-sorceress/ 
 

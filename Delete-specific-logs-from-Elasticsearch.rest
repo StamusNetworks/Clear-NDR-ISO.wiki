@@ -1,4 +1,4 @@
-To delete all events from 16 June 2019::  
+To delete all events from 16 June 2020::  
 
  root@SELKS:~# wget --quiet -O - --method=DELETE "http://localhost:9200/logstash-*-2020.06.16"
 

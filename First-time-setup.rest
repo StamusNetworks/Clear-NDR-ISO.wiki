@@ -4,15 +4,12 @@ SELKS 5 / SELKS 6RC 1
 Short admin and config intro
 ----------------------------
 
-You can download SELKS 6 RC1 from here  - `SELKS 6 RC1 download page <https://www.stamus-networks.com/selks-6>`_ 
-
-You can download SELKS 5 from here  - `SELKS 5 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
-
+You can download SELKS 6 RC1 from here  - `SELKS 6 download page <https://www.stamus-networks.com/scirius-open-source>`_ 
 
 
 Our blog about the release  - https://www.stamus-networks.com/2019/04/16/selks5-the-sorceress/ 
 
-Virtual machines import note - Recommended minimum basic set up for SELKS 5.0 / SELKS 6RC1 is 2vCPUs 8GB RAM
+Virtual machines import note - Recommended minimum basic set up for SELKS 6 is 2vCPUs 8GB RAM
 
 After you are done with installing the iso and  `First time setup`_ (please read below) you should just point your browser to  ``https://your.selks.IP.here/``
 
@@ -92,17 +89,11 @@ For Moloch: ::
 For Suricata: ::
 
  /etc/suricata/suricata.yaml
- /etc/suricata/selks5-addin.yaml 
- /etc/suricata/selks5-interfaces-config.yaml
-
-or respectively for SELKS 6 RC1: ::
-
- /etc/suricata/suricata.yaml
  /etc/suricata/selks6-addin.yaml 
  /etc/suricata/selks6-interfaces-config.yaml
 
-``selks5-addin.yaml`` contains SELKS 5 and Suricata specific setup
-``selks5-interfaces-config.yaml`` contains auto generated (by ``First Time Setup script``) interface configuration for the chosen sniffing interfaces.
+``selks6-addin.yaml`` contains SELKS 6 and Suricata specific setup
+``selks6-interfaces-config.yaml`` contains auto generated (by ``First Time Setup script``) interface configuration for the chosen sniffing interfaces.
 
 Scripts
 -------
@@ -146,7 +137,7 @@ Scirius: ::
 Full Packet Capture (FPC)
 -------------------------
 
-Full Packet Capture on SELKS 5 / SELKS 6 RC1 is done by Suricata.
+Full Packet Capture on SELKS 6 is done by Suricata.
 During the first time set up you will be asked to make a choice of: ::
 
  1) FPC - Full Packet Capture. Suricata will rotate and delete the pcap captured files.
@@ -157,8 +148,7 @@ During the first time set up you will be asked to make a choice of: ::
 How it all comes together  
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The default settings for SELKS 5 are located in ``/etc/suricata/selks5-addin.yaml`` 
-or for SELKS 6 RC1 are located in ``/etc/suricata/selks6-addin.yaml``    
+The default settings for SELKS 6 are located in ``/etc/suricata/selks6-addin.yaml``    
 and in terms of FPC are: ::
 
   - pcap-log:
@@ -307,7 +297,7 @@ Go to ``System settings`` (from the Stamus logo drop down menu in the left upper
 
 Source location: ::
 
- /opt/selks/kibana6-dashboards/
+ /opt/selks/kibana7-dashboards/
  
 Performance optimizations and docs
 ----------------------------------

@@ -33,6 +33,13 @@ DELETE any custom dashboards/visualisatons (not the data) that you might have an
 **NOTE:**  
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
+*Complete .kibana* index and dashboard reset* (execute as root):
+```
+curl -XDELETE 'http://localhost:9200/.kibana*/' && \
+sleep 20 ; cd /usr/share/python/scirius/ && \
+. bin/activate && python bin/manage.py kibana_reset && \
+deactivate
+```
 
 **NOTE:**  
 If the traffic you are inspecting contains vlans - in order to use the VLAN template, make sure you have enabled vlan tracking in suricata.yaml:

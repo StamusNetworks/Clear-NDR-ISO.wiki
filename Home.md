@@ -39,9 +39,12 @@ Welcome to the SELKS wiki!
 * [[Getting Help]]
 
 ##### Misc
+* [[A stop job running for logstash takes too long on shutdown]]
 
+##### Misc - old
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]
 * [[Logstash 5.6.9 breaking upgrade]]
+
 
 ## SELKS Regular Upgrades
 

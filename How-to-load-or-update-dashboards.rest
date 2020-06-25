@@ -33,7 +33,8 @@ DELETE any custom dashboards/visualisatons (not the data) that you might have an
 **NOTE:**  
 Please make sure elasticsearch is running in order to update/reload the kibana dashboards.  
 
-*Complete .kibana* index and dashboard reset* (execute as root):
+**Complete .kibana* index and dashboard reset** (execute as root):        
+
 ```
 curl -XDELETE 'http://localhost:9200/.kibana*/' && \
 sleep 20 ; cd /usr/share/python/scirius/ && \

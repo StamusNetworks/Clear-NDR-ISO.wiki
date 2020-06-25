@@ -40,6 +40,7 @@ Welcome to the SELKS wiki!
 
 ##### Misc
 * [[A stop job running for logstash takes too long on shutdown]]
+* [[Kibana did not load properly]]
 
 ##### Misc - old
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]

@@ -4,5 +4,5 @@ Thanks for the contribution!
 In `/etc/systemd/system/logstash.service` set the parameter:
 
 ```
-TimeoutStopSec=60
+TimeoutStopSec=20
 ```

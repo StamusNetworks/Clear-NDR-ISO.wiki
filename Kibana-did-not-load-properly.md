@@ -94,6 +94,10 @@ server {
         proxy_pass http://127.0.0.1:5601/33813/;
         proxy_redirect off;
     }
+ location /33912/ {
+        proxy_pass http://127.0.0.1:5601/33912/;
+        proxy_redirect off;
+    }
 
     location / {
         proxy_pass http://127.0.0.1:8000;

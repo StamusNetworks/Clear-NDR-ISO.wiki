@@ -84,7 +84,7 @@ Welcome to the SELKS wiki!
 
 ## Splunk
 
-* [SELKS Splunk App - thanks to Damien Hotz](https://splunkbase.splunk.com/app/4014/)     
+* [SELKS Splunk App](https://splunkbase.splunk.com/app/4014/)     
 * [Stamus Networks Splunk App](https://splunkbase.splunk.com/app/5262/)
 
 

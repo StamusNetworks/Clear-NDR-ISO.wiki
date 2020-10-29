@@ -68,7 +68,9 @@ After the script is finished you can access the web management interface and GUI
 - ``Moloch`` viewer for pcap export and packet capture drill down
 - ``Scirius Hunt`` interface  – once logged in , right upper corner, click and choose Hunt.
 
-If you experience issues accessing Kibana confirm `the nginx config is up to date <https://github.com/StamusNetworks/SELKS/wiki/Kibana-did-not-load-properly>`_ 
+Nginx config
+~~~~~~~~~~~~~
+Confirm `the nginx config is up to date <https://github.com/StamusNetworks/SELKS/wiki/Kibana-did-not-load-properly>`_ 
 
 Management interface
 --------------------

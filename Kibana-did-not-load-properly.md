@@ -114,6 +114,7 @@ server {
         proxy_pass http://127.0.0.1:5601/bootstrap.js;
         proxy_redirect off;
     }
+
  location /35949/ {
         proxy_pass http://127.0.0.1:5601/35949/;
         proxy_redirect off;

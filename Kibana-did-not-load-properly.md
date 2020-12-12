@@ -80,48 +80,8 @@ server {
         proxy_redirect off;
     }
 
-  location /31997/ {
-        proxy_pass http://127.0.0.1:5601/31997/;
-        proxy_redirect off;
-    }
-
-  location /32141/ {
-        proxy_pass http://127.0.0.1:5601/32141/;
-        proxy_redirect off;
-    }
-
- location /33813/ {
-        proxy_pass http://127.0.0.1:5601/33813/;
-        proxy_redirect off;
-    }
-
- location /33912/ {
-        proxy_pass http://127.0.0.1:5601/33912/;
-        proxy_redirect off;
-    }
-
- location /33984/ {
-        proxy_pass http://127.0.0.1:5601/33984/;
-        proxy_redirect off;
-    }
-
- location /34038/ {
-        proxy_pass http://127.0.0.1:5601/34038/;
-        proxy_redirect off;
-    }
-
- location /bootstrap.js {
-        proxy_pass http://127.0.0.1:5601/bootstrap.js;
-        proxy_redirect off;
-    }
-
- location /35949/ {
-        proxy_pass http://127.0.0.1:5601/35949/;
-        proxy_redirect off;
-    }
-
- location /36063/ {
-        proxy_pass http://127.0.0.1:5601/36036/;
+ location ~ "^/([\d]{5}/.*)" {
+        proxy_pass http://127.0.0.1:5601/$1;
         proxy_redirect off;
     }
 

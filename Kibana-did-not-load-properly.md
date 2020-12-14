@@ -3,7 +3,7 @@ After some upgrades it could happen as to new locations are available in Kibana 
 
 To begin with make sure your nginx config is always up to date as the one here:   
 ```
-root@SELKS6:/# cat  /etc/nginx/sites-available/selks6.conf
+root@SELKS:~# cat  /etc/nginx/sites-available/selks6.conf
 server {
     listen 127.0.0.1:80;
     listen 127.0.1.1:80;
@@ -75,7 +75,12 @@ server {
         proxy_redirect off;
     }
 
-  location /internal/ {
+  location /bootstrap.js {
+        proxy_pass http://127.0.0.1:5601/bootstrap.js;
+        proxy_redirect off;
+    }
+
+ location /internal/ {
         proxy_pass http://127.0.0.1:5601/internal/;
         proxy_redirect off;
     }
@@ -85,16 +90,16 @@ server {
         proxy_redirect off;
     }
 
-    location / {
-        proxy_pass http://127.0.0.1:8000;
-        proxy_read_timeout 600;
-        proxy_set_header Host $http_host;
-        proxy_set_header X-Forwarded-Proto https;
+
+  location / {
+       proxy_pass http://127.0.0.1:8000;
+       proxy_read_timeout 600;
+       proxy_set_header Host $http_host;
+       proxy_set_header X-Forwarded-Proto https;
         proxy_redirect off;
     }
 
 }
-
 
 ```
 

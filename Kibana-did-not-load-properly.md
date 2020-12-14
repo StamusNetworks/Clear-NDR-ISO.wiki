@@ -91,7 +91,7 @@ server {
     }
 
 
-  location / {
+ location / {
        proxy_pass http://127.0.0.1:8000;
        proxy_read_timeout 600;
        proxy_set_header Host $http_host;

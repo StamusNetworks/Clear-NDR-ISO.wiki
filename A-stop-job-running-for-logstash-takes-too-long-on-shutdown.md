@@ -6,3 +6,9 @@ In `/etc/systemd/system/logstash.service` set the parameter:
 ```
 TimeoutStopSec=20
 ```
+
+Reload the confs:   
+
+```
+root@SELKS:~# systemctl daemon-reload 
+```

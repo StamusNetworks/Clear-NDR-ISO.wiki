@@ -6,7 +6,6 @@ To begin with make sure your nginx config is always up to date as the one here:
 root@SELKS:~# cat  /etc/nginx/sites-available/selks6.conf
 server {
     listen 127.0.0.1:80;
-    listen 127.0.1.1:80;
     listen 443 default_server ssl;
     ssl_certificate /etc/nginx/ssl/scirius.crt;
     ssl_certificate_key /etc/nginx/ssl/scirius.key;

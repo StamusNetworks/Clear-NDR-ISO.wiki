@@ -47,7 +47,7 @@ SELKS build your own ISO options: ::
    -p      Add package(s) to the build - can be one-package or "package1 package2 package3...." (should be confined to up to 10 packages)
    -k      Kernel option - can be the stable standard version of the kernel you wish to deploy - 
            aka you can choose any kernel "4.x.x"  or "5.x.x" you want.
-           Example: "5.4" or "5.7" or "4.19.128" 
+           Example: "5.10" or "5.11" or "4.19.128" 
            
            
            More info on kernel versions and support:
@@ -77,9 +77,9 @@ The example above will build a SELKS Debian 64 bit distro with kernel ver 5.4.46
    
 ::
 
- ./build-debian-live.sh -k 5.7.2 -p one-package
+ ./build-debian-live.sh -k 5.11 -p one-package
 
-The example above will build a SELKS Debian 64 bit distro with kernel ver 5.7.2
+The example above will build a SELKS Debian 64 bit distro with kernel ver 5.11
 and add the extra package named  "one-package" to the build.
 
 ::

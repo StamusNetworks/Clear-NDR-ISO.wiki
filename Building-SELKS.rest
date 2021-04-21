@@ -77,9 +77,9 @@ The example above will build a SELKS Debian 64 bit distro with kernel ver 5.4.46
    
 ::
 
- ./build-debian-live.sh -k 5.11 -p one-package
+ ./build-debian-live.sh -k 5.11.16 -p one-package
 
-The example above will build a SELKS Debian 64 bit distro with kernel ver 5.11
+The example above will build a SELKS Debian 64 bit distro with kernel ver 5.11.16
 and add the extra package named  "one-package" to the build.
 
 ::

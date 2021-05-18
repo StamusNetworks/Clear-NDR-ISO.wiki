@@ -36,6 +36,11 @@ The default ``root`` password is ``StamusNetworks``
 First time setup
 ----------------
 
+Two step process.
+
+Step 1
+------
+
 **NOTE:** Internet access is needed to complete the first time setup.
 
 cmd/shell: ::
@@ -58,6 +63,8 @@ Do an upgrade(in cmd/shell): ::
 
  selks-upgrade_stamus
 
+**NOTE:** This above is also an example of how upgrades are done in SELKS.
+
 Or you can also do an upgrade from the desktop by simply clicking on the `Upgrade-SELKS` desktop icon.
 
 After the script is finished you can access the web management interface and GUI via ``https://your.selks.IP.here/`` which provides a landing page for : 
@@ -68,9 +75,18 @@ After the script is finished you can access the web management interface and GUI
 - ``Moloch`` viewer for pcap export and packet capture drill down
 - ``Scirius Hunt`` interface  – once logged in , right upper corner, click and choose Hunt.
 
+Step 2
+------
+
 Nginx config
 ~~~~~~~~~~~~~
 Confirm `the nginx config is up to date <https://github.com/StamusNetworks/SELKS/wiki/Kibana-did-not-load-properly>`_ 
+
+Done with the first time setup.
+
+
+Additional information
+----------------------
 
 Management interface
 --------------------

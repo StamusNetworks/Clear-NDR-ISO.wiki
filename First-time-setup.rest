@@ -43,7 +43,7 @@ Step 1
 
 **NOTE:** Internet access is needed to complete the first time setup.
 
-cmd/shell: ::
+cmd/shell (with `sudo` or as `root`): ::
 
  selks-first-time-setup_stamus
  

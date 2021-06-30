@@ -6,8 +6,6 @@ Intro
 =====
 This version of SELKS is based on docker and intended to provide easier deployment and management.
 
-For informations on standard SELKS implementation, see https://github.com/StamusNetworks/SELKS#selks
-
 Requirements
 =====
 - 2 cores

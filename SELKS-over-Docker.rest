@@ -18,7 +18,7 @@ Requirements
 - ``docker-compose`` > 1.27.0
 - ``git``, ``curl`` and ``time``
 
-* If installing on other distribution, especially non debian-based, it is highly recommended to properly install and test docker and docker-compose before going through the install process
+\* If installing on other distribution, especially non debian-based, it is highly recommended to properly install and test docker and docker-compose before going through the install process
 
 Install process
 ===============
@@ -46,16 +46,21 @@ Advanced Install
 Note
 ----
 The ``easy-setup.sh`` does the following :
+
 1) Checking that docker and docker-compose are properly installed and available to the user, and installing them if needed
+
 2) Generating SSL certificates for Scirius web interface and a secret key for the underlying Django
-2) Creating a ``.env`` file containing environment variables deduced from the user inputs
-3) Build the containers
+
+3) Creating a ``.env`` file containing environment variables deduced from the user inputs
+
+4) Build the containers
 
 In order to change the options you defined, just run ``easy-setup.sh`` again
 
 Help
 ----
 A help is available
+
 .. code-block:: bash
 
   ./easy-setup.sh --help
@@ -68,6 +73,7 @@ Put your existing SSL certificate and private key in ``SELKS/docker/containers-d
 Running the install script without user interaction
 ---------------------------------------------------
 The script provides several command line options to avoid being prompted. This can be useful to automate SELKS deployment. Refer to the help
+
 .. code-block:: bash
 
   ./easy-setup.sh --non-interactive
@@ -75,6 +81,7 @@ The script provides several command line options to avoid being prompted. This c
 Changing ELK stack version
 --------------------------
 You can set a specific ELK stack version
+
 .. code-block:: bash
 
   ./easy-setup.sh --elk-version <version-number>
@@ -84,6 +91,7 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 Changing scirius version
 --------------------------
 You can set a specific scirius version
+
 .. code-block:: bash
 
   ./easy-setup.sh --scirius-version <version>

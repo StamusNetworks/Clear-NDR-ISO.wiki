@@ -1,19 +1,17 @@
-SELKS on Docker
-===============
+# SELKS on Docker
 
-Intro
------
+## Intro
 
 This version of SELKS is based on docker and intended to provide easier deployment and management.
 
-Requirements ===== - 2 cores - 8 GB of free RAM - 10 GB of free disk space - Debian Buster (other distributions/versions are probably OK but are not officially supported)\* - `docker` \> 17.06.0 - `docker-compose` \> 1.27.0 - `git`, `curl` and `time`
+## Requirements
+- 2 cores - 8 GB of free RAM - 10 GB of free disk space - Debian Buster (other distributions/versions are probably OK but are not officially supported)\* - `docker` \> 17.06.0 - `docker-compose` \> 1.27.0 - `git`, `curl` and `time`
 
 \* If installing on other distribution, especially non debian-based, it is highly recommended to properly install and test docker and docker-compose before going through the install process
 
-Install process
----------------
+## Install process
 
-``` {.sourceCode .bash}
+```bash
 git clone https://github.com/StamusNetworks/SELKS.git
 cd SELKS/docker/
 ./easy-setup.sh
@@ -33,8 +31,7 @@ In order to access scirius, you will need following credentials:
 -   user: `selks-user`
 -   password: `selks-user`
 
-Advanced Install
-----------------
+## Advanced Install
 
 ### Note
 
@@ -51,7 +48,7 @@ In order to change the options you defined, just run `easy-setup.sh` again
 
 A help is available
 
-``` {.sourceCode .bash}
+```bash
 ./easy-setup.sh --help
 ```
 
@@ -63,7 +60,7 @@ Put your existing SSL certificate and private key in `SELKS/docker/containers-da
 
 The script provides several command line options to avoid being prompted. This can be useful to automate SELKS deployment. Refer to the help
 
-``` {.sourceCode .bash}
+```bash
 ./easy-setup.sh --non-interactive
 ```
 
@@ -71,7 +68,7 @@ The script provides several command line options to avoid being prompted. This c
 
 You can set a specific ELK stack version
 
-``` {.sourceCode .bash}
+```bash
 ./easy-setup.sh --elk-version <version-number>
 ```
 
@@ -81,7 +78,7 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 
 You can set a specific scirius version
 
-``` {.sourceCode .bash}
+```bash
 ./easy-setup.sh --scirius-version <version>
 ```
 
@@ -94,31 +91,34 @@ Most docker-compose commands will have the following form `docker-compose COMMAN
 
 ### Stopping containers
 
-``` {.sourceCode .bash}
+```bash
 docker-compose stop [container-name]
 ```
 
 ### Starting containers
 
-``` {.sourceCode .bash}
+```bash
 docker-compose start [container-name]
 ```
 
-Restarting containers -------------------.. code-block:: bash
+### Restarting containers
+```bash
+docker-compose restart [container-name]
+```
 
-> docker-compose restart [container-name]
+### Removing containers along with their data
+```bash
+docker-compose down -v
+```
 
-Removing containers along with their data -------------------.. code-block:: bash
-
-> docker-compose down -v
-
-Recreating containers -------------------.. code-block:: bash
-
-> docker-compose up [container-name] --force-recreate
+### Recreating containers
+```bash
+docker-compose up [container-name] --force-recreate
+```
 
 ### Updating containers
 
-``` {.sourceCode .bash}
+```bash
 docker-compose pull [container-name]
 docker-compose up [container-name] --force-recreate
 ```

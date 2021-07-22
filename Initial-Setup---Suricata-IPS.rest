@@ -5,7 +5,7 @@ Step 1
 
 **NOTE**: On big multi core set ups the total number of threads combined for both interfaces should not be more than the (total number of cores - 4). Ideally less than that as there is also Elasticsearch that needs CPUs.
 
-In ``/etc/suricata/selks5-addin.yaml`` : ::
+In ``/etc/suricata/selks6-addin.yaml`` : ::
 
  af-packet:
   - interface: enp1s0f0

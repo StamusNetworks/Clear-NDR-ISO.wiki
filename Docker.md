@@ -22,7 +22,7 @@ Once the containers are up and running, you should just point your browser to `h
 
 If you choose to install POrtainer, visit `http://your.selks.IP.here:9000` to set Portainer's admin account
 
-If the setup script fails, please take a look at the manual setup process
+If the setup script fails, please take a look at the [manual setup process](https://github.com/StamusNetworks/SELKS/wiki/Manual-Docker-install)
 
 ### Credentials and log in
 

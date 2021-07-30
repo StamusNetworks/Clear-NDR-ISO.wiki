@@ -38,6 +38,9 @@ Welcome to the SELKS wiki!
 * [[Forgot Scirius/web log in password]]
 * [[Getting Help]]
 
+##### SELKS on Docker
+* [[SELKS on Docker ]]
+
 ##### Misc
 * [[A stop job running for logstash takes too long on shutdown]]
 * [[AD authentication]]

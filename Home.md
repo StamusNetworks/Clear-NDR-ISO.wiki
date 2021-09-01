@@ -7,6 +7,7 @@ Welcome to the SELKS wiki!
 * [[Initial Setup - Network card (NIC) setup]]
 * [[Initial Setup - Suricata IDPS]]
 * [[Initial Setup - Suricata IPS]]
+* [[Enable CyberChef]]
 
 ## Tuning and Maintenance 
 * [[Config files]]
@@ -21,7 +22,6 @@ Welcome to the SELKS wiki!
 * [[Scirius documentation]]
 * [[Misc improvements]]
 * [[RestAPI]]
-* [[Enable CyberChef]]
 
 #### Monitoring the system
 * [[Metricbeat]]

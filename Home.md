@@ -21,6 +21,7 @@ Welcome to the SELKS wiki!
 * [[Scirius documentation]]
 * [[Misc improvements]]
 * [[RestAPI]]
+* [[Enable CyberChef]]
 
 #### Monitoring the system
 * [[Metricbeat]]

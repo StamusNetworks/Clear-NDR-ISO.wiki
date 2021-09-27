@@ -46,6 +46,7 @@ Welcome to the SELKS wiki!
 * [[A stop job running for logstash takes too long on shutdown]]
 * [[AD authentication]]
 * [[Kibana did not load properly]]
+* [[Elasticsearch authentication warning]]
 
 ##### Misc - old
 * [[Kibana 4.5 - GeoIP Map visualizations not working]]

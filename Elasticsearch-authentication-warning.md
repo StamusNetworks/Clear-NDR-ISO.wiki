@@ -12,6 +12,6 @@ As any web access to SELKS goes via Scirius authentication a simple fix for can 
 2.) Place the following line at the end of the file:     
       `xpack.security.enabled: false`    
 3.) Save the file and restart elasticsearch with:    
-      `systemctl restart elasticsearch or service elasticsearch restart`       
+      `systemctl restart elasticsearch`       
 
 (User contribution)

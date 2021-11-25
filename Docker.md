@@ -1,15 +1,17 @@
-# SELKS on Docker
+Installation
+===============
 
-## Intro
+Requirements
+------------
+- 2 cores
+- 8 GB of free RAM
+- 10 GB of free disk space (actual disk occupation will mainly depend of the number of rules and the amount of traffic on the network)
+- ``git``, ``curl``
+- ``docker`` > 17.06.0 (will be installed during SELKS initial setup)
+- ``docker-compose`` > 1.27.0 (will be installed during SELKS initial setup)
 
-This version of SELKS is based on docker and intended to provide easier deployment and management.
-
-## Requirements
-- 2 cores - 8 GB of free RAM - 10 GB of free disk space - Debian Buster (other distributions/versions are probably OK but are not officially supported)\* - `docker` \> 17.06.0 - `docker-compose` \> 1.27.0 - `git`, `curl` and `time`
-
-\* If installing on other distribution, especially non debian-based, it is highly recommended to properly install and test docker and docker-compose before going through the install process
-
-## Install process
+Basic installation
+------------------
 
 ```bash
 git clone https://github.com/StamusNetworks/SELKS.git
@@ -19,10 +21,9 @@ docker-compose up -d
 ```
 
 Once the containers are up and running, you should just point your browser to `https://your.selks.IP.here/`
+If you chose to install Portainer during the installation, you must visit `https://your.selks.IP.here:9443` to set portainer's admin password
 
-If you choose to install POrtainer, visit `http://your.selks.IP.here:9000` to set Portainer's admin account
-
-If the setup script fails, please take a look at the [manual setup process](https://github.com/StamusNetworks/SELKS/wiki/Manual-Docker-install)
+If the setup script fails, please take a look at the [[Manual Docker install]] and [Report an issue](#report-an-issue)
 
 ### Credentials and log in
 
@@ -31,27 +32,26 @@ In order to access scirius, you will need following credentials:
 -   user: `selks-user`
 -   password: `selks-user`
 
-## Advanced Install
-
-### Note
+Understanding the setup script
+---------------------
 
 The `easy-setup.sh` does the following :
 
 1.  Checking that docker and docker-compose are properly installed and available to the user, and installing them if needed
-2.  Generating SSL certificates for Scirius web interface and a secret key for the underlying Django
-3.  Creating a `.env` file containing environment variables deduced from the user inputs
-4.  Build the containers
+2.  Generating SSL certificates for nginx that will secure the Scirius web interface
+3.  Generating secret key for the underlying Django
+4.  Creating a `.env` file containing environment variables deduced from the user inputs
+5.  Pull the containers
 
 In order to change the options you defined, just run `easy-setup.sh` again
 
+Advanced features
+-----------------
 ### Help
-
-A help is available
 
 ```bash
 ./easy-setup.sh --help
 ```
-
 ### Using your own SSL certificate
 
 Put your existing SSL certificate and private key in `SELKS/docker/containers-data/nginx/ssl` as `scirius.crt` and `scirius.key` before running the `easy-setup.sh` script.
@@ -66,8 +66,6 @@ The script provides several command line options to avoid being prompted. This c
 
 ### Changing ELK stack version
 
-You can set a specific ELK stack version
-
 ```bash
 ./easy-setup.sh --elk-version <version-number>
 ```
@@ -76,18 +74,33 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 
 ### Changing scirius version
 
-You can set a specific scirius version
-
 ```bash
 ./easy-setup.sh --scirius-version <version>
 ```
 
 The version can be a branch name, a tag, a release number or a git sha
 
+
+### Tweaking suricata config.
+
+In order to tweak suricata config, edit the following file : `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`
+and restart the container : `sudo docker-compose restart suricata`
+
+The default `suricata.yaml` cannot be edited because it resides inside the container and any chnages would be overwritten
+
+### Looking at `eve.json` manually
+
+TODO
+
+### Flushing `eve.json`
+
+TODO
+
 Useful commands
 ---------------
 
-Most docker-compose commands will have the following form `docker-compose COMMAND [container-name]` Those commands must be run from the SELKS/docker/ directory If no container-name is provided, it will be applied to all SELKS containers
+Most docker-compose commands will have the following form `docker-compose COMMAND [container-name]` Those commands must be run from the `SELKS/docker/` directory
+If no container-name is provided, it will be applied to all SELKS containers
 
 ### Stopping containers
 

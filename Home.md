@@ -40,7 +40,7 @@ Welcome to the SELKS wiki!
 * [[Getting Help]]
 
 ##### SELKS on Docker
-* [[SELKS on Docker ]]
+* [[Docker]]
 
 ##### Misc
 * [[A stop job running for logstash takes too long on shutdown]]

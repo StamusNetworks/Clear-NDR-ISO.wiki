@@ -1,21 +1,19 @@
 ## Manual Install of SELKS on docker
 
-If the ``.easy-setup.sh`` script failed, we suggest you try installing SELKS manually.
+If the `easy-setup.sh` script failed, we suggest you try installing SELKS manually.
 Don't worry, It won't be long
 
 ### Prerequisites
 
-Make sure that git, curl and time are installed on your system
+Make sure that git and curl are installed on your system
 
 ### 1. Install Docker
 
 [How to install docker](https://docs.docker.com/engine/install/)
 
-[Make docker available to the user](https://docs.docker.com/engine/install/linux-postinstall/)
-
 #### Test docker
 ```bash
-docker run --rm hello-world
+sudo docker run --rm hello-world
 ```
 
 ### 2. Installing Docker-Compose
@@ -26,8 +24,8 @@ docker run --rm hello-world
 ### 3. Install Portainer (optional)
 
 ```bash
-docker volume create portainer_data
-docker run -d -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce --logo "https://www.stamus-networks.com/hubfs/stamus_logo_blue_cropped-2.png"
+sudo docker volume create portainer_data
+sudo docker run -d -p 9443:9443 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce --logo "https://www.stamus-networks.com/hubfs/stamus_logo_blue_cropped-2.png"
 ```
 
 ### 4. Install SELKS
@@ -43,25 +41,25 @@ cd SELKS/docker/
 echo "COMPOSE_PROJECT_NAME=SELKS" > .env
 echo "INTERFACES= -i eth0 -i eth1" >> .env
 ```
+replace the interfaces name with whatever interface(s) you want to listen on
 
 #### Generate django key and add it to env variables
 ```bash
-output=$(docker run --rm -it python:3.8.6-slim-buster /bin/bash -c "python -c \"import secrets; print(secrets.token_urlsafe())\"")
+output=$(sudo docker run --rm -it python:3.8.6-slim-buster /bin/bash -c "python -c \"import secrets; print(secrets.token_urlsafe())\"")
 echo "SCIRIUS_SECRET_KEY=${output}" >> .env
 ```
 
 #### Generate SSL certificates
 ```bash
-docker run --rm -it -v ./containers-data/nginx/ssl:/etc/nginx/ssl nginx openssl req -new -nodes -x509 -subj "/C=FR/ST=IDF/L=Paris/O=Stamus/CN=SELKS" -days 3650 -keyout /etc/nginx/ssl/scirius.key -out /etc/nginx/ssl/scirius.crt -extensions v3_ca && echo "SUCCESS" || echo "ERROR"
+sudo docker run --rm -it -v ./containers-data/nginx/ssl:/etc/nginx/ssl nginx openssl req -new -nodes -x509 -subj "/C=FR/ST=IDF/L=Paris/O=Stamus/CN=SELKS" -days 3650 -keyout /etc/nginx/ssl/scirius.key -out /etc/nginx/ssl/scirius.crt -extensions v3_ca && echo "SUCCESS" || echo "ERROR"
 ```
 
-#### Pulling and building docker images
+#### Pulling docker images
 ```bash
-docker-compose pull
-docker-compose build
+sudo docker-compose pull
 ```
 
 #### Starting SELKS
 ```bash
-docker-compose up -d
+sudo docker-compose up -d
 ```

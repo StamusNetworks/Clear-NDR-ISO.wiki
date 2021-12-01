@@ -81,7 +81,7 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 The version can be a branch name, a tag, a release number or a git sha
 
 
-## How to adjust configurations further
+## How to adjust configurations
 
 ### Tweaking suricata config.
 
@@ -106,7 +106,7 @@ For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_ME
 
 ### Tweaking Loogstash config.
 
-To change le logstash configuration, please refer to 
+To change le logstash configuration, please refer to #Tweaking Elasticsearch config.
 
 
 ### Looking at `eve.json` manually

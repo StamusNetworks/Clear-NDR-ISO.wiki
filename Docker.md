@@ -83,14 +83,16 @@ The version can be a branch name, a tag, a release number or a git sha
 
 ## How to adjust configurations
 
-### Tweaking suricata config.
+If configuration adjustments are needed, please follow the guides below.
+
+### Suricata config.
 
 In order to tweak suricata config, edit the following file : `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`
 and restart the container : `sudo docker-compose restart suricata`
 
 The default `suricata.yaml` cannot be edited because it resides inside the container and any chnages would be overwritten
 
-### Tweaking Elasticsearch config.
+### Elasticsearch config.
 
 The configuration file for elasticsearch resides inside the container and should not be modified directly, as those changes would not be permanent.
 Instead, you can set specifics settings in the environment subsection ion the elasticsearch section of `docker-compose.yml` :
@@ -104,9 +106,9 @@ You can set individual Elasticsearch configuration parameters using Docker envir
 
 For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_MEMORY__LOCK=true`.
 
-### Tweaking Logstash config.
+### Logstash config.
 
-To change le logstash configuration, please refer to [Tweaking Elasticsearch config](#tweaking-elasticsearch-config).
+To change the logstash configuration, please refer to [Tweaking Elasticsearch config](#tweaking-elasticsearch-config).
 
 <!---
 ### Looking at `eve.json` manually

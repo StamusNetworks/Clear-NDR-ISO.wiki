@@ -5,7 +5,7 @@ Requirements
 ------------
 - 2 cores
 - 8 GB of free RAM
-- minimum 10 GB of free disk space (actual disk occupation will mainly depend of the number of rules and the amount of traffic on the network). 200GB+ recommended.
+- minimum 10 GB of free disk space (actual disk occupation will mainly depend of the number of rules and the amount of traffic on the network). 200GB+ SSD grade is recommended.
 - ``git``, ``curl``
 - ``docker`` > 17.06.0 (will be installed during SELKS initial setup)
 - ``docker-compose`` > 1.27.0 (will be installed during SELKS initial setup)

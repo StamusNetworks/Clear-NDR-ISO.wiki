@@ -108,7 +108,7 @@ For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_ME
 
 To change le logstash configuration, please refer to [Tweaking Elasticsearch config](#tweaking-elasticsearch-config).
 
-
+<!---
 ### Looking at `eve.json` manually
 
 TODO
@@ -116,6 +116,8 @@ TODO
 ### Flushing `eve.json`
 
 TODO
+
+-->
 
 Useful commands
 ---------------

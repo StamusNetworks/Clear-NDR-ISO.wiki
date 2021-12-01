@@ -81,12 +81,33 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 The version can be a branch name, a tag, a release number or a git sha
 
 
+## How to adjust configurations further
+
 ### Tweaking suricata config.
 
 In order to tweak suricata config, edit the following file : `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`
 and restart the container : `sudo docker-compose restart suricata`
 
 The default `suricata.yaml` cannot be edited because it resides inside the container and any chnages would be overwritten
+
+### Tweaking Elasticsearch config.
+
+The configuration file for elasticsearch resides inside the container and should not be modified directly, as those changes would not be permanent.
+Instead, you can set specifics settings in the environment subsection ion the elasticsearch section of `docker-compose.yml` :
+
+You can set individual Elasticsearch configuration parameters using Docker environment variables. You can use the setting name directly as the environment variable name. If you cannot do this, for example because your orchestration platform forbids periods in environment variable names, then you can use an alternative style by converting the setting name as follows:
+
+1. Change the setting name to uppercase
+2. Prefix it with ES_SETTING_
+3. Escape any underscores (_) by duplicating them
+4. Convert all periods (.) to underscores (_)
+
+For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_MEMORY__LOCK=true`.
+
+### Tweaking Loogstash config.
+
+To change le logstash configuration, please refer to 
+
 
 ### Looking at `eve.json` manually
 

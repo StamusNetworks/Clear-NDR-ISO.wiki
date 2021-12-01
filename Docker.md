@@ -95,9 +95,18 @@ The default `suricata.yaml` cannot be edited because it resides inside the conta
 ### Elasticsearch config
 
 The configuration file for elasticsearch resides inside the container and should not be modified directly, as those changes would not be permanent.
-Instead, you can set specifics settings in the environment subsection ion the elasticsearch section of `docker-compose.yml` :
+Instead, you can set specifics settings in the environment subsection on the elasticsearch section of `docker-compose.yml`. You can set individual Elasticsearch configuration parameters using Docker environment variables. You can use the setting name directly as the environment variable name.      
+For example:     
 
-You can set individual Elasticsearch configuration parameters using Docker environment variables. You can use the setting name directly as the environment variable name. If you cannot do this, for example because your orchestration platform forbids periods in environment variable names, then you can use an alternative style by converting the setting name as follows:
+```
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+```     
+
+#### Alternative approach   
+
+If you cannot do the above, due to for example because your orchestration platform forbids periods in environment variable names, then you can use an alternative style by converting the setting name as follows:
 
 1. Change the setting name to uppercase
 2. Prefix it with ES_SETTING_

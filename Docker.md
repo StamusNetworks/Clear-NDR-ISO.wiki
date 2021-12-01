@@ -157,6 +157,7 @@ docker-compose up [container-name] --force-recreate
 ### Updating containers
 
 ```bash
+docker-compose down
 docker-compose pull [container-name]
 docker-compose up [container-name] --force-recreate
 ```

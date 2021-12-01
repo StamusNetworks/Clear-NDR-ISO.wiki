@@ -104,9 +104,9 @@ You can set individual Elasticsearch configuration parameters using Docker envir
 
 For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_MEMORY__LOCK=true`.
 
-### Tweaking Loogstash config.
+### Tweaking Logstash config.
 
-To change le logstash configuration, please refer to #tweaking-elasticsearch-config.
+To change le logstash configuration, please refer to [Tweaking Elasticsearch config](#tweaking-elasticsearch-config(.
 
 
 ### Looking at `eve.json` manually

@@ -117,7 +117,7 @@ For example, `-e bootstrap.memory_lock=true` becomes `-e ES_SETTING_BOOTSTRAP_ME
 
 ### Logstash config
 
-To change the logstash configuration, please refer to [Elasticsearch config](#elasticsearch-config).
+If needed , to change the logstash configuration, please refer to [Elasticsearch config](#elasticsearch-config). It is done the exact same way just in the `logstash` subsection of `docker-compose.yml`.
 
 <!---
 ### Looking at `eve.json` manually

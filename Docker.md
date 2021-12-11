@@ -73,7 +73,6 @@ The bellow command will setup the SELKS docker instillation:
 - start up the installation (docker compose)
 
 ```
-cd SELKS/docker/
 ./easy-setup.sh  --non-interactive -i tppdummy0 --iA  --es-memory 6G 
 docker-compose up -d
 ```

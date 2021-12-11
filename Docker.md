@@ -33,7 +33,7 @@ In order to access scirius, you will need following credentials:
 -   password: `selks-user`
 
 Understanding the setup script
----------------------
+------------------------------
 
 The `easy-setup.sh` does the following :
 

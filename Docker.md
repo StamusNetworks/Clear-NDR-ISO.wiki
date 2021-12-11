@@ -90,7 +90,7 @@ If configuration adjustments are needed, please follow the guides below.
 In order to tweak suricata config, edit the following file : `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`
 and restart the container : `sudo docker-compose restart suricata`
 
-The default `suricata.yaml` cannot be edited because it resides inside the container and any chnages would be overwritten
+The default `suricata.yaml` can be edited but it resides inside the container and any changes would be overwritten.
 
 ### Elasticsearch config
 

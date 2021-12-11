@@ -70,7 +70,7 @@ The script provides several command line options to avoid being prompted. This c
 ./easy-setup.sh --elk-version <version-number>
 ```
 
-The version will be the same for Elasticsearch, Kibana and Logstash. It is not possible (and not recommended) to set them individually.
+The version will be the same for Elasticsearch, Kibana and Logstash. It is not possible (and not recommended) to set them individually with different versions each.
 
 ### Changing scirius version
 
@@ -90,7 +90,7 @@ If configuration adjustments are needed, please follow the guides below.
 In order to tweak suricata config, edit the following file : `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`
 and restart the container : `sudo docker-compose restart suricata`
 
-The default `suricata.yaml` can be edited but it resides inside the container and any changes would be overwritten.
+The default `suricata.yaml` can be edited but it resides inside the container and any changes would be overwritten upon upgrade.
 
 ### Elasticsearch config
 

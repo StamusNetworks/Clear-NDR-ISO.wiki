@@ -108,7 +108,6 @@ ifconfig tppdummy0 mtu 1572
 Then spin up SELKS:
 
 ```
-cd SELKS/docker/  
 ./easy-setup.sh -i tppdummy0 
 docker-compose up -d
 ```

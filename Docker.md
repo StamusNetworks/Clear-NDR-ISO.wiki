@@ -63,6 +63,21 @@ The script provides several command line options to avoid being prompted. This c
 ```bash
 ./easy-setup.sh --non-interactive
 ```
+Another example:  
+
+The bellow command will setup the SELKS docker instillation:
+- in noninteractive mode
+- install all containers (elasticsearch/suricata/ngingx/logstash/kibana/scirius/evebox/portainer)
+- use interface tppdummy0 as sniffing interface
+- use 6GB of RAM for Elasticsearch
+- start up the installation (docker compose)
+
+```
+cd SELKS/docker/
+./easy-setup.sh  --non-interactive -i tppdummy0 --iA  --es-memory 6G 
+docker-compose up -d
+```
+
 
 ### Changing ELK stack version
 
@@ -80,6 +95,24 @@ The version will be the same for Elasticsearch, Kibana and Logstash. It is not p
 
 The version can be a branch name, a tag, a release number or a git sha
 
+### Dummy sniffing interface
+
+This cas is useful for replaying specific pcap investigation cases for fast Security analysis.
+Sometimes it is useful to setup a dummy interface for sniffing to be sure that no other traffic will be mixed in with the specific pcap:   
+
+```
+ip link add tppdummy0 type dummy && \
+ip link set tppdummy0 up && \
+ifconfig tppdummy0 mtu 1572
+```
+
+Then spin up SELKS:
+
+```
+cd SELKS/docker/  
+./easy-setup.sh -i tppdummy0 
+docker-compose up -d
+```
 
 ## How to adjust configurations
 

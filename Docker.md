@@ -97,7 +97,7 @@ The version can be a branch name, a tag, a release number or a git sha
 ### Dummy sniffing interface
 
 This case is useful for replaying specific pcap investigation cases for fast Security analysis.
-Sometimes it is useful to setup a dummy interface for sniffing to be sure that no other traffic will be mixed in with the specific pcap:   
+Sometimes it is useful to setup a dummy interface for sniffing to be sure that no other traffic will be mixed in with the specific pcap replay:   
 
 ```
 ip link add tppdummy0 type dummy && \

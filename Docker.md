@@ -68,12 +68,12 @@ Another example:
 The bellow command will setup the SELKS docker instillation:
 - in noninteractive mode
 - install all containers (elasticsearch/suricata/ngingx/logstash/kibana/scirius/evebox/portainer)
-- use interface tppdummy0 as sniffing interface
+- use interface `eno1` as sniffing interface
 - use 6GB of RAM for Elasticsearch
 - start up the installation (docker compose)
 
 ```
-./easy-setup.sh  --non-interactive -i tppdummy0 --iA  --es-memory 6G 
+./easy-setup.sh  --non-interactive -i eno1 --iA  --es-memory 6G 
 docker-compose up -d
 ```
 

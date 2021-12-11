@@ -206,5 +206,6 @@ Example:
 ```
 docker-compose down
 docker-compose pull
+./easy-setup.sh  --non-interactive -i eno1 --iA  --es-memory 32G 
 docker-compose up -d --force-recreate
 ```

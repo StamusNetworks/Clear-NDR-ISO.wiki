@@ -190,6 +190,12 @@ docker-compose start [container-name]
 docker-compose restart [container-name]
 ```
 
+### Displaying logs
+
+```bash
+docker-compose logs [container-name]
+```
+
 ### Removing containers along with their data
 ```bash
 docker-compose down -v

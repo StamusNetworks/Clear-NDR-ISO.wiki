@@ -153,19 +153,25 @@ If needed , to change the logstash configuration, please refer to [Elasticsearch
 <!---
 ### Looking at `eve.json` manually
 
-TODO
+```
+tail -f ./containers-data/suricata/logs/eve.json
+```
+JQ can be used to quickly parse and filter the output. Instructions can be found on [Suricata Documentation Eve JSON ‘jq’ Examples](https://suricata.readthedocs.io/en/suricata-6.0.1/output/eve/eve-json-examplesjq.html)
 
 ### Flushing `eve.json`
 
-TODO
+```
+tail -f ./containers-data/suricata/logs/eve.json
+```
 
 -->
 
 Useful commands
 ---------------
 
-Most docker-compose commands will have the following form `docker-compose COMMAND [container-name]` Those commands must be run from the `SELKS/docker/` directory
+Most docker-compose commands will have the following form `docker-compose COMMAND [container-name]` 
 If no container-name is provided, it will be applied to all SELKS containers
+Those commands must be run from the `SELKS/docker/` directory
 
 ### Stopping containers
 

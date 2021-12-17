@@ -223,7 +223,7 @@ If you are already running SELKS on docker, you can upgrade the containers to a 
  git pull
  docker-compose pull
  docker-compose stop
- docker-compose up
+ docker-compose up -d
 ```
 
 Report an issue

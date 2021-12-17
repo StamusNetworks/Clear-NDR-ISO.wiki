@@ -3,6 +3,11 @@ Welcome to the SELKS wiki!
 # User documentation
 
 ## Initial Setup
+
+### SELKS on Docker
+* [[Docker]]
+
+### ISO
 * [[First time setup]]
 * [[Initial Setup - Network card (NIC) setup]]
 * [[Initial Setup - Suricata IDPS]]

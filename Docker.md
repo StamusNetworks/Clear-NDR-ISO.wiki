@@ -45,6 +45,22 @@ The `easy-setup.sh` does the following :
 
 In order to change the options you defined, just run `easy-setup.sh` again
 
+Production setup
+----------------
+
+### Deployment
+
+For production setups Elasticsearch can be assigned to use 32/64GB RAM pending you have that available on the host. It is also recommended to automatically start the containers at boot (on host restart):  
+```
+./easy-setup.sh  --non-interactive -i eno1 --iA --restart-mode always --es-memory 64G 
+docker-compose up -d
+```
+
+### Elasticsearch data and log rotation
+
+For indexes/data retention and policies it is recommended to use the Elasticsearch's own ILM  https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-management.html  
+
+
 Advanced features
 -----------------
 ### Help

@@ -246,7 +246,7 @@ If you are already running SELKS on docker, you can upgrade the containers to a 
 Getting Help
 ------------
 
-`To get help <https://github.com/StamusNetworks/SELKS/wiki/Getting-Help>`_ 
+[To get help] (https://github.com/StamusNetworks/SELKS/wiki/Getting-Help) 
 
 Report an issue
 ---------------

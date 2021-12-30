@@ -243,6 +243,10 @@ If you are already running SELKS on docker, you can upgrade the containers to a 
  docker-compose stop
  docker-compose up -d
 ```
+Getting Help
+------------
+
+`To get help <https://github.com/StamusNetworks/SELKS/wiki/Getting-Help>`_ 
 
 Report an issue
 ---------------

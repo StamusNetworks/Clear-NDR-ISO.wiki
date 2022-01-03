@@ -60,6 +60,15 @@ docker-compose up -d
 
 For indexes/data retention and policies it is recommended to use the Elasticsearch's own ILM  https://www.elastic.co/guide/en/elasticsearch/reference/current/index-lifecycle-management.html  
 
+### Data on Host
+
+Any Suricata logs and or pcap capture data from Suricata are logged into the host as well in the current docker folder :  
+```
+containers-data/suricata/logs/
+```
+
+It is recommended for production installs to have some sort of log rotation for those files configured.  
+
 
 Advanced features
 -----------------

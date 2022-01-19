@@ -79,12 +79,12 @@ To get help:
 ./scripts/readpcap.sh -h
 ```
 
-To read a pcap
+To read a pcap:
 ```
 ./scripts/readpcap.sh /path/to/file.pcap
 ```
 
-To read a pcap but clear/delete all previous data  
+To read a pcap but clear/delete all previous data:  
 ```
 ./scripts/readpcap.sh -c /path/to/file.pcap
 ```

@@ -95,7 +95,7 @@ To read multiple pcaps into the so called tenant mode:
 ./scripts/readpcap.sh /path/to/file2.pcap ; \
 ./scripts/readpcap.sh /path/to/file3.pcap
 ```
-Now each pcap will populate with its own file name in the Hunt interface that can be easily selected and zoomed into for investigation or teaching.  
+Now each pcap will populate with its own file name in the Hunt interface that can be easily selected and zoomed into for investigation or teaching. That way providing an easy way to separately analyse the different cases and compare one case to another or investigate separately. 
 
 Clear data
 ----------

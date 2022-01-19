@@ -100,7 +100,7 @@ Now each pcap will populate with its own file name in the Hunt interface that ca
 Clear data
 ----------
 
-To clear all data:
+To delete and remove all data:
 ```
 ./scripts/cleanup.sh
 ```

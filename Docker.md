@@ -91,7 +91,9 @@ To read a pcap but clear all previous data
 
 To read multiple pcaps into the so called tenant mode:
 ```
-./scripts/readpcap.sh /path/to/file.pcap ; ./scripts/readpcap.sh /path/to/file2.pcap ; ./scripts/readpcap.sh /path/to/file3.pcap
+./scripts/readpcap.sh /path/to/file.pcap ; \
+./scripts/readpcap.sh /path/to/file2.pcap ; \
+./scripts/readpcap.sh /path/to/file3.pcap
 ```
 Now each pcap will populate with its own file name in the Hunt interface that can be easily selected and zoomed into for investigation or teaching.  
 

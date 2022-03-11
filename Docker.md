@@ -3,6 +3,10 @@ Installation
 
 Requirements
 ------------
+
+The installation procedure here is valid for any Linux OS that supports docker.
+
+
 - 2 cores
 - 8 GB of free RAM
 - minimum 10 GB of free disk space (actual disk occupation will mainly depend of the number of rules and the amount of traffic on the network). 200GB+ SSD grade is recommended.

@@ -175,6 +175,23 @@ docker exec scirius python /opt/scirius/manage.py updatesuricata && echo "done."
 
 It can be further modified or moved to another sequence - `hourly` for example to do it every hour. 
 
+Suppression and threshold
+-------------------------
+
+The /etc/suricata/rules/threshold.conf file inside the `suricata` docker contains all the alert suppression and thresholding configuration done through Scirius with respect to Suricata.
+
+For example to list current suppression or thresholds: 
+
+```
+docker exec suricata cat /etc/suricata/rules/threshold.config
+threshold gen_id 1, sig_id 2028765, type both, track by_src, count 1, seconds 60
+threshold gen_id 1, sig_id 2028766, type both, track by_src, count 1, seconds 60
+threshold gen_id 1, sig_id 2028772, type both, track by_src, count 1, seconds 60
+threshold gen_id 1, sig_id 2028800, type both, track by_src, count 1, seconds 60
+
+```
+
+If by mistake you have chosen to install the package maintainers version - no worries - just build,update and push the ruleset again from Scirius. (Suricata-> click Ruleset actions (left hand side panel) -> select Update,Build, Push -> click on Apply).
 
 
 Advanced features

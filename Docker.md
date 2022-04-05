@@ -115,7 +115,7 @@ Log rotation
 Log rotation can be defined via the cron log container
 
 ```
-dir -1   containers-data/cron-jobs/
+dir -1   SELKS/docker/containers-data/cron-jobs/
 15min
 1min
 daily
@@ -129,7 +129,7 @@ weekly
 Daily log rotation is setup by default:
 
 ```
-cat    containers-data/cron-jobs/daily/suricata-logrotate.sh 
+cat    SELKS/docker/containers-data/cron-jobs/daily/suricata-logrotate.sh 
 #! /bin/sh
 #
 # Example of rotating the logs within the Suricata container.
@@ -145,7 +145,7 @@ docker exec suricata logrotate -v /etc/logrotate.d/suricata $@ && echo "done." |
 The log rotation config file is located here:
 
 ```
-cat   containers-data/suricata/logrotate/suricata 
+cat   SELKS/docker/containers-data/suricata/logrotate/suricata 
 /var/log/suricata/*.log /var/log/suricata/*.json {
     daily
     missingok
@@ -165,7 +165,7 @@ Rulesets and threat intel update
 There is a default daily cronjob setup that will update any rulesets and threat intel:  
 
 ```
-cat    containers-data/cron-jobs/daily/scirius-update-suri-rules.sh 
+cat    SELKS/docker/containers-data/cron-jobs/daily/scirius-update-suri-rules.sh 
 #! /bin/sh
 
 echo "Updating Suricata rules from Scirius"
@@ -178,7 +178,7 @@ It can be further modified or moved to another sequence - `hourly` for example t
 Suppression and threshold
 -------------------------
 
-The /etc/suricata/rules/threshold.conf file inside the `suricata` docker contains all the alert suppression and thresholding configuration done through Scirius with respect to Suricata.
+The `/etc/suricata/rules/threshold.conf` file inside the `suricata` docker contains all the alert suppression and thresholding configuration done through Scirius with respect to Suricata.
 
 For example to list current suppression or thresholds: 
 

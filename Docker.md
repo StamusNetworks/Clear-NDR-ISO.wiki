@@ -142,6 +142,23 @@ docker exec suricata logrotate -v /etc/logrotate.d/suricata $@ && echo "done." |
 
 ```
 
+The log rotation config file is located here:
+
+```
+cat   containers-data/suricata/logrotate/suricata 
+/var/log/suricata/*.log /var/log/suricata/*.json {
+    daily
+    missingok
+    rotate 3
+    nocompress
+    sharedscripts
+    postrotate
+        suricatasc -c reopen-log-files
+    endscript
+}
+
+```
+
 Rulesets and threat intel update
 --------------------------------
 

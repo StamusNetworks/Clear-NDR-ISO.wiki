@@ -109,6 +109,39 @@ To delete and remove all data:
 ./scripts/cleanup.sh
 ```
 
+Log rotation
+------------ 
+
+Log rotation can be defined via the cron log container
+
+```
+dir -1   containers-data/cron-jobs/
+15min
+1min
+daily
+hourly
+monthly
+README.md
+weekly
+
+```
+
+Daily log rotation is setup by default:
+
+```
+cat    containers-data/cron-jobs/daily/suricata-logrotate.sh 
+#! /bin/sh
+#
+# Example of rotating the logs within the Suricata container.
+#
+# Add -v for verbose output.
+# Add -f to force rotation.
+
+echo "Rotating Suricata logs"
+docker exec suricata logrotate -v /etc/logrotate.d/suricata $@ && echo "done." || echo "ERROR"
+
+```
+
 
 Advanced features
 -----------------

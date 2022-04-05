@@ -142,6 +142,23 @@ docker exec suricata logrotate -v /etc/logrotate.d/suricata $@ && echo "done." |
 
 ```
 
+Rulesets and threat intel update
+--------------------------------
+
+There is a default daily cronjob setup that will update any rulesets and threat intel:  
+
+```
+cat    containers-data/cron-jobs/daily/scirius-update-suri-rules.sh 
+#! /bin/sh
+
+echo "Updating Suricata rules from Scirius"
+docker exec scirius python /opt/scirius/manage.py updatesuricata && echo "done." || echo "ERROR"
+
+```
+
+It can be further modified or moved to another sequence - `hourly` for example to do it every hour. 
+
+
 
 Advanced features
 -----------------

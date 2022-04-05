@@ -20,10 +20,12 @@ Welcome to the SELKS wiki!
 ## Tutorials
 
 * [Webinar - Hunting Threats That Use Encrypted Network Traffic with Suricata](https://www.youtube.com/watch?v=3GcIfJI0ygg)
+* [Webinar - Threat Hunting with Suricata ](https://www.youtube.com/watch?v=kaDGolhTu94)
 * [The Other Side of Suricata](https://www.stamus-networks.com/blog/the-other-side-of-suricata)
 * [Suricata Myth Busting: Alerts and NSM](https://www.stamus-networks.com/blog/suricata-myths-alerts-and-nsm)
-* [Webinar - Threat Hunting with Suricata ](https://www.youtube.com/watch?v=kaDGolhTu94)
 * [Grafana Dashboards for SELKS](https://github.com/b4b857f6ee/selks_grafana_dashboard)
+* [Spin up a Complete Suricata Network Security Platform in Under 2 Minutes
+](https://www.stamus-networks.com/blog/complete-suricata-network-security-platform-in-2-minutes)
 
 ## Splunk
 

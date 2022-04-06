@@ -1,7 +1,5 @@
-
-Please go to the end of the brief below for production setup considerations.
-
-First time setup:   
+First time setup
+================
 
 Non interactive, airgapped mode.
 The below command will setup the selks installation:
@@ -20,7 +18,30 @@ cd /opt/selksd/SELKS/docker/ && \
 docker-compose up -d 
 ```
 
-Interactive with latest updated containers and software:
+Usage and logon credentials
+===========================
+
+You need to authenticate to access to the web interface(see the ``HTTPS access`` section below ). The default user/password is ``selks-user/selks-user`` (including through the Dashboards or Scirius desktop icons).
+You can change credentials and user settings by using the top left menu in Scirius.  
+More info about the user roles and set up - https://github.com/StamusNetworks/scirius#usage
+
+For the ISO users
+-----------------
+
+Default OS user:
+
+* user: ``selks-user``
+* password: ``selks-user`` (password in Live mode is ``live``)
+
+The default root password is ``StamusNetworks``
+
+
+More setup examples
+===================
+
+
+Interactive with latest updated containers and software
+-------------------------------------------------------
 
 - update/pull and install all containers (elasticsearch/suricata/ngingx/logstash/kibana/scirius/evebox/portainer)
 - use the interface tppdummy0 as sniffing interface
@@ -37,7 +58,9 @@ docker-compose pull
 docker-compose up -d --force-recreate
 ```
 
-Setting up dummy interface       
+Setting up dummy interface  
+--------------------------
+     
 If you would not want to sniff on specific system interface and want to set up a dummy interface for sniffing to replay for example specific pcap cases:
 
 Example:   
@@ -46,5 +69,8 @@ ip link add tppdummy0 type dummy && \
 ip link set tppdummy0 up && \
 ifconfig tppdummy0 mtu 1572
 ```
-Production setup considerations:
-https://github.com/StamusNetworks/SELKS/wiki/Docker#production-setup
+
+Production setup considerations
+===============================
+
+See https://github.com/StamusNetworks/SELKS/wiki/Docker#production-setup

@@ -5,11 +5,11 @@ Welcome to the SELKS wiki!
 ## Initial Setup
 
 ### SELKS on Docker
-* [[Docker]]
+* [[Docker]]: Install on any Linux/Windows OS by using Docker and Docker Compose. Needs internet access.
 
 ### Docker ISO
 
-* [[Docker ISO setup]]
+* [[Docker ISO setup]]: Install an ISO as bare metal or as a VM. Suitable in air gapped environments.
 
 
 ## Developer documentation

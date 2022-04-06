@@ -1,7 +1,19 @@
+Get the ISO
+===========
+
+You can download the ISOs from https://www.stamus-networks.com/selks
+
+**SHA256 checksums**:     
+
+| Version | Sha256 checksum |
+|---------|---------|
+| SELKS-7.0-desktop.iso | b53f3852b0d6f7164bfb078013c74c633c6b679b3e3c076faaf6921556053423      |      
+| SELKS-7.0-nodesktop.iso | 23620ebd0f4440917e03ab12c57f29abd143abec9f6450eea43cf63c7af129f0    |
+
 First time setup
 ================
 
-Non interactive, airgapped mode.
+Non interactive, air gapped mode.
 The below command will setup the selks installation:
 - in non-interactive mode
 - install all containers (elasticsearch/suricata/ngingx/logstash/kibana/scirius/evebox/portainer) without pulling anything from the internet

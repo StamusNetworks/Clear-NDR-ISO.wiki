@@ -22,7 +22,7 @@ Welcome to the SELKS wiki!
 
 ## Getting Help
 
-* [Getting Help](https://github.com/StamusNetworks/SELKS/wiki/Getting-Help)
+* [Help](https://github.com/StamusNetworks/SELKS/wiki/Getting-Help)
 
 ## Tutorials
 

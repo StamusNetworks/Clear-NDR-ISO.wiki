@@ -87,3 +87,7 @@ Production setup considerations
 
 See https://github.com/StamusNetworks/SELKS/wiki/Docker#production-setup
 
+Getting Help
+============
+
+* [Help](https://github.com/StamusNetworks/SELKS/wiki/Getting-Help)

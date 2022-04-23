@@ -4,7 +4,7 @@ Installation
 Requirements
 ------------
 
-The installation procedure here is valid for any Linux OS that supports docker.
+The installation procedure here is valid for any Linux OS that supports docker.Minimum working setup:   
 
 
 - 2 cores

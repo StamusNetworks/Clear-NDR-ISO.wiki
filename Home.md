@@ -11,10 +11,6 @@ Welcome to the SELKS wiki!
 
 * [[Docker ISO setup]]: Install an ISO as bare metal or as a VM. Suitable in air gapped environments.
 
-## Documentation
-
-* [Documentation](https://github.com/StamusNetworks/SELKS/wiki/Docker)
-
 ## Developer documentation
 
 * [[Building SELKS]]

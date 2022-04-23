@@ -11,11 +11,18 @@ Welcome to the SELKS wiki!
 
 * [[Docker ISO setup]]: Install an ISO as bare metal or as a VM. Suitable in air gapped environments.
 
+## Documentation
+
+* [Documentation](https://github.com/StamusNetworks/SELKS/wiki/Docker)
 
 ## Developer documentation
 
 * [[Building SELKS]]
 * [[Customizing SELKS]]
+
+## Getting Help
+
+* [Getting Help](https://github.com/StamusNetworks/SELKS/wiki/Getting-Help)
 
 ## Tutorials
 
@@ -32,11 +39,8 @@ Welcome to the SELKS wiki!
 * [SELKS Splunk App](https://splunkbase.splunk.com/app/4014/)     
 * [Stamus Networks Splunk App](https://splunkbase.splunk.com/app/5262/)
 
-
 ## Papers
  [SANS Institute InfoSec Reading Room - Continuous Monitoring: Build A World Class Monitoring System for Enterprise, Small Office, or Home](https://www.sans.org/reading-room/whitepapers/detection/continuous-monitoring-build-world-class-monitoring-system-enterprise-small-office-home-37477).
-
-
 # Older documentation 
 
 * [[Documentation for SELKS6]]

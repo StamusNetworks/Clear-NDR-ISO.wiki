@@ -161,8 +161,8 @@ cat   SELKS/docker/containers-data/suricata/logrotate/suricata
 
 PCAP logrotation is set in the helper selks.yaml file:      
 
-https://github.com/StamusNetworks/SELKS/blob/master/docker/containers-data/suricata/etc/selks6-addin.yaml#L515   
-
+https://github.com/StamusNetworks/SELKS/blob/master/docker/containers-data/suricata/etc/selks6-addin.yaml#L515    
+In the installation directory, the file is located in the folder `docker/containers-data/suricata/etc/selks6-addin.yaml`
 
 Rulesets and threat intel update
 --------------------------------

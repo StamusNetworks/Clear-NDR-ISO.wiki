@@ -180,6 +180,11 @@ docker exec scirius python /opt/scirius/manage.py updatesuricata && echo "done."
 
 It can be further modified or moved to another sequence - `hourly` for example to do it every hour. 
 
+### Manually force update the rulesets and Treat intel
+
+In Scirius , Suricata tab -> click `Ruleset actions` (left hand side panel) -> select `Update,Build, Push` -> click on `Apply`
+
+
 Suppression and threshold
 -------------------------
 
@@ -196,7 +201,7 @@ threshold gen_id 1, sig_id 2028800, type both, track by_src, count 1, seconds 60
 
 ```
 
-If by mistake you have chosen to install the package maintainers version - no worries - just build,update and push the ruleset again from Scirius. (Suricata-> click Ruleset actions (left hand side panel) -> select Update,Build, Push -> click on Apply).
+If by mistake you have chosen to install the package maintainers version - no worries - just build,update and push the ruleset again from Scirius. (Suricata tab -> click `Ruleset actions` (left hand side panel) -> select `Update,Build, Push` -> click on `Apply`).
 
 
 Advanced features

@@ -180,7 +180,7 @@ docker exec scirius python /opt/scirius/manage.py updatesuricata && echo "done."
 
 It can be further modified or moved to another sequence - `hourly` for example to do it every hour. 
 
-### Manually force update the rulesets and Treat intel
+### Manually force update the rulesets and threat intel
 
 In Scirius , Suricata tab -> click `Ruleset actions` (left hand side panel) -> select `Update,Build, Push` -> click on `Apply`
 

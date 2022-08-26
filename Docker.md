@@ -182,6 +182,7 @@ It can be further modified or moved to another sequence - `hourly` for example t
 
 ### Manually force update the rulesets and threat intel
 
+If needed, the rulests and threat intel can be manually force updated:   
 In Scirius , Suricata tab -> click `Ruleset actions` (left hand side panel) -> select `Update,Build, Push` -> click on `Apply`
 
 

@@ -8,7 +8,7 @@ The installation procedure here is valid for any Linux OS like Debian/CentOS/Red
 
 
 - 2 cores
-- 9 GB of free RAM
+- 10 GB of free RAM
 - minimum 10 GB of free disk space (actual disk occupation will mainly depend of the number of rules and the amount of traffic on the network). 200GB+ SSD grade is recommended.
 - ``git``, ``curl``
 - ``docker`` > 17.06.0 (will be installed during SELKS initial setup)

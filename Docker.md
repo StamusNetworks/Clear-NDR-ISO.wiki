@@ -328,6 +328,22 @@ tail -f ./containers-data/suricata/logs/eve.json
 
 -->
 
+### Password change
+
+Changing the default password is highly recommended!
+To do so - from the Scirius Administration interface, in the right upper corner click on the ``selks-user`` user, select ``Account settings``, on the left hand side panel click ``Change password``.  
+
+### Password reset 
+
+A password change and a reset can also be done from the command line:  
+
+Attach to the Scirius docker     
+
+```
+docker exec -it scirius bash
+python3 /opt/scirius/manage.py changepassword selks-user
+```
+
 Useful commands
 ---------------
 

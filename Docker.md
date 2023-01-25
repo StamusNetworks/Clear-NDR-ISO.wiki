@@ -109,6 +109,17 @@ To delete and remove all data:
 ./scripts/cleanup.sh
 ```
 
+Resetting Dashboards
+-------------------
+
+SELKS comes by default with more than 400 visualizations and 28 dashboards for Suricata that serve a wide range of purposes - from network troubleshooting and visibility to threat detection and threat hunting.  
+To reset the Kibana dashboards use the following procedure:  
+
+1. Log in to Scirius  
+1. From the right upper corner switcher , go to `Administration`.    
+1. Select `System Settings` form the left upper corner drop down menu.     
+1. Click the `Reset` button under `Reset SN dashboards`  
+
 Log rotation
 ------------ 
 

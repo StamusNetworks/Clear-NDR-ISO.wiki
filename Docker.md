@@ -22,7 +22,7 @@ Basic installation
 ------------------
 **NOTE:** For CentOS Stream 8 users - it may be needed to remove the follwoing packages before the install - `dnf remove podman buildah`    
 
-**NOTE:** For RedHat users - docker needs to be installed via the offical documentation [as explained here](https://docs.docker.com/engine/install/centos/)
+**NOTE:** For RedHat users - docker needs to be installed via the instructions of the CentOS [offical documentation](https://docs.docker.com/engine/install/centos/)
 
 
 ```bash

@@ -4,7 +4,8 @@ Installation
 Requirements
 ------------
 
-The installation and configuration procedure described here has been tested and confirmed on Debian, CentOS, RedHat, Ubuntu.   
+The installation and configuration procedure described here has been tested and confirmed on Debian, CentOS (Stream 8/9), RedHat, Ubuntu LTS.    
+**NOTE:** For CentOS Stream 8 it may be needed to remove the follwoing packages before the install - `dnf remove podman buildah`
 
 The installaton can also work on other Linux OSs that support docker but it may need local adjustments. Feedback is welcome as well.  
 

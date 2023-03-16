@@ -5,7 +5,6 @@ Requirements
 ------------
 
 The installation and configuration procedure described here has been tested and confirmed on Debian, CentOS (Stream 8/9), RedHat, Ubuntu LTS.    
-**NOTE:** For CentOS Stream 8 it may be needed to remove the follwoing packages before the install - `dnf remove podman buildah`
 
 The installaton can also work on other Linux OSs that support docker but it may need local adjustments. Feedback is welcome as well.  
 
@@ -21,6 +20,10 @@ Minimum working setup:
 
 Basic installation
 ------------------
+**NOTE:** For CentOS Stream 8 users it may be needed to remove the follwoing packages before the install - `dnf remove podman buildah`    
+
+**NOTE:** For Red Hat users. Docker needs to be installed via the offial documentation [explained here](https://docs.docker.com/engine/install/centos/)
+
 
 ```bash
 git clone https://github.com/StamusNetworks/SELKS.git

@@ -253,7 +253,7 @@ The bellow command will setup the SELKS docker instillation:
 
 ```
 ./easy-setup.sh  --non-interactive -i eno1 --iA  --es-memory 6G 
-docker-compose up -d
+docker compose up -d
 ```
 
 
@@ -288,7 +288,7 @@ Then spin up SELKS:
 
 ```
 ./easy-setup.sh -i tppdummy0 
-docker-compose up -d
+docker compose up -d
 ```
 
 ## How to adjust configurations
@@ -300,7 +300,7 @@ If configuration adjustments are needed, please follow the guides below.
 In order to tweak suricata config, edit the following file :      
 `SELKS/docker/containers-data/suricata/etc/selks6-addin.yaml`         
 and restart the container :       
-`sudo docker-compose restart suricata`
+`sudo docker compose restart suricata`
 
 The default `suricata.yaml` can be edited but it resides inside the container and any changes would be overwritten upon upgrade.
 
@@ -366,49 +366,49 @@ python3 /opt/scirius/manage.py changepassword selks-user
 Useful commands
 ---------------
 
-Most docker-compose commands will have the following form `docker-compose COMMAND [container-name]` 
+Most docker compose commands will have the following form `docker compose COMMAND [container-name]` 
 If no container-name is provided, it will be applied to all SELKS containers
 Those commands must be run from the `SELKS/docker/` directory
 
 ### Stopping containers
 
 ```bash
-docker-compose stop [container-name]
+docker compose stop [container-name]
 ```
 
 ### Starting containers
 
 ```bash
-docker-compose start [container-name]
+docker compose start [container-name]
 ```
 
 ### Restarting containers
 ```bash
-docker-compose restart [container-name]
+docker compose restart [container-name]
 ```
 
 ### Displaying logs
 
 ```bash
-docker-compose logs [container-name]
+docker compose logs [container-name]
 ```
 
 ### Removing containers along with their data
 ```bash
-docker-compose down -v
+docker compose down -v
 ```
 
 ### Recreating containers
 ```bash
-docker-compose up [container-name] --force-recreate
+docker compose up [container-name] --force-recreate
 ```
 
 ### Updating containers
 
 ```bash
-docker-compose down [container-name]
-docker-compose pull [container-name]
-docker-compose up [container-name] --force-recreate
+docker compose down [container-name]
+docker compose pull [container-name]
+docker compose up [container-name] --force-recreate
 ```
 
 
@@ -418,9 +418,9 @@ If you are already running SELKS on docker, you can upgrade the containers to a 
 
 ```
  git pull
- docker-compose pull
- docker-compose stop
- docker-compose up -d
+ docker compose pull
+ docker compose stop
+ docker compose up -d
 ```
 Getting Help
 ------------

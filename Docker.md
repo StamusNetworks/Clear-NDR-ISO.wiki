@@ -29,7 +29,7 @@ Basic installation
 git clone https://github.com/StamusNetworks/SELKS.git
 cd SELKS/docker/
 ./easy-setup.sh
-docker-compose up -d
+docker compose up -d
 ```
 
 Once the containers are up and running, you should just point your browser to `https://your.selks.IP.here/`

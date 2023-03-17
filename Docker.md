@@ -49,7 +49,7 @@ Understanding the setup script
 
 The `easy-setup.sh` does the following :
 
-1.  Checking that docker and docker-compose are properly installed and available to the user, and installing them if needed
+1.  Checking that `docker` and `docker compose` are properly installed and available to the user, and installing them if needed
 2.  Generating SSL certificates for nginx that will secure the Scirius web interface
 3.  Generating secret key for the underlying Django
 4.  Creating a `.env` file containing environment variables deduced from the user inputs
@@ -65,7 +65,7 @@ Production setup
 For production setups Elasticsearch can be assigned to use 32/64GB RAM pending you have that available on the host. It is also recommended to automatically start the containers at boot (on host restart):  
 ```
 ./easy-setup.sh  --non-interactive -i eno1 --iA --restart-mode always --es-memory 64G 
-docker-compose up -d
+docker compose up -d
 ```
 
 ### Elasticsearch data and log rotation

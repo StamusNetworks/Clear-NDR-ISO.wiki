@@ -291,6 +291,13 @@ Then spin up SELKS:
 docker compose up -d
 ```
 
+### Check Suricata version and enabled/build features
+
+To check Suricata build info and version:   
+```
+docker exec suricata suricata --build-info 
+```  
+
 ## How to adjust configurations
 
 If configuration adjustments are needed, please follow the guides below.

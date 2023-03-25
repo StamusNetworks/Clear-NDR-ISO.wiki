@@ -27,7 +27,7 @@ Examples:
 cd /opt/selksd/SELKS/docker/ && \
 ./easy-setup.sh --non-interactive --no-pull-containers -i tppdummy0 \
 --iA --restart-mode always --es-memory 8G && \
-docker-compose up -d 
+sudo -E docker-compose up -d 
 ```
 
 Usage and logon credentials
@@ -67,7 +67,7 @@ docker-compose down
 git pull
 ./easy-setup.sh --iA --es-memory 8G 
 docker-compose pull
-docker-compose up -d --force-recreate
+sudo -E docker-compose up -d --force-recreate
 ```
 
 Setting up dummy interface  

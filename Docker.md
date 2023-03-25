@@ -29,7 +29,7 @@ Basic installation
 git clone https://github.com/StamusNetworks/SELKS.git
 cd SELKS/docker/
 ./easy-setup.sh
-docker compose up -d
+sudo -E docker compose up -d
 ```
 
 Once the containers are up and running, you should just point your browser to `https://your.selks.IP.here/`
@@ -65,7 +65,7 @@ Production setup
 For production setups Elasticsearch can be assigned to use 32/64GB RAM pending you have that available on the host. It is also recommended to automatically start the containers at boot (on host restart):  
 ```
 ./easy-setup.sh  --non-interactive -i eno1 --iA --restart-mode always --es-memory 64G 
-docker compose up -d
+sudo -E docker compose up -d
 ```
 
 ### Elasticsearch data and log rotation
@@ -253,7 +253,7 @@ The bellow command will setup the SELKS docker instillation:
 
 ```
 ./easy-setup.sh  --non-interactive -i eno1 --iA  --es-memory 6G 
-docker compose up -d
+sudo -E docker compose up -d
 ```
 
 
@@ -288,7 +288,7 @@ Then spin up SELKS:
 
 ```
 ./easy-setup.sh -i tppdummy0 
-docker compose up -d
+sudo -E docker compose up -d
 ```
 
 ### Check Suricata version and enabled/build features
@@ -427,7 +427,7 @@ If you are already running SELKS on docker, you can upgrade the containers to a 
  git pull
  docker compose pull
  docker compose stop
- docker compose up -d
+ sudo -E docker compose up -d
 ```
 Getting Help
 ------------

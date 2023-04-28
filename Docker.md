@@ -4,7 +4,7 @@ Installation
 Requirements
 ------------
 
-The installation and configuration procedure described here has been tested and confirmed on Debian, CentOS (Stream 8/9), RedHat, Ubuntu LTS.    
+The installation and configuration procedure described here has been tested and confirmed on Debian, Fedora, CentOS (Stream 8/9), RedHat, Ubuntu LTS.    
 
 The installaton can also work on other Linux OSs that support docker but it may need local adjustments. Feedback is welcome as well.  
 

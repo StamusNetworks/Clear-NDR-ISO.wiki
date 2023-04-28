@@ -100,6 +100,11 @@ To read a pcap but clear/delete all previous data:
 ```
 ./scripts/readpcap.sh -c /path/to/file.pcap
 ```
+  
+To read a pcap(using all available CPUs for reading), clear/delete all previous data:  
+```
+./scripts/readpcap.sh -ac /path/to/file.pcap
+```
 
 To read multiple pcaps into the so called tenant mode:
 ```

@@ -24,8 +24,7 @@ The below command will setup the selks installation:
 Examples:   
 
 ```
-cd /opt/selksd/SELKS/ && git pull && \ 
-cd docker/ && \
+cd /opt/selksd/SELKS/docker/ && \
 ./easy-setup.sh --non-interactive --no-pull-containers -i tppdummy0 \
 --iA --restart-mode always --es-memory 8G && \
 sudo -E docker-compose up -d 

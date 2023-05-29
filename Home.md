@@ -22,6 +22,9 @@ Welcome to the SELKS wiki!
 
 ## Tutorials
 
+* [Use SELKS to solve the Unit 42 Wireshark Quiz](https://www.stamus-networks.com/blog/forget-about-wireshark-use-selks-to-solve-the-unit-42-wireshark-quiz)
+* [The Hidden Value of Suricata Detection Events: NSM-Enriched IDS Alerts](https://www.stamus-networks.com/blog/the-hidden-value-of-suricata-detection-events-nsm-enriched-ids-alerts)
+* [Unlocking the Secrets of Forensic Investigations: Solving the SANS Forensic Quiz using SELKS](https://www.stamus-networks.com/blog/unlocking-the-secrets-of-forensic-investigations-solving-the-sans-forensic-quiz-using-selks)
 * [Webinar - Hunting Threats That Use Encrypted Network Traffic with Suricata](https://www.youtube.com/watch?v=3GcIfJI0ygg)
 * [Webinar - Threat Hunting with Suricata ](https://www.youtube.com/watch?v=kaDGolhTu94)
 * [The Other Side of Suricata](https://www.stamus-networks.com/blog/the-other-side-of-suricata)

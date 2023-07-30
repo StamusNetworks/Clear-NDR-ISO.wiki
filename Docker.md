@@ -439,7 +439,7 @@ docker compose up [container-name] --force-recreate
 
 #### Upgrade all containers   
 
-If you are already running SELKS on docker, you can upgrade the containers to a fixed version. To do so, simply run from the docker directory:    
+If you are already running SELKS on docker, you can upgrade SELKS and the containers to a fixed version. To do so, simply run from the docker directory:    
 
 ```
  git pull

@@ -425,7 +425,7 @@ docker compose down -v
 
 ### Recreating containers
 ```bash
-docker compose up [container-name] --force-recreate
+docker compose up -d [container-name] --force-recreate
 ```
 
 ### Updating containers

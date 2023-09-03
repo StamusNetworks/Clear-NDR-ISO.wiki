@@ -418,6 +418,24 @@ docker compose restart [container-name]
 docker compose logs [container-name]
 ```
 
+Other application specific logs are also located in:  
+
+```
+ls -lh containers-data/scirius/logs/
+total 180K
+-rw-r--r-- 1 root root   91 Sep  3 16:00 django-auth.log
+-rw-r--r-- 1 root root  177 Sep  3 16:01 django-error.log
+-rw-r--r-- 1 root root 158K Sep  3 17:03 elasticsearch.log
+-rw-rw-rw- 1 root root  11K Sep  3 14:03 suri_reloader.log
+
+ls -lh containers-data/suricata/logs/
+total 1.6G
+-rw-r--r-- 1 994 994 1.6G Sep  3 17:04 eve.json
+drwxr-xr-x 2 994 994 4.0K Sep  3 16:25 fpc
+-rw-r--r-- 1 994 994  11M Sep  3 17:04 stats.log
+-rw-r--r-- 1 994 994  75K Sep  3 17:04 suricata.log
+```
+
 ### Removing containers along with their data
 ```bash
 docker compose down -v

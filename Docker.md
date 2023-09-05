@@ -436,6 +436,14 @@ drwxr-xr-x 2 994 994 4.0K Sep  3 16:25 fpc
 -rw-r--r-- 1 994 994  75K Sep  3 17:04 suricata.log
 ```
 
+Also some container specific logs can be displayed like so, example:   
+
+```
+docker exec arkime bash -c "tail -50  /opt/arkime/logs/capture.log"
+docker exec arkime bash -c "tail -50  /opt/arkime/logs/viewer.log" 
+```
+
+
 ### Removing containers along with their data
 ```bash
 docker compose down -v

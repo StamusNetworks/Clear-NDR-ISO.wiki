@@ -30,6 +30,14 @@ cd /opt/selksd/SELKS/docker/ && \
 sudo -E docker-compose up -d 
 ```
 
+If needed the latest SELKS code can also be pulled like so:
+
+```
+cd /opt/selksd/SELKS/docker/ && \
+git pull
+```
+Then run the easy-setup script again followed by docker compose as the example above.  
+|
 Usage and logon credentials
 ===========================
 

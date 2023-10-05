@@ -443,6 +443,8 @@ docker exec arkime bash -c "tail -50  /opt/arkime/logs/capture.log"
 docker exec arkime bash -c "tail -50  /opt/arkime/logs/viewer.log" 
 ```
 
+For going directly to the arkime viewer you can use `https://your.selks.IP.here/moloch`
+
 
 ### Removing containers along with their data
 ```bash

@@ -32,7 +32,7 @@ cd SELKS/docker/
 sudo -E docker compose up -d
 ```
 
-Once the containers are up and running, you should just point your browser to `https://your.selks.IP.here/` (for going directly to the arkime viewer you can use `https://your.selks.IP.here/moloch`)
+Once the containers are up and running, you should just point your browser to `https://your.selks.IP.here/` 
 If you chose to install Portainer during the installation, you must visit `https://your.selks.IP.here:9443` to set portainer's admin password
 
 If the setup script fails, please take a look at the [[Manual Docker install]] and [Report an issue](#report-an-issue)

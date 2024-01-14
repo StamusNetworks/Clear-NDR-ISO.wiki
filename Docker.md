@@ -445,6 +445,26 @@ docker exec arkime bash -c "tail -50  /opt/arkime/logs/viewer.log"
 
 For going directly to the arkime viewer you can use `https://your.selks.IP.here/moloch`
 
+### System Health
+
+The docker command below will display general docker container system status. 
+For more information and other options you can reference [the docker ps manual here](https://docs.docker.com/engine/reference/commandline/ps/)
+
+```bash
+docker ps -a 
+CONTAINER ID   IMAGE                                        COMMAND                  CREATED          STATUS                    PORTS                                                           NAMES
+45b360771a63   elastic/logstash:7.16.1                      "/usr/local/bin/dock…"   14 minutes ago   Up 14 minutes (healthy)   5044/tcp, 9600/tcp                                              logstash
+b0eb5703c80c   jasonish/suricata:master-amd64               "/etc/suricata/new_e…"   14 minutes ago   Up 14 minutes                                                                             suricata
+8b4058a6b7fd   ghcr.io/stamusnetworks/scirius:selks         "/opt/scirius/bin/st…"   16 minutes ago   Up 16 minutes (healthy)   8000/tcp                                                        scirius
+599911d09abc   elastic/kibana:7.16.1                        "/bin/tini -- /usr/l…"   16 minutes ago   Up 16 minutes (healthy)   5601/tcp                                                        kibana
+163ff2e09ef4   elastic/elasticsearch:7.16.1                 "/bin/tini -- /usr/l…"   16 minutes ago   Up 16 minutes (healthy)   9200/tcp, 9300/tcp                                              elasticsearch
+26baf1c65e6d   nginx                                        "/docker-entrypoint.…"   16 minutes ago   Up 16 minutes             80/tcp, 0.0.0.0:443->443/tcp, :::443->443/tcp                   nginx
+0844ecd5ec86   docker:latest                                "dockerd-entrypoint.…"   16 minutes ago   Up 16 minutes             2375-2376/tcp                                                   cron
+57fabc79c7f6   ghcr.io/stamusnetworks/arkimeviewer:master   "/start-arkimeviewer…"   16 minutes ago   Up 16 minutes             8005/tcp                                                        arkime
+adfc337c2b9e   jasonish/evebox:master                       "/docker-entrypoint.…"   16 minutes ago   Up 16 minutes                                                                             evebox
+503ad8991aba   portainer/portainer-ce                       "/portainer --logo h…"   17 minutes ago   Up 17 minutes             8000/tcp, 9000/tcp, 0.0.0.0:9443->9443/tcp, :::9443->9443/tcp   portainer
+
+```
 
 ### Removing containers along with their data
 ```bash

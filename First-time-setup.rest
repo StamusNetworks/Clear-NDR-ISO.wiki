@@ -1,3 +1,6 @@
+
+**NOTE**: This page is obsolete. For the latest SELKS installation and set up instructions visit `THIS page <https://github.com/StamusNetworks/SELKS/wiki>`_  
+
 SELKS 6
 =======
 

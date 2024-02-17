@@ -320,8 +320,7 @@ docker exec suricata suricata --build-info
 
 An example for AF-PACKET Suricata IPS set up with SELKS.  
 
-Step 1
-------
+### Step 1
 
 **NOTE**: On big multi core set ups the total number of threads combined for both interfaces should not be more than the (total number of cores - 4). Ideally less than that as there is also Elasticsearch that needs CPUs.
 
@@ -377,8 +376,8 @@ also make sure in ``/etc/network/interfaces``: ::
 
 ```
 
-Step 2
-------
+### Step 2
+
 
 From Scirius transform the rules you would like from ``alert`` to ``drop``:  
 

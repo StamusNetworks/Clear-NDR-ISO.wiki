@@ -367,12 +367,10 @@ also make sure in ``/etc/network/interfaces``: ::
  iface enp1s0f0 inet manual
       pre-up ifconfig $IFACE up
       post-down ifconfig $IFACE down
-      post-up /etc/network/if-up.d/selks-idps-interface-tuneup_stamus
  
  iface enp1s0f1 inet manual
       pre-up ifconfig $IFACE up
       post-down ifconfig $IFACE down
-      post-up /etc/network/if-up.d/selks-idps-interface-tuneup_stamus
 
 ```
 

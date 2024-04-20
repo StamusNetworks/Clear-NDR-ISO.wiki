@@ -537,6 +537,21 @@ adfc337c2b9e   jasonish/evebox:master                       "/docker-entrypoint.
 
 ```
 
+### Top processes on containers
+
+```bash
+docker top [container-name]
+```
+
+```bash
+docker top scirius | head -5
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                287364              287334              0                   11:50               ?                   00:00:00            /bin/bash /opt/scirius/docker/scirius/bin/start-scirius.sh
+root                287973              287364              0                   11:50               ?                   00:00:00            python /opt/scirius/docker/scirius/suricata/scripts/suri_reloader
+root                287975              287364              0                   11:50               ?                   00:00:00            /usr/local/bin/python /usr/local/bin/gunicorn -w 33 -t 120 -b 0.0.0.0:8000 scirius.wsgi
+root                287976              287975              0                   11:50               ?                   00:00:00            /usr/local/bin/python /usr/local/bin/gunicorn -w 33 -t 120 -b 0.0.0.0:8000 scirius.wsgi
+```
+
 ### Removing containers along with their data
 ```bash
 docker compose down -v

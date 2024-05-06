@@ -374,6 +374,8 @@ also make sure in ``/etc/network/interfaces``: ::
 
 ```
 
+**NOTE:** When using the `easy-setup.sh` script for setup, you need to specify both sniffing interfaces.   
+
 ### Step 2
 
 

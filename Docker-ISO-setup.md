@@ -7,8 +7,8 @@ You can download the ISOs from https://www.stamus-networks.com/selks
 
 | Version | Sha256 checksum |
 |---------|---------|
-| SELKS-7.0-desktop.iso | b53f3852b0d6f7164bfb078013c74c633c6b679b3e3c076faaf6921556053423      |      
-| SELKS-7.0-nodesktop.iso | 23620ebd0f4440917e03ab12c57f29abd143abec9f6450eea43cf63c7af129f0    |
+| SELKS-10-desktop.iso    | c2c01b8f1fa39c61f9df253234e3dd2a851dc011ca21392d8e81a911390bc6b5 |      
+| SELKS-10-no-desktop.iso | a7d5dd09046d5887129d6ab8af01edf125f29880f81ad696055f624bc2e4187f |
 
 First time setup
 ================
